@@ -108,7 +108,7 @@ Mąkowo i Płonica długo nie należały do żadnej katolickiej parafii. W 183
 
 Rozporządzenie o Mąkowie i Płonicy. [16](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=445)
 
-W 1868 roku Dębnica miała 560 mieszkańców. Katolików było 282, ewangelików 270. [17](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up) Tak zostało na długo. Raz było trochę więcej jednych, raz drugich. [22](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [24](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up)
+W grudniu 1867 roku Dębnica miała 607 mieszkańców, a cztery lata później 598. W 1871 roku ewangelików było 324, a katolików 274. [65](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) Obie grupy długo były podobnie liczne. Raz było trochę więcej jednych, raz drugich. [22](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [24](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up)
 
 ### Wędrująca stodoła
 
@@ -168,7 +168,7 @@ Wpis w sprawozdaniu muzeum w Gdańsku. [20](https://polona.pl/preview/4f9a3647
 
 ### Kolejka, której nie było
 
-W 1898 roku planowano małą kolej lokalną z Człuchowa przez Dębnicę i Mosiny aż do Jastrowia. [19](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302) Na mapie z 1935 roku jej nie ma. [41](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+W 1898 roku planowano małą kolej lokalną z Człuchowa przez Dębnicę i [Mosiny](https://adamzorib.github.io/mosiny/) aż do Jastrowia. [19](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302) Na mapie z 1935 roku jej nie ma. [41](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
 
 ![Wieś i młyn słodowy](assets/mapa1935.webp)
 
@@ -198,7 +198,7 @@ Jan Riemer, syn gospodarza z Dębnicy, urodził się w 1876 roku. Po szkole p
 
 ### Luty 1945
 
-20 lutego 1945 roku wieś sfotografowano z samolotu. [42](https://www.digitale-sammlungen.de/de/view/bsb00093281?page=62) Cztery dni później zajęła ją radziecka 19. armia. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) 25 lutego nazwę Dębnicy podał wojenny komunikat. [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70796) Z okolic Dębnicy i Wierzchowa ostrzeliwano Człuchów. [44](http://archiwum.ugczluchow.pl/rys-historyczny-wierzchowo.html)
+20 lutego 1945 roku wieś sfotografowano z samolotu. [42](https://www.digitale-sammlungen.de/de/view/bsb00093281?page=62) Cztery dni później zajęła ją radziecka 19. armia. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) 25 lutego nazwę Dębnicy podał wojenny komunikat. [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70796) Z okolic Dębnicy i [Wierzchowa](https://adamzorib.github.io/wierzchowo/) ostrzeliwano Człuchów. [44](http://archiwum.ugczluchow.pl/rys-historyczny-wierzchowo.html)
 
 ## Od 1945 · Podzielić sprawiedliwie
 
@@ -359,7 +359,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1773 | 203 | Kataster po rozbiorze. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/debnica-cmentarz.html) |
 | 1789 | 24 dymy | Domy z kominem. [12](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=188) |
 | 1818 | 232 | 39 domów. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/debnica-cmentarz.html) |
-| 1868 | 560 | 61 domów. 282 katolików, 270 ewangelików. [17](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up) |
+| przed 1867 | 560 | 61 domów. 282 katolików, 270 ewangelików. Druk z 1868 roku. [17](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up) |
+| 1867 | 607 | Spis powszechny. [65](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
+| 1871 | 598 | 68 domów, z młynem Malzmühle. 324 ewangelików, 274 katolików. [65](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1885 | 635 | 320 katolików, 315 ewangelików. [22](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) |
 | 1895 | 620 | 328 katolików, 292 ewangelików. [23](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
 | 1905 | 673 | Najwięcej w znanych spisach. 358 ewangelików, 315 katolików. [24](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) |
@@ -411,7 +413,7 @@ W niemieckich wykazach szukaj zestawu *Damnitz, Kreis Schlochau*. Wieś o tej 
 
 W 1910 roku katolicy i ewangelicy należeli do parafii w Człuchowie, po niemiecku Schlochau. Urząd stanu cywilnego był w Jęcznikach Wielkich, po niemiecku Groß Jenznick. [25](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [65](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [66](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -457,7 +459,7 @@ W 1910 roku siedziba okręgu urzędowego. [25](https://archive.org/details/pbc
 
 Od 1986 roku w parafii Dębnica. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/debnica-cmentarz.html)
 
-**Kroniki okolicy** [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Łoża](https://adamzorib.github.io/loza/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Mosiny](https://adamzorib.github.io/mosiny/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Słupia](https://adamzorib.github.io/slupia/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Stare Gronowo](https://adamzorib.github.io/stare-gronowo/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Dębnicy z mapy
 
@@ -501,7 +503,7 @@ Dębnica, bis 1945 Damnitz, erhielt am 29. August 1352 ihre Handfeste. Komtur Lu
 
 Ein Dorfplan von 1835 zeigt die Höfe rund um einen langen Anger. [15](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) Die heutige Kirche wurde 1894 geweiht, der Turm ist älter. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_232_247771) [37](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35502_300.11667181)
 
-Einwohner: 560 im Jahr 1868, 635 im Jahr 1885, 620 im Jahr 1895, 673 im Jahr 1905, 626 im Jahr 1910. [17](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up) [22](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [23](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) [24](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) [25](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up)
+Einwohner: 598 im Jahr 1871, 635 im Jahr 1885, 620 im Jahr 1895, 673 im Jahr 1905, 626 im Jahr 1910. [65](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) [22](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [23](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) [24](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) [25](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up)
 
 Zur Familienforschung 1910: Standesamt Groß Jenznick, evangelisches und katholisches Kirchspiel Schlochau. [25](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up)
 
@@ -701,7 +703,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 64. [P. Panske, Handfesten der Komturei Schlochau, Gdańsk 1921, nr 26](https://pbc.gda.pl/dlibra/publication/17377/edition/13767) · ŁAC  
    S. 39–40: 11 I 1350 Clawko Kaszuba dostaje młyn w Lędyczku. — Odczyt ze skanu · XII 2026
 
-65. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+65. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) · DE  
+   S. 484–485, nr 18 „Damnitz”: 598 osób, 68 domów, 332 urodzone na miejscu; w 1867 roku 607 osób. — Odczyt ze skanu · XII 2026
+
+66. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
