@@ -224,7 +224,7 @@ Co roku sprzedawali państwu ponad pięćdziesiąt ton zboża. Brakowało im tyl
 
 ### Pomoc przy żniwach
 
-W 1971 roku młodzi z miejscowego koła wzięli pod opiekę wybranych rolników. Pomagali im przez całe żniwa. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71201)
+W 1971 roku młodzi z miejscowego koła Związku Młodzieży Wiejskiej wzięli pod opiekę wybranych rolników. Pomagali im przez całe żniwa. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71201)
 
 ### Ziemniaki
 
@@ -348,7 +348,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **II 2007** — Autobus z wyborcami. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82040)
 
-**20 V 2009** — Otwarcie Orlika obok stadionu Korala. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82355)
+**20 V 2009** — Otwarcie boiska Orlik obok stadionu drużyny Koral. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82355)
 
 ## Liczby, nazwy, osoby
 
@@ -465,7 +465,7 @@ W 1910 roku siedziba okręgu urzędowego. [25](https://archive.org/details/pbc
 
 Od 1986 roku w parafii Dębnica. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/debnica-cmentarz.html)
 
-**Kroniki okolicy** [Ględowo](https://adamzorib.github.io/gledowo/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Słupia](https://adamzorib.github.io/slupia/) · [Nowe Gronowo](https://adamzorib.github.io/nowe-gronowo/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Ględowo](https://adamzorib.github.io/gledowo/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Sieroczyn](https://adamzorib.github.io/sieroczyn/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Słupia](https://adamzorib.github.io/slupia/) · [Nowe Gronowo](https://adamzorib.github.io/nowe-gronowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Dębnicy z mapy
 
