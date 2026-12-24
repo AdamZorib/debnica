@@ -459,7 +459,7 @@ W 1910 roku siedziba okręgu urzędowego. [25](https://archive.org/details/pbc
 
 Od 1986 roku w parafii Dębnica. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/debnica-cmentarz.html)
 
-**Kroniki okolicy** [Mosiny](https://adamzorib.github.io/mosiny/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Słupia](https://adamzorib.github.io/slupia/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Stare Gronowo](https://adamzorib.github.io/stare-gronowo/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Mosiny](https://adamzorib.github.io/mosiny/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Słupia](https://adamzorib.github.io/slupia/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Stare Gronowo](https://adamzorib.github.io/stare-gronowo/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Dębnicy z mapy
 
