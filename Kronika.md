@@ -369,6 +369,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1925 | 605 | 308 katolików, 297 ewangelików. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/debnica-cmentarz.html) |
 | 1933 | 597 | Spis powszechny. Cała gmina. [66](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1939 | 544 | Spis powszechny. Cała gmina. [66](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 2002 | 360 | Spis powszechny. [67](https://www.polskawliczbach.pl/wies_Debnica_czluchow_pomorskie) |
+| 2021 | 344 | Spis powszechny. [67](https://www.polskawliczbach.pl/wies_Debnica_czluchow_pomorskie) |
 | 2025 | 310 | Dane gminy. [1](https://pl.wikipedia.org/wiki/D%C4%99bnica_(wojew%C3%B3dztwo_pomorskie)) |
 
 ### Imiona i nazwiska
@@ -415,7 +417,7 @@ W niemieckich wykazach szukaj zestawu *Damnitz, Kreis Schlochau*. Wieś o tej 
 
 W 1910 roku katolicy i ewangelicy należeli do parafii w Człuchowie, po niemiecku Schlochau. Urząd stanu cywilnego był w Jęcznikach Wielkich, po niemiecku Groß Jenznick. [25](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [67](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [68](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -711,7 +713,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 66. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Mieszkańcy gminy Damnitz: 1925: 606, 1933: 597, 1939: 544. — Sprawdzono ze źródłem · XII 2026
 
-67. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+67. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Debnica_czluchow_pomorskie) · PL  
+   Mieszkańcy w spisach powszechnych: 360 w 2002 roku i 344 w 2021 roku. — Sprawdzono ze źródłem · XII 2026
+
+68. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
