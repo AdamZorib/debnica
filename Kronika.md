@@ -4,11 +4,13 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Tak jak obiecano
 
-Dębnica leży dwa kilometry od Człuchowa, przy drodze do Debrzna. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82623) Do 1945 roku nazywała się Damnitz. Kiedyś mieszkali tu gospodarze i młynarz. Dziś wielu człuchowian buduje tu domy. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82623)
+Dębnica leży dwa kilometry od Człuchowa, przy drodze do Debrzna. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82623) Do 1945 roku nazywała się Damnitz. Kiedyś mieszkali tu gospodarze i młynarz. Dziś wielu człuchowian buduje tu domy. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82623)
 
 ### Młynarz Kaszuba
 
 Najstarszy dokument dotyczy młyna. [Komtur](https://adamzorib.github.io/czarne/slownik.html#komtur) dał go „uczciwemu i roztropnemu” Claukoniemu, zwanemu Kaszubą. W księdze stoi rok 1368. Wydawca uważa, że to pomyłka i że powinno być 1348. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+Claukoni płacił zamkowi jedną markę co kwartał. Miał przy młynie morgę ziemi. Wolno mu było łowić małą siecią tyle ryb, ile zjadł z domownikami. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ![„Zwany Kaszubą”](assets/mlyn1348.webp)
 
@@ -16,13 +18,17 @@ Słowa „dicto Kassube” stoją w szóstym wierszu dokumentu. Druk z 1921 r
 
 ### Obietnica sprzed lat
 
-W latach dwudziestych XIV wieku komtur obiecał wsi dokument. Dostała go dopiero 29 sierpnia 1352 roku. Sołtysem był Wilhelm. Wieś miała 62 [łany](https://adamzorib.github.io/czarne/slownik.html#lan). Każdy czynszowy łan to pół marki, dwie kury i trzy dni pracy przy sianie. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+W latach dwudziestych XIV wieku komtur obiecał wsi dokument. Dostała go dopiero 29 sierpnia 1352 roku. Sołtysem był Wilhelm. Wieś miała 62 [łany](https://adamzorib.github.io/czarne/slownik.html#lan). Każdy czynszowy łan to pół marki, dwie kury i trzy dni pracy przy sianie. Karczma płaciła owsem. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ![„Tak jak obiecano”](assets/przywilej1352.webp)
 
 Przywilej dla sołtysa Wilhelma, druk z 1921 roku. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Młyński staw zalał chłopom pola. Komtur dołożył im za to ziemi. Prosił następców, żeby nigdy jej nie odebrali. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Młyński staw zalał chłopom pola. Komtur dołożył im za to ziemi. Dopisał prośbę do następców: jeśli ktoś każe zmierzyć wieś na nowo, niech tej ziemi nie odbiera. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+Ustalono też, kto gdzie łowi ryby. Granice wyznaczono dokładnie, a środek wody miał zostać wolny. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Sprawa wracała. W 1426 roku na brzegu usypano kopiec, który miał tam stać „na wieczny znak”. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+W 1356 roku tuż obok powstała nowa wieś, Płonica. Po niemiecku nazwano ją Platendienst, od służby w pancerzu z blach. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Płonica jeszcze w tej kronice wróci.
 
 ### Jenlin
 
@@ -30,157 +36,213 @@ Jeden gospodarz, Jenlin, do końca życia nie musiał płacić czynszu ani praco
 
 ### Mała kotka
 
-W lutym 1454 roku wybuchła wojna z zakonem. Dwaj dowódcy z Gdańska pisali „spod Damenitz”, najpewniej spod Dębnicy. Prosili o działa, strzały i „małą kotkę, która leży na miejskim dziedzińcu”. Kotką nazywano ruchomą osłonę, pod którą podchodzi się do murów. Chcieli też kilku cieśli. Miejscowych mieli dość, „tylko nie umieją tego zrobić”. [6](https://www.digitale-sammlungen.de/de/view/bsb11490221?page=19)
+W lutym 1454 roku wybuchła wojna z zakonem. Dwaj dowódcy z Gdańska pisali „spod Damenitz”, najpewniej spod Dębnicy. Prosili o działa, strzały i „małą kotkę, która leży na miejskim dziedzińcu”. Kotką nazywano ruchomą osłonę, pod którą podchodzi się do murów. Chcieli też kilku cieśli. Miejscowych mieli dość, „tylko nie umieją tego zrobić”. [8](https://www.digitale-sammlungen.de/de/view/bsb11490221?page=19)
 
 ![„De kleyne katte”](assets/list1454.webp)
 
-List gdańskich dowódców, przytoczony w książce z 1893 roku. [6](https://www.digitale-sammlungen.de/de/view/bsb11490221?page=19)
+List gdańskich dowódców, przytoczony w książce z 1893 roku. [8](https://www.digitale-sammlungen.de/de/view/bsb11490221?page=19)
 
 ## 1454–1772 · Pięciu z dwudziestu
 
 ### Marcin z młyna
 
-8 listopada 1521 roku na zamek przyszedł „pracowity Marcin”, młynarz spod Dębnicy. Przyprowadził starych, wiarygodnych świadków. Jego przywilej spłonął na wojnie. Starosta wystawił nowy. Marcin mógł łowić ryby małą siecią, „na własną miskę”. [7](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+8 listopada 1521 roku na zamek przyszedł „pracowity Marcin”, młynarz spod Dębnicy. Przyprowadził starych, wiarygodnych świadków. Jego przywilej spłonął na wojnie. Starosta wystawił nowy. Marcin mógł łowić ryby małą siecią, „na własną miskę”. [9](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ![„Pracowity Marcin”](assets/mlynarz1521.webp)
 
-Nowy przywilej młynarza, druk z 1935 roku. [7](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Nowy przywilej młynarza, druk z 1935 roku. [9](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ### Spór o kościół
 
 W 1570 roku starosta oddał kościół w Dębnicy luterańskiemu duchownemu z Człuchowa. Król uznał to potem za bezprawne. W 1616 roku kościół znów był katolicki. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/debnica-cmentarz.html)
 
+### Wieprz dla zamku
+
+W 1624 roku we wsi gospodarowało dwudziestu chłopów. Młynarz musiał co roku utuczyć wieprza dla załogi zamku. [2](http://web.archive.org/web/20200218163541/http://ugczluchow.pl:80/rys-historyczny-debnica.html)
+
 ### Rok 1664
 
-Po wojnie ze Szwedami królewscy urzędnicy zastali tu pięciu [gburów](https://adamzorib.github.io/czarne/slownik.html#gbur). Dawniej było ich dwudziestu. Każdy miał dawać owies, gęś i 25 jaj, „teraz dla ubóstwa nie oddają”. W pustych chałupach mieszkało sześciu ogrodników. Z trzech karczem działała jedna. [8](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+Po wojnie ze Szwedami królewscy urzędnicy zastali tu pięciu [gburów](https://adamzorib.github.io/czarne/slownik.html#gbur). Dawniej było ich dwudziestu. Każdy miał dawać owies, gęś i 25 jaj, „teraz dla ubóstwa nie oddają”. W pustych chałupach mieszkało sześciu ogrodników. Z trzech karczem działała jedna. [10](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
 ![„Dla ubóstwa nie oddają”](assets/opis1664.webp)
 
-Opis wsi po wojnie, wydanie z 1938 roku. [8](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+Opis wsi po wojnie, wydanie z 1938 roku. [10](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
-Młyn działał dalej. Człuchowianie mełli w nim słód na piwo. [9](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) Dziś to miejsce nazywa się Przytok. [1](https://pl.wikipedia.org/wiki/D%C4%99bnica_(wojew%C3%B3dztwo_pomorskie))
+Młyn działał dalej. Człuchowianie mełli w nim słód na piwo. Trzy inne młyny w okolicy leżały w gruzach. Po jednym „ledwie znaki widać”. [11](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) Dziś miejsce po młynie słodowym nazywa się Przytok. [1](https://pl.wikipedia.org/wiki/D%C4%99bnica_(wojew%C3%B3dztwo_pomorskie))
+
+### Jan Rymer
+
+W 1746 roku puste gospodarstwo dostał Jan Rymer. Co roku miał płacić trzydzieści guldenów i raz pojechać wozem do Gdańska. [2](http://web.archive.org/web/20200218163541/http://ugczluchow.pl:80/rys-historyczny-debnica.html) Riemerowie zostali we wsi na długo. Jeden z nich był potem sołtysem. [20](https://polona.pl/preview/4f9a3647-c6d0-495d-86cd-a246cb046044)
 
 ## 1772–1871 · Dom przy domu
 
-W 1773 roku pruscy urzędnicy naliczyli we wsi 203 osoby. Byli wśród nich katolicy i luteranie. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/debnica-cmentarz.html)
+W 1773 roku pruscy urzędnicy naliczyli we wsi 203 osoby. Byli wśród nich katolicy i luteranie. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/debnica-cmentarz.html) W 1789 roku opisano Dębnicę jako królewską wieś z katolickim kościołem i 24 domami. [12](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=188)
+
+![„Damnitz albo Damnica”](assets/topografia1789.webp)
+
+Hasło w opisie Prus. [12](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=188)
 
 ![Wieś i młyn pod lasem](assets/mapa17961802.webp)
 
-Damnitz z młynem nad strugą. Drogi biegną do Człuchowa. [11](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
+Damnitz z młynem nad strugą. Drogi biegną do Człuchowa. [14](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
 
 ### Plan z 1835 roku
 
-W 1835 roku geometra narysował Dębnicę dom po domu. Zagrody stoją po obu stronach jednej długiej ulicy, za nimi ciągną się wąskie ogrody. [12](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d)
+W 1835 roku geometra narysował Dębnicę dom po domu. Zagrody stoją po obu stronach jednej długiej ulicy, za nimi ciągną się wąskie ogrody. [15](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d)
 
 ![Każdy dom z osobna](assets/plan1835.webp)
 
-Plan wsi narysowany przy podziale ziemi. [12](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d)
+Plan wsi narysowany przy podziale ziemi. [15](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d)
+
+### Zające do wynajęcia
+
+W listopadzie 1834 roku leśnicy wydzierżawiali polowanie na polach Dębnicy i czterech sąsiednich wsi. Licytacja odbyła się po południu w człuchowskiej gospodzie „Pod Komturem”. [13](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=755)
 
 ### Dokąd do kościoła?
 
-Mąkowo i Płonica długo nie należały do żadnej katolickiej parafii. W 1836 roku urząd uznał, że tak być nie może, i przypisał je do Dębnicy. Ksiądz miał dostawać z każdego łanu korzec zboża. [13](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=445)
+Mąkowo i Płonica długo nie należały do żadnej katolickiej parafii. W 1836 roku urząd uznał, że tak być nie może, i przypisał je do Dębnicy. Mieszkańcy się zgodzili. Ksiądz miał dostawać z każdego łanu korzec zboża. [16](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=445)
+
+![„Do kościoła swojego wyznania”](assets/dekret1836.webp)
+
+Rozporządzenie o Mąkowie i Płonicy. [16](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=445)
+
+W 1868 roku Dębnica miała 560 mieszkańców. Katolików było 282, ewangelików 270. [17](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up) Tak zostało na długo. Raz było trochę więcej jednych, raz drugich. [22](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [24](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up)
 
 ### Wędrująca stodoła
 
-W lipcu 1870 roku nad okolicą przeszła burza z gradem. W Dębnicy wicher podniósł stodołę z fundamentu i przestawił ją o ponad dwa metry. [15](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77284554)
+W lipcu 1870 roku nad okolicą przeszła burza z gradem. W Dębnicy wicher podniósł stodołę z fundamentu i przestawił ją o ponad dwa metry. [18](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77284554)
 
 ## 1871–1918 · Siedemdziesiąt marek
 
 ### Maszyna do szycia
 
-W październiku 1879 roku do Johanna i Caroline Bartelów przyjechał agent Reinhold Hein. Kupili od niego maszynę do szycia na raty, za 105 marek. Potem przestali płacić. [17](https://archive.org/details/jbc.bj.uj.edu.pl.0081_NDIGCZAS040439_106854190)
+W październiku 1879 roku do Johanna i Caroline Bartelów przyjechał agent Reinhold Hein. Sprzedawał maszyny do szycia berlińskiej firmy. Kupili jedną na raty, za 105 marek. Potem zalegali z płaceniem i firma podała ich do sądu. [21](https://archive.org/details/jbc.bj.uj.edu.pl.0081_NDIGCZAS040439_106854190/page/n5/mode/1up)
 
-W sądzie twierdzili, że mieli zapłacić najwyżej tyle, co sąsiad Thiel. A Thiel dał za swoją 90. Agent przysiągł, że o sąsiedzie nie było mowy. Wtedy sam trafił przed sąd, oskarżony o fałszywą przysięgę. W styczniu 1883 roku został uniewinniony. [17](https://archive.org/details/jbc.bj.uj.edu.pl.0081_NDIGCZAS040439_106854190)
+Bronili się na dwa sposoby. Po pierwsze, maszynę kupiła żona, nie mąż. Po drugie, mieli zapłacić najwyżej tyle, co sąsiad Thiel. A Thiel dał za swoją 90. Agent przysiągł, że o sąsiedzie nie było mowy. Wtedy sam trafił przed sąd, oskarżony o fałszywą przysięgę. W styczniu 1883 roku został uniewinniony. [21](https://archive.org/details/jbc.bj.uj.edu.pl.0081_NDIGCZAS040439_106854190/page/n5/mode/1up)
 
 ### Głosowanie w Jaromierzu
 
-W 1893 roku mieszkańcom Dębnicy kazano głosować w szkole w Jaromierzu. Dębnica miała 635 mieszkańców, tamta gmina 88. Ktoś napisał skargę: chodziło o to, żeby dębniczanom nie chciało się iść. Komisja sejmowa skargę odrzuciła. [22](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775)
+W 1893 roku mieszkańcom Dębnicy kazano głosować w szkole w Jaromierzu. Dębnica miała 635 mieszkańców, tamta gmina 88. Ktoś napisał skargę: chodziło o to, żeby dębniczanom nie chciało się iść. Komisja sejmowa skargę odrzuciła. [26](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775)
 
 ![„Skarga okazuje się bezzasadna”](assets/wybory1894.webp)
 
-Druk pruskiego sejmu o głosowaniu w Jaromierzu. [22](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775)
+Druk pruskiego sejmu o głosowaniu w Jaromierzu. [26](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775)
+
+### Nowy kościół
+
+Na początku października 1894 roku uroczyście poświęcono nowy katolicki kościół. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_232_247771) Stoi do dziś. Zostawiono przy nim starą drewnianą wieżę, węższą u góry niż u dołu. [36](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35502_300.11667181)
 
 ### Wpis ołówkiem
 
-Kasimir Röhl woził mleko z Dębnicy do mleczarni w Człuchowie. W sierpniu 1895 roku dopisał w książce mlecznej prośbę: gospodarz chce siedemdziesiąt marek zaliczki. Mleczarnia wypłaciła. Röhl wymazał wpis i jeszcze tego samego dnia zniknął z pieniędzmi. [23](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_198_257489)
+Kasimir Röhl woził mleko z Dębnicy do mleczarni w Człuchowie. W sierpniu 1895 roku dopisał w książce mlecznej prośbę: gospodarz chce siedemdziesiąt marek zaliczki. Mleczarnia wypłaciła. Röhl wymazał wpis i jeszcze tego samego dnia zniknął z pieniędzmi. [27](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_198_257489/page/n4/mode/1up)
 
 ### Major von Gregory
 
-We wrześniu 1896 roku we wsi stało wojsko. Potem do dwóch gazet przyszło piękne podziękowanie za gościnę. Podpisał je major von Gregory. Do listu dołączono znaczki za druk. Wojsko odpowiedziało, że takiego majora nie ma. Sprawą zajął się prokurator. [24](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72283465/page/n1/mode/1up)
+We wrześniu 1896 roku we wsi stało wojsko. Potem do dwóch gazet przyszło piękne podziękowanie za gościnę. Podpisał je major von Gregory. Do listu dołączono znaczki za druk. Wojsko odpowiedziało, że takiego majora nie ma. Sprawą zajął się prokurator. [28](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72283465/page/n1/mode/1up)
 
 ![„Dosyć głupi żart”](assets/zart1896.webp)
 
-Notatka o majorze von Gregory. [24](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72283465/page/n1/mode/1up)
+Notatka o majorze von Gregory. [28](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72283465/page/n1/mode/1up)
 
 ### Pożar u Thiela
 
-W październiku 1896 roku w nocy zapaliła się stajnia Hieronimusa Thiela. Ogień przeszedł na stodołę, a potem do sąsiada. Spłonęło pięć budynków krytych słomą, a w nich 18 świń, młode bydło i trzy źrebięta. [25](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_247_257810/page/n2/mode/1up)
+W październiku 1896 roku w nocy zapaliła się stajnia Hieronimusa Thiela. Ogień przeszedł na stodołę, a potem do sąsiada. Spłonęło pięć budynków krytych słomą, a w nich 18 świń, młode bydło i trzy źrebięta. [29](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_247_257810/page/n2/mode/1up) Wiosną Thiel chciał sprzedać plac przy szosie, z domem i nową murowaną piekarnią. Zachwalał, że to dobre miejsce na sklep z wyszynkiem. [31](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_097_264461)
+
+### Trzydzieści marek za konia
+
+W czerwcu 1897 roku w Człuchowie odbył się pokaz zwierząt. Gospodarz Riemer z Dębnicy dostał trzydzieści marek nagrody za konia do pracy w polu. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507)
 
 ### Chata za opiekę
 
-Stary Richter oddał swoją chatę małżeństwu Weberów. W zamian mieli go utrzymywać do śmierci. Po trzech i pół roku zmarł. We wsi zaczęto mówić, że go bili. Ciało wykopano. Lekarze stwierdzili zapalenie płuc, ale i ciężkie obrażenia. W październiku 1897 roku sąd w Chojnicach skazał męża na trzy miesiące więzienia, a żonę na miesiąc. [27](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_237_264760) [28](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72238129)
+Stary Richter oddał swoją chatę małżeństwu Weberów. W zamian mieli go utrzymywać do śmierci. Po trzech i pół roku zmarł. We wsi zaczęto mówić, że go bili. Sąsiedzi mówili też, że skarżył się na głód. Ciało wykopano. Lekarze stwierdzili zapalenie płuc, ale i ciężkie obrażenia. W październiku 1897 roku sąd w Chojnicach skazał męża na trzy miesiące więzienia, a żonę na miesiąc. [33](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_237_264760) [34](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72238129/page/n1/mode/1up)
 
 ### Żwirownia
 
-Na początku XX wieku gospodarz Born kopał żwir. Obok wielkiego głazu znalazł dwa szkielety. Przy każdym leżał mały żelazny nożyk. Sołtys Riemer wysłał noże i czaszki do muzeum w Gdańsku. Uznano, że to groby z wczesnego średniowiecza. [16](https://polona.pl/preview/4f9a3647-c6d0-495d-86cd-a246cb046044)
+Na początku XX wieku gospodarz Born kopał żwir. Obok wielkiego głazu znalazł dwa szkielety. Przy każdym leżał mały żelazny nożyk. Sołtys Riemer wysłał noże i czaszki do muzeum w Gdańsku. Uznano, że to groby z wczesnego średniowiecza. [20](https://polona.pl/preview/4f9a3647-c6d0-495d-86cd-a246cb046044)
 
 ![Dwa szkielety przy kamieniu](assets/szkielety1902.webp)
 
-Wpis w sprawozdaniu muzeum w Gdańsku. [16](https://polona.pl/preview/4f9a3647-c6d0-495d-86cd-a246cb046044)
+Wpis w sprawozdaniu muzeum w Gdańsku. [20](https://polona.pl/preview/4f9a3647-c6d0-495d-86cd-a246cb046044)
+
+### Kolejka, której nie było
+
+W 1898 roku planowano kolejkę wąskotorową z Człuchowa przez Dębnicę i Mosiny aż do Jastrowia. [19](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302) Na mapie z 1935 roku jej nie ma. [39](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+
+![Wieś i młyn słodowy](assets/mapa1935.webp)
+
+Damnitz i Malzmühle na mapie 1∶25 000. [39](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
 
 ### Elly
 
-W 1903 roku Elly Schülke z Dębnicy, córka nauczyciela, wyszła za Heinricha Tessenowa. Mąż został później jednym z najbardziej znanych architektów w Niemczech. [29](https://www.digitale-sammlungen.de/de/view/bsb00108175?page=68)
+W 1903 roku Elly Schülke z Dębnicy, córka nauczyciela, wyszła za Heinricha Tessenowa. Mąż został później jednym z najbardziej znanych architektów w Niemczech. Elly zaginęła w 1945 roku podczas ucieczki przed frontem. [35](https://www.digitale-sammlungen.de/de/view/bsb00108175?page=68)
 
 ## 1918–1945 · Czterdzieścioro ośmioro
 
 ### Dwie szkoły
 
-W 1927 roku wieś miała dwie szkoły, ewangelicką i katolicką. Każda miała jedną klasę, jednego nauczyciela i dokładnie 48 dzieci. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
+W 1927 roku wieś miała dwie szkoły, ewangelicką i katolicką. Każda miała jedną klasę, jednego nauczyciela i dokładnie 48 dzieci. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
+
+![Dwa razy 48](assets/szkoly1927.webp)
+
+Obie szkoły w spisie szkół. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
 
 ### Jan Riemer
 
-Jan Riemer, syn gospodarza z Dębnicy, urodził się w 1876 roku. Studiował we Wrocławiu. [31](https://archive.org/details/IA41548224_0160) W wolnej Polsce był kuratorem szkolnym w Toruniu, a potem uczył w Wyższej Szkole Handlowej w Warszawie. [2](http://web.archive.org/web/20200218163541/http://ugczluchow.pl:80/rys-historyczny-debnica.html)
+Jan Riemer, syn gospodarza z Dębnicy, urodził się w 1876 roku. Studiował we Wrocławiu. [37](https://archive.org/details/IA41548224_0160) W wolnej Polsce był kuratorem szkolnym w Toruniu, a potem uczył w Wyższej Szkole Handlowej w Warszawie. [2](http://web.archive.org/web/20200218163541/http://ugczluchow.pl:80/rys-historyczny-debnica.html)
 
 ### Luty 1945
 
-20 lutego 1945 roku wieś sfotografowano z samolotu. [34](https://www.digitale-sammlungen.de/de/view/bsb00093281?page=62) Pięć dni później radziecki komunikat wymienił Dębnicę wśród zajętych miejscowości. [35](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70796)
+20 lutego 1945 roku wieś sfotografowano z samolotu. [40](https://www.digitale-sammlungen.de/de/view/bsb00093281?page=62) Pięć dni później radziecki komunikat wymienił Dębnicę wśród zajętych miejscowości. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70796)
 
 ## Od 1945 · Podzielić sprawiedliwie
 
 ### „Przełom”
 
-Po wojnie powstała tu spółdzielnia rolnicza „Przełom”. Jej przewodniczący, Henryk Lamot, pisał do gazety. W 1952 roku premier wręczył mu za to Brązowy Krzyż Zasługi. [37](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66672)
+Po wojnie powstała tu spółdzielnia rolnicza „Przełom”. Jej przewodniczący, Henryk Lamot, pisał do gazety. W 1952 roku premier wręczył mu za to Brązowy Krzyż Zasługi. [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66672)
 
 ### Spalona szkoła
 
-W 1965 roku odbudowywano szkołę, która spłonęła. [38](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65917) Od czego się zapaliła, gazeta nie podała.
+W 1965 roku odbudowywano szkołę, która spłonęła. [44](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65917) Od czego się zapaliła, gazeta nie podała.
+
+### Żniwa w niedzielę
+
+W 1971 roku młodzi z miejscowego koła pomagali przy żniwach przez całe lato. Najwięcej w niedziele i święta, w państwowych gospodarstwach. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71201)
 
 ### Ziemniaki
 
-We wrześniu 1972 roku Władysław Majoch sprzedał 64 tony, najpewniej ziemniaków. „Czy takiemu rolnikowi nie należałoby pomóc przy wykopkach?”, pytał dziennikarz. [39](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72027)
+We wrześniu 1972 roku Władysław Majoch sprzedał 64 tony, najpewniej ziemniaków. „Czy takiemu rolnikowi nie należałoby pomóc przy wykopkach?”, pytał dziennikarz. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72027) W 1985 roku gazeta pochwaliła Stanisława Ślęzaka. Zebrał ponad trzydzieści ton z hektara, dwa razy więcej, niż wynosiła średnia w województwie. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3391)
 
 ### Parafia
 
-W 1986 roku Dębnica została siedzibą parafii. Należą do niej między innymi Mosiny. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/debnica-cmentarz.html) Dzisiejszy kościół poświęcono w październiku 1894 roku. [26](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_232_247771) Wieża jest starsza. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35502_300.11667181)
+W 1986 roku Dębnica została siedzibą parafii. Należą do niej między innymi Mosiny. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/debnica-cmentarz.html)
+
+### Trzy cmentarze
+
+We wsi są trzy cmentarze i wszystkie pamiętają niemieckie czasy. W 2002 roku w zapadniętym grobowcu leżała połamana parasolka i płyty gipsowe. „Zniknęła nawet aluminiowa trumna”, mówili mieszkańcy. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67391)
 
 ### 650 lat
 
-W 2002 roku wieś świętowała 650 lat od przywileju. „Wysłannik komtura” wręczył sołtysowi Zenonowi Pszturowi akt lokacyjny. Na loterii każdy los wygrywał. Można było dostać gaśnicę, taboret albo sto kilogramów węgla. [40](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67407)
+W 2002 roku wieś świętowała 650 lat od przywileju. „Wysłannik komtura” wręczył sołtysowi Zenonowi Pszturowi akt lokacyjny. Na loterii każdy los wygrywał. Można było dostać gaśnicę, taboret albo sto kilogramów węgla. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67407)
 
-Rok później na dożynkach zjedzono 180 litrów grochówki i 250 litrów bigosu. Starościna Elżbieta Bachan podała chleb ze słowami: „Proszę podzielić ten chleb sprawiedliwie, co nie znaczy, że po równo”. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74582)
+We wrześniu tego samego roku dębniczanie zrobili wielką babę ze słomy. Pojechała na dożynki do Mosin. Jej partner, zrobiony w Jęcznikach, został w domu. „Słomianej wdowie nie brakuje adoratorów”, zażartowała gazeta. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417)
+
+Rok później na dożynkach zjedzono 180 litrów grochówki i 250 litrów bigosu. Starościna Elżbieta Bachan podała chleb ze słowami: „Proszę podzielić ten chleb sprawiedliwie, co nie znaczy, że po równo”. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74582)
+
+### Woda na głównej ulicy
+
+W marcu 2005 roku po odwilży główną ulicą płynęły potoki. Droga za kościołem zamieniła się w staw. „Sił natury nie powstrzymamy”, powiedział sekretarz gminy. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81775) Dwa lata później majowy przymrozek zniszczył w sadach prawie wszystkie pąki. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82052)
 
 ### Kręgi w zbożu
 
-W sierpniu 2005 roku ktoś wydeptał w zbożu dwa koła połączone korytarzem. Badaczka takich zjawisk uznała, że to żart. Wystarczył sznurek i kawałek deski. [42](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81952)
+W sierpniu 2005 roku ktoś wydeptał w zbożu dwa koła połączone korytarzem. Badaczka takich zjawisk uznała, że to żart. Wystarczył sznurek i kawałek deski. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81952)
 
 ### Autobus z Płonicy
 
-W lutym 2007 roku wybierano sołtysa. Na zebranie przyszło dwudziestu dębniczan. Płoniczan było około pięćdziesięciu, bo przywiózł ich gminny autobus. „Wyszło na to, że naszego sołtysa wybrali mieszkańcy Płonicy”, mówiła jedna z kobiet. [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82040) Wkrótce Płonica dostała własnego sołtysa. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82623)
+W lutym 2007 roku wybierano sołtysa. Na zebranie przyszło dwudziestu dębniczan. Płoniczan było około pięćdziesięciu, bo przywiózł ich gminny autobus. „Wyszło na to, że naszego sołtysa wybrali mieszkańcy Płonicy”, mówiła jedna z kobiet. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82040) Wkrótce Płonica dostała własnego sołtysa. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82623)
 
 ### Dziś
 
-W 2025 roku Dębnica miała 310 mieszkańców. [1](https://pl.wikipedia.org/wiki/D%C4%99bnica_(wojew%C3%B3dztwo_pomorskie)) „Kiedyś były trzy auta we wsi, a teraz po trzy stoją na jednym podwórku”, mówił sołtys w 2010 roku. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82623)
+W 2025 roku Dębnica miała 310 mieszkańców. [1](https://pl.wikipedia.org/wiki/D%C4%99bnica_(wojew%C3%B3dztwo_pomorskie)) „Kiedyś były trzy auta we wsi, a teraz po trzy stoją na jednym podwórku”, mówił sołtys w 2010 roku. Z czterdziestu gospodarzy zostało kilkunastu, a pól uprawia się tyle samo. Brakowało mu tylko chodnika przez wieś. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82623)
 
 ## Kalendarium
 
@@ -190,59 +252,77 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **29 VIII 1352** — Przywilej dla sołtysa Wilhelma. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-**24 II 1454** — Gdańscy dowódcy proszą o małą kotkę. [6](https://www.digitale-sammlungen.de/de/view/bsb11490221?page=19)
+**1426** — Kopiec na brzegu, znak „na wieczność”. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-**8 XI 1521** — Nowy przywilej młynarza Marcina. [7](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+**24 II 1454** — Gdańscy dowódcy proszą o małą kotkę. [8](https://www.digitale-sammlungen.de/de/view/bsb11490221?page=19)
+
+**8 XI 1521** — Nowy przywilej młynarza Marcina. [9](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 **1570** — Starosta oddaje kościół luterańskiemu duchownemu. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/debnica-cmentarz.html)
 
-**1664** — Pięciu gburów zamiast dwudziestu. [8](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+**1624** — Młynarz tuczy wieprza dla zamku. [2](http://web.archive.org/web/20200218163541/http://ugczluchow.pl:80/rys-historyczny-debnica.html)
 
-**1835** — Plan wsi, dom po domu. [12](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d)
+**1664** — Pięciu gburów zamiast dwudziestu. [10](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
-**26 V 1836** — Mąkowo i Płonica przypisane do kościoła w Dębnicy. [13](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=445)
+**1746** — Jan Rymer bierze puste gospodarstwo. [2](http://web.archive.org/web/20200218163541/http://ugczluchow.pl:80/rys-historyczny-debnica.html)
 
-**VII 1870** — Wicher przestawia stodołę. [15](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77284554)
+**12 XI 1834** — Licytacja polowania. [13](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=755)
 
-**X 1879** — Bartelowie kupują maszynę na raty. [17](https://archive.org/details/jbc.bj.uj.edu.pl.0081_NDIGCZAS040439_106854190)
+**1835** — Plan wsi, dom po domu. [15](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d)
 
-**29 I 1883** — Agent Hein zostaje uniewinniony. [17](https://archive.org/details/jbc.bj.uj.edu.pl.0081_NDIGCZAS040439_106854190)
+**26 V 1836** — Mąkowo i Płonica przypisane do kościoła w Dębnicy. [16](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=445)
 
-**1893** — Dębniczanie mają głosować w Jaromierzu. [22](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775)
+**VII 1870** — Wicher przestawia stodołę. [18](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77284554)
 
-**X 1894** — Poświęcenie dzisiejszego kościoła. [26](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_232_247771)
+**X 1879** — Bartelowie kupują maszynę na raty. [21](https://archive.org/details/jbc.bj.uj.edu.pl.0081_NDIGCZAS040439_106854190/page/n5/mode/1up)
 
-**21 VIII 1895** — Röhl znika z siedemdziesięcioma markami. [23](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_198_257489)
+**29 I 1883** — Agent Hein zostaje uniewinniony. [21](https://archive.org/details/jbc.bj.uj.edu.pl.0081_NDIGCZAS040439_106854190/page/n5/mode/1up)
 
-**IX 1896** — Fałszywe podziękowanie majora. [24](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72283465/page/n1/mode/1up)
+**1893** — Dębniczanie mają głosować w Jaromierzu. [26](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775)
 
-**X 1896** — Pożar u Thiela. [25](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_247_257810/page/n2/mode/1up)
+**X 1894** — Poświęcenie dzisiejszego kościoła. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_232_247771)
 
-**X 1897** — Wyrok w sprawie starego Richtera. [27](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_237_264760)
+**21 VIII 1895** — Röhl znika z siedemdziesięcioma markami. [27](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_198_257489/page/n4/mode/1up)
 
-**1903** — Elly Schülke wychodzi za architekta Tessenowa. [29](https://www.digitale-sammlungen.de/de/view/bsb00108175?page=68)
+**IX 1896** — Fałszywe podziękowanie majora. [28](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72283465/page/n1/mode/1up)
 
-**1 V 1927** — Dwie szkoły po 48 dzieci. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
+**X 1896** — Pożar u Thiela. [29](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_247_257810/page/n2/mode/1up)
 
-**25 II 1945** — Komunikat o zajęciu Dębnicy. [35](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70796)
+**10 VI 1897** — Nagroda dla Riemera za konia. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507)
 
-**VII 1952** — Krzyż Zasługi dla Henryka Lamota. [37](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66672)
+**X 1897** — Wyrok w sprawie starego Richtera. [33](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_237_264760)
 
-**VIII 1965** — Odbudowa spalonej szkoły. [38](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65917)
+**1898** — Plan kolejki do Jastrowia. [19](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302)
 
-**IX 1972** — Majoch sprzedaje 64 tony. [39](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72027)
+**1903** — Elly Schülke wychodzi za architekta Tessenowa. [35](https://www.digitale-sammlungen.de/de/view/bsb00108175?page=68)
+
+**1 V 1927** — Dwie szkoły po 48 dzieci. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
+
+**25 II 1945** — Komunikat o zajęciu Dębnicy. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70796)
+
+**VII 1952** — Krzyż Zasługi dla Henryka Lamota. [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66672)
+
+**VIII 1965** — Odbudowa spalonej szkoły. [44](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65917)
+
+**1971** — Młodzi pomagają przy żniwach. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71201)
+
+**IX 1972** — Majoch sprzedaje 64 tony. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72027)
 
 **28 VIII 1986** — Powstaje parafia. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/debnica-cmentarz.html)
 
-**VII 2002** — Obchody 650-lecia. [40](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67407)
+**VII 2002** — Obchody 650-lecia. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67407)
 
-**IX 2003** — Dożynki gminne. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74582)
+**IX 2002** — Baba ze słomy jedzie do Mosin. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417)
 
-**VIII 2005** — Kręgi w zbożu. [42](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81952)
+**IX 2003** — Dożynki gminne. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74582)
 
-**II 2007** — Autobus z wyborcami. [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82040)
+**III 2005** — Potoki na głównej ulicy. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81775)
 
-**20 V 2009** — Otwarcie Orlika obok stadionu Korala. [44](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82355)
+**VIII 2005** — Kręgi w zbożu. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81952)
+
+**II 2007** — Autobus z wyborcami. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82040)
+
+**20 V 2009** — Otwarcie Orlika obok stadionu Korala. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82355)
 
 ## Liczby, nazwy, osoby
 
@@ -253,13 +333,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | Rok | Osoby | Co policzono |
 |---|---|---|
 | 1773 | 203 | Kataster po rozbiorze. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/debnica-cmentarz.html) |
-| 1789 | 24 dymy | Domy z kominem. [10](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=188) |
+| 1789 | 24 dymy | Domy z kominem. [12](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=188) |
 | 1818 | 232 | 39 domów. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/debnica-cmentarz.html) |
-| 1868 | 560 | 61 domów. 282 katolików, 270 ewangelików. [14](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up) |
-| 1885 | 635 | 320 katolików, 315 ewangelików. [18](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) |
-| 1895 | 620 | 328 katolików, 292 ewangelików. [19](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
-| 1905 | 673 | Najwięcej w znanych spisach. 358 ewangelików, 315 katolików. [20](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) |
-| 1910 | 626 | 332 ewangelików, 293 katolików. [21](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) |
+| 1868 | 560 | 61 domów. 282 katolików, 270 ewangelików. [17](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up) |
+| 1885 | 635 | 320 katolików, 315 ewangelików. [22](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) |
+| 1895 | 620 | 328 katolików, 292 ewangelików. [23](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
+| 1905 | 673 | Najwięcej w znanych spisach. 358 ewangelików, 315 katolików. [24](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) |
+| 1910 | 626 | 332 ewangelików, 293 katolików. [25](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) |
 | 1925 | 605 | 308 katolików, 297 ewangelików. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/debnica-cmentarz.html) |
 | 2025 | 310 | Dane gminy. [1](https://pl.wikipedia.org/wiki/D%C4%99bnica_(wojew%C3%B3dztwo_pomorskie)) |
 
@@ -291,17 +371,23 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Władysław Majoch** — sprzedał 64 tony w jeden miesiąc
 
+**Stanisław Ślęzak** — rekordowe ziemniaki
+
+**Jan Rymer** — gospodarz w 1746 roku
+
+**Riemer** — hodowca koni, nagroda w 1897 roku
+
 **Zenon Psztur** — sołtys w czasie jubileuszu
 
 **Elżbieta Bachan** — starościna dożynek w 2003 roku
 
 ### Gdzie szukać śladów rodziny?
 
-W niemieckich wykazach szukaj zestawu *Damnitz, Kreis Schlochau*. Wieś o tej nazwie była też koło Pyrzyc. Młyn w Przytoku zapisywano jako *Malzmühle* albo *Mahlsmühle*. [36](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
+W niemieckich wykazach szukaj zestawu *Damnitz, Kreis Schlochau*. Wieś o tej nazwie była też koło Pyrzyc. Młyn w Przytoku zapisywano jako *Malzmühle* albo *Mahlsmühle*. [42](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
 
-W 1910 roku katolicy i ewangelicy należeli do parafii w Człuchowie, po niemiecku Schlochau. Urząd stanu cywilnego był w Jęcznikach Wielkich, po niemiecku Groß Jenznick. [21](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up)
+W 1910 roku katolicy i ewangelicy należeli do parafii w Człuchowie, po niemiecku Schlochau. Urząd stanu cywilnego był w Jęcznikach Wielkich, po niemiecku Groß Jenznick. [25](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [46](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [58](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -313,35 +399,35 @@ Dotknij punktu na mapie, aby poznać jego związek z Dębnicą. Możesz przeł�
 
 ### Dębnica (Damnitz)
 
-Wieś wzdłuż jednej długiej ulicy. [12](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d)
+Wieś wzdłuż jednej długiej ulicy. [15](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d)
 
 ### Człuchów (Schlochau)
 
-Do 1986 roku katolicka parafia Dębnicy. [21](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) [3](https://poewangelicku.pl/przewodnik/dziedzictwo/debnica-cmentarz.html)
+Do 1986 roku katolicka parafia Dębnicy. [25](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) [3](https://poewangelicku.pl/przewodnik/dziedzictwo/debnica-cmentarz.html)
 
 ### Przytok (Malzmühle)
 
-Dawny młyn. W 1664 roku człuchowianie mełli w nim słód na piwo. [9](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+Dawny młyn. W 1664 roku człuchowianie mełli w nim słód na piwo. [11](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
 ### Jaromierz (Klausfelde)
 
-Tu w 1893 roku kazano głosować mieszkańcom Dębnicy. [22](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775)
+Tu w 1893 roku kazano głosować mieszkańcom Dębnicy. [26](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775)
 
 ### Płonica (Platendienst)
 
-Stąd w 2007 roku przyjechał autobus z wyborcami. [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82040)
+Stąd w 2007 roku przyjechał autobus z wyborcami. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82040)
 
 ### Mąkowo (Mankau)
 
-Od 1836 roku tutejsi katolicy należeli do kościoła w Dębnicy. [13](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=445)
+Od 1836 roku tutejsi katolicy należeli do kościoła w Dębnicy. [16](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=445)
 
 ### Jęczniki (Groß Jenznick)
 
-W 1910 roku urząd stanu cywilnego dla Dębnicy. [21](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up)
+W 1910 roku urząd stanu cywilnego dla Dębnicy. [25](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up)
 
 ### Wierzchowo (Firchau)
 
-W 1910 roku siedziba okręgu urzędowego. [21](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up)
+W 1910 roku siedziba okręgu urzędowego. [25](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up)
 
 ### Mosiny (Mossin)
 
@@ -355,45 +441,45 @@ Mapa z 1935 roku. Zaczynamy na środku wsi, schodzimy nad strugę i do młyna
 
 ### Środek wsi (Dorfmitte)
 
-Tu krzyżują się droga przez wieś i droga do Człuchowa. [33](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+Tu krzyżują się droga przez wieś i droga do Człuchowa. [39](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
 
 ### Zagrody (Gehöfte)
 
-W 1835 roku też stały w rzędzie po obu stronach ulicy. [12](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) [33](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+W 1835 roku też stały w rzędzie po obu stronach ulicy. [15](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) [39](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
 
 ### Droga do Człuchowa (Weg nach Schlochau)
 
-Tędy Kasimir Röhl woził mleko. [23](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_198_257489) [33](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+Tędy Kasimir Röhl woził mleko. [27](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_198_257489/page/n4/mode/1up) [39](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
 
 ### Wąwóz strugi (Bachtal)
 
-Struga płynie na południe od wsi, w stronę młyna. [33](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+Struga płynie na południe od wsi, w stronę młyna. [39](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
 
 ### Młyn słodowy (Malzmühle)
 
-Dziś Przytok. W 1521 roku młynarz Marcin dostał tu nowy przywilej. [7](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) [33](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+Dziś Przytok. W 1521 roku młynarz Marcin dostał tu nowy przywilej. [9](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) [39](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
 
 ### Droga do Wierzchowa (Weg nach Firchau)
 
-Prowadzi przez Mąkowo. [33](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+Prowadzi przez Mąkowo. [39](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
 
 ### Zagrody wśród pól (zu Damnitz)
 
-Takie gospodarstwa powstały poza wsią. [33](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+Takie gospodarstwa powstały poza wsią. [39](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
 
 ### Droga do Jęcznik (Weg nach Jenznick)
 
-Tędy jechało się do urzędu stanu cywilnego. [21](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) [33](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+Tędy jechało się do urzędu stanu cywilnego. [25](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) [39](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
 
 ## Damnitz im Kreis Schlochau
 
 Dębnica, bis 1945 Damnitz, erhielt am 29. August 1352 ihre Handfeste. Komtur Ludolf Hake verlieh dem Schulzen Wilhelm 62 Hufen. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Älter ist wohl die Handfeste der Mühle für Claukoni, genannt Kassube. Der Herausgeber setzt sie auf 1348. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Ein Dorfplan von 1835 zeigt die Höfe zu beiden Seiten der Straße. [12](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) Die heutige Kirche wurde 1894 geweiht, der Turm ist älter. [26](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_232_247771) [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35502_300.11667181)
+Ein Dorfplan von 1835 zeigt die Höfe zu beiden Seiten der Straße. [15](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) Die heutige Kirche wurde 1894 geweiht, der Turm ist älter. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_232_247771) [36](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35502_300.11667181)
 
-Einwohner: 560 im Jahr 1868, 635 im Jahr 1885, 620 im Jahr 1895, 673 im Jahr 1905, 626 im Jahr 1910. [14](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up) [18](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [19](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) [20](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) [21](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up)
+Einwohner: 560 im Jahr 1868, 635 im Jahr 1885, 620 im Jahr 1895, 673 im Jahr 1905, 626 im Jahr 1910. [17](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up) [22](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [23](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) [24](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) [25](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up)
 
-Zur Familienforschung 1910: Standesamt Groß Jenznick, evangelisches und katholisches Kirchspiel Schlochau. [21](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up)
+Zur Familienforschung 1910: Standesamt Groß Jenznick, evangelisches und katholisches Kirchspiel Schlochau. [25](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up)
 
 ## Źródła i opracowania
 
@@ -414,127 +500,163 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 5. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 24](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · ŁAC  
    S. 38–39 (obrazy 60–61): komtur Johannes de Barkenfelt nadaje młyn w Dampnitz Claukoniemu zwanemu Kassube; data 1348 (?), w księdze 1368. — Odczyt ze skanu · XII 2026
 
-6. [M. Baltzer, Zur Geschichte des Danziger Kriegswesens im 14. und 15. Jahrhundert, Gdańsk 1893](https://www.digitale-sammlungen.de/de/view/bsb11490221?page=19) · DE  
+6. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 55](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   S. 70–71: dobra Platendienst (Płonica) między Dębnicą, Buchholz i Mossin, 1356, z objaśnieniem nazwy. — Tekst rozpoznany maszynowo · XII 2026
+
+7. [P. Panske, Handfesten der Komturei Schlochau, 1921, dokument z 1426 r.](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   S. 183 (obraz 205): połów w jeziorze „vonn Damnitz, anders Manikow genandt”, zakaz jazów w nurcie. — Odczyt ze skanu · XII 2026
+
+8. [M. Baltzer, Zur Geschichte des Danziger Kriegswesens im 14. und 15. Jahrhundert, Gdańsk 1893](https://www.digitale-sammlungen.de/de/view/bsb11490221?page=19) · DE  
    S. 19: list Corta von Dalen i Hansa Peckowa „vor Damenitz”, przypis 4; „die kleine Katze” do szturmu. — Odczyt ze skanu · XII 2026
 
-7. [Documenta Capitaneatus Slochoviensis, wyd. P. Panske, Fontes 28, 1935, nr 6](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · ŁAC  
+9. [Documenta Capitaneatus Slochoviensis, wyd. P. Panske, Fontes 28, 1935, nr 6](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · ŁAC  
    S. 6–7 (obrazy 28–29): „Privilegium molendinatoris Dembnicensis”, starosta Jan Zaremba, Człuchów, 8 XI 1521. — Odczyt ze skanu · XII 2026
 
-8. [J. Paczkowski (wyd.), Opis królewszczyzn w województwach chełmińskim, pomorskim i malborskim w roku 1664, 1938](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) · PL  
+10. [J. Paczkowski (wyd.), Opis królewszczyzn w województwach chełmińskim, pomorskim i malborskim w roku 1664, 1938](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) · PL  
    S. 155 (obraz 173): „Wieś Dęmbnica”, cały opis. — Odczyt ze skanu · XII 2026
 
-9. [J. Paczkowski (wyd.), Opis królewszczyzn w województwach chełmińskim, pomorskim i malborskim w roku 1664, 1938](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) · PL  
+11. [J. Paczkowski (wyd.), Opis królewszczyzn w województwach chełmińskim, pomorskim i malborskim w roku 1664, 1938](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) · PL  
    S. 178 (obraz 196): „Młyn Dambnicki słodowy”. — Odczyt ze skanu · XII 2026
 
-10. [J. F. Goldbeck, Volständige Topographie des Königreichs Preussen, cz. II, 1789](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=188) · DE  
+12. [J. F. Goldbeck, Volständige Topographie des Königreichs Preussen, cz. II, 1789](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=188) · DE  
    S. 40: „Damnitz oder Damnica”, wieś królewska z katolickim kościołem filialnym Człuchowa, 24 dymy. — Odczyt ze skanu · XII 2026
 
-11. [F. L. von Schroetter, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, ark. XIV, 1796–1802](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
+13. [Oeffentlicher Anzeiger, dodatek do Amtsblatt der Kgl. Regierung zu Marienwerder, 1834](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=755) · DE  
+   S. 399: licytacja dzierżawy polowania na polach Dębnicy i sąsiednich wsi, 12 XI 1834. — Odczyt ze skanu · XII 2026
+
+14. [F. L. von Schroetter, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, ark. XIV, 1796–1802](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
    Damnitz, „Damnitzer M.” i Mankau na południe od Człuchowa. Serwis Mapster. — Odczyt ze skanu · XII 2026
 
-12. [K. Kasiske, Ordenskomturei Schlochau, [1938]](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) · MAPA  
+15. [K. Kasiske, Ordenskomturei Schlochau, [1938]](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) · MAPA  
    S. 21 (obraz 27): „Plan von Damnitz vom Jahre 1835 (Angerdorf)”. — Odczyt ze skanu · XII 2026
 
-13. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1836](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=445) · DE  
+16. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1836](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=445) · DE  
    S. 171–172: dekret wcielający katolików z Mankau i Platendienst do kościoła filialnego w Damnitz, 26 V 1836. — Odczyt ze skanu · XII 2026
 
-14. [J. Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder, 1868](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up) · DE  
+17. [J. Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder, 1868](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up) · DE  
    S. 128–129, nr 48: 6209,59 morgi, 147 budynków, 61 domów, 560 mieszkańców. — Odczyt ze skanu · XII 2026
 
-15. [Thorner Zeitung, 19 VII 1870](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77284554) · DE  
+18. [Thorner Zeitung, 19 VII 1870](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77284554) · DE  
    Dział „Provinzielles”, korespondencja z Człuchowa: wichura przesunęła w Dębnicy stodołę o 7–8 stóp. — Tekst rozpoznany maszynowo · XII 2026
 
-16. [Amtlicher Bericht über die Verwaltung der Naturhistorischen, Archaeologischen und Ethnologischen Sammlungen des Westpreussischen Provinzial-Museums, sprawozdanie za 1902 r.](https://polona.pl/preview/4f9a3647-c6d0-495d-86cd-a246cb046044) · DE  
+19. [Der Gesellige (Grudziądz), nr 241, 14 X 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302) · DE  
+   Plan kolejki wąskotorowej Schlochau–Damnitz–Mossin–Steinborn–Schildberg i dalej do Jastrow. — Tekst rozpoznany maszynowo · XII 2026
+
+20. [Amtlicher Bericht über die Verwaltung der Naturhistorischen, Archaeologischen und Ethnologischen Sammlungen des Westpreussischen Provinzial-Museums, sprawozdanie za 1902 r.](https://polona.pl/preview/4f9a3647-c6d0-495d-86cd-a246cb046044) · DE  
    S. 40 (obraz 41): w Damnitz gospodarz Born znajduje dwa szkielety z nożykami; sołtys Riemer odsyła je do muzeum. — Odczyt ze skanu · XII 2026
 
-17. [Posener Zeitung, 2 II 1883](https://archive.org/details/jbc.bj.uj.edu.pl.0081_NDIGCZAS040439_106854190) · DE  
-   Proces agenta maszyn do szycia Reinholda Heina po sprzedaży maszyny Bartelom w Dębnicy. — Tekst rozpoznany maszynowo · XII 2026
+21. [Posener Zeitung, nr 81, 2 II 1883](https://archive.org/details/jbc.bj.uj.edu.pl.0081_NDIGCZAS040439_106854190/page/n5/mode/1up) · DE  
+   S. 6: sąd przysięgłych w Poznaniu, proces Reinholda Heina po sprzedaży maszyny do szycia Bartelom w Damnitz bei Schlochau. — Odczyt ze skanu · XII 2026
 
-18. [Gemeindelexikon für die Provinz Westpreussen (spis 1885), 1887](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) · DE  
+22. [Gemeindelexikon für die Provinz Westpreussen (spis 1885), 1887](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) · DE  
    S. 158–159, nr 16: Damnitz, 1588 ha, 635 mieszkańców. — Odczyt ze skanu · XII 2026
 
-19. [Gemeindelexikon für die Provinz Westpreussen (spis 1895), 1898](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) · DE  
+23. [Gemeindelexikon für die Provinz Westpreussen (spis 1895), 1898](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) · DE  
    S. 156–157, nr 16: Damnitz, 75 domów, 620 mieszkańców. — Odczyt ze skanu · XII 2026
 
-20. [Gemeindelexikon für das Königreich Preußen, Heft II: Westpreußen (spis 1905), 1908](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) · DE  
+24. [Gemeindelexikon für das Königreich Preußen, Heft II: Westpreußen (spis 1905), 1908](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) · DE  
    S. 110–111, nr 16: Damnitz, 673 mieszkańców. — Odczyt ze skanu · XII 2026
 
-21. [Gemeindelexikon, Regierungsbezirk Marienwerder (spis 1910), 1912](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) · DE  
+25. [Gemeindelexikon, Regierungsbezirk Marienwerder (spis 1910), 1912](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) · DE  
    S. 52–53, nr 16: Damnitz, 626 mieszkańców; parafie, urząd stanu cywilnego, obwód urzędowy. — Odczyt ze skanu · XII 2026
 
-22. [Haus der Abgeordneten, Aktenstück nr 65, 1894](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775) · DE  
+26. [Haus der Abgeordneten, Aktenstück nr 65, 1894](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775) · DE  
    12. skarga wyborcza: lokal w Klausfelde (88 mieszkańców) zamiast w Damnitz (635 mieszkańców). — Odczyt ze skanu · XII 2026
 
-23. [Der Gesellige (Grudziądz), nr 198, 24 VIII 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_198_257489) · DE  
-   Korespondencja z Człuchowa z 22 VIII: woźnica mleka Kasimir Röhl z Dębnicy wyłudził 70 marek. — Tekst rozpoznany maszynowo · XII 2026
+27. [Der Gesellige (Grudziądz), nr 198, 24 VIII 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_198_257489/page/n4/mode/1up) · DE  
+   Korespondencja z Człuchowa z 22 VIII: woźnica mleka Kasimir Röhl z Dębnicy wyłudził 70 marek. — Odczyt ze skanu · XII 2026
 
-24. [Thorner Ostdeutsche Zeitung, 26 IX 1896](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72283465/page/n1/mode/1up) · DE  
+28. [Thorner Ostdeutsche Zeitung, 26 IX 1896](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72283465/page/n1/mode/1up) · DE  
    Korespondencja z Chojnic z 23 IX: sfałszowane podziękowanie „majora von Gregory” za kwatery w Damnitz. — Odczyt ze skanu · XII 2026
 
-25. [Der Gesellige (Grudziądz), nr 247, X 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_247_257810/page/n2/mode/1up) · DE  
+29. [Der Gesellige (Grudziądz), nr 247, X 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_247_257810/page/n2/mode/1up) · DE  
    Korespondencja z Człuchowa z 18 X: nocny pożar u Thiela i Fethkego, pięć budynków. — Odczyt ze skanu · XII 2026
 
-26. [Der Gesellige (Grudziądz), nr 232, 4 X 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_232_247771) · DE  
+30. [Der Gesellige (Grudziądz), nr 232, 4 X 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_232_247771) · DE  
    Wiadomość z Człuchowa: uroczyste poświęcenie nowego kościoła w Damnitz. — Tekst rozpoznany maszynowo · XII 2026
 
-27. [Der Gesellige (Grudziądz), nr 237, 9 X 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_237_264760) · DE  
+31. [Der Gesellige (Grudziądz), nr 97, IV 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_097_264461) · DE  
+   Ogłoszenie „Zu Damnitz 3 Kilometer von der Kreisstadt Schlochau”: siedlisko ok. 10 morgów z domem, oferty do Hieronymusa Thiela. To samo w nr 94. — Tekst rozpoznany maszynowo · XII 2026
+
+32. [Der Gesellige (Grudziądz), nr 135, VI 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507) · DE  
+   „Gruppenschau in Schlochau”: H. Riemer z Damnitz 30 marek za konia roboczego, Giesel dyplom. — Tekst rozpoznany maszynowo · XII 2026
+
+33. [Der Gesellige (Grudziądz), nr 237, 9 X 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_237_264760) · DE  
    Korespondencja z Chojnic z 7 X: śmierć dożywotnika Richtera w Dębnicy i wyrok. — Tekst rozpoznany maszynowo · XII 2026
 
-28. [Thorner Ostdeutsche Zeitung, 10 X 1897](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72238129) · DE  
-   Ta sama wiadomość z pełnym imieniem oskarżonego i czasem „3½ Jahre”. — Tekst rozpoznany maszynowo · XII 2026
+34. [Thorner Ostdeutsche Zeitung, 10 X 1897](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72238129/page/n1/mode/1up) · DE  
+   Ta sama wiadomość z pełnym imieniem oskarżonego i czasem „3½ Jahre”. — Odczyt ze skanu · XII 2026
 
-29. [Neue Deutsche Biographie, t. 26, 2016, hasło Tessenow](https://www.digitale-sammlungen.de/de/view/bsb00108175?page=68) · DE  
+35. [Neue Deutsche Biographie, t. 26, 2016, hasło Tessenow](https://www.digitale-sammlungen.de/de/view/bsb00108175?page=68) · DE  
    S. 42: pierwsza żona architekta Heinricha Tessenowa, Elly Schülke „aus Damnitz (Kr. Schlochau, Westpreußen)”, córka nauczyciela. — Odczyt ze skanu · XII 2026
 
-30. [Die Denkmalpflege in der Provinz Westpreußen im Jahre 1906, 1907](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35502_300.11667181) · DE  
+36. [Die Denkmalpflege in der Provinz Westpreußen im Jahre 1906, 1907](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35502_300.11667181) · DE  
    Wieża w Damnitz zbudowana tak jak w Bischofswalde; nawa „przed kilku laty” wymurowana na nowo. — Tekst rozpoznany maszynowo · XII 2026
 
-31. [J. Riemer, rozprawa doktorska z życiorysem](https://archive.org/details/IA41548224_0160) · DE  
+37. [J. Riemer, rozprawa doktorska z życiorysem](https://archive.org/details/IA41548224_0160) · DE  
    „bin am 25. September 1876 zu Damnitz, Kreis Schlochau in Westpreussen geboren als Sohn des Besitzers”. — Tekst rozpoznany maszynowo · XII 2026
 
-32. [Statystyka szkół powszechnych Grenzmark Posen-Westpreußen, 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up) · DE  
+38. [Statystyka szkół powszechnych Grenzmark Posen-Westpreußen, 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up) · DE  
    S. 71, nr 70–71: dwie jednoklasowe szkoły w Damnitz, ewangelicka i katolicka, po 48 dzieci. — Odczyt ze skanu · XII 2026
 
-33. [Meßtischblatt 1:25 000, ark. 2370 Schlochau, 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) · MAPA  
+39. [Meßtischblatt 1:25 000, ark. 2370 Schlochau, 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) · MAPA  
    Damnitz, zagrody „zu Damnitz”, Malzmühle z dwoma stawami, Augusthof, Mankau, Platendienst. Serwis Mapster. — Odczyt ze skanu · XII 2026
 
-34. [Katalog lotniczych zdjęć Pomorza (Herder-Institut), 1979](https://www.digitale-sammlungen.de/de/view/bsb00093281?page=62) · DE  
-   S. z hasłem Damnitz, Kr. Schlochau: zdjęcie z 20 II 1945, skala 1:7000. — Tekst rozpoznany maszynowo · XII 2026
+40. [W. Kreft, Senkrechtluftaufnahmen Ostmitteleuropas. Bildflüge 1942–1945, Marburg 1995](https://www.digitale-sammlungen.de/de/view/bsb00093281?page=62) · DE  
+   Rejestr miejscowości: Damnitz, Kr. Schlochau, zdjęcie z 20 II 1945, skala 1:7000. — Tekst rozpoznany maszynowo · XII 2026
 
-35. [Głos Słupski, nr 57, 1 III 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70796) · PL  
+41. [Głos Słupski, nr 57, 1 III 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70796) · PL  
    Artykuł o walkach w lutym 1945 r. z cytatem komunikatu moskiewskiego z 25 II 1945. — Tekst rozpoznany maszynowo · XII 2026
 
-36. [Szczeciński Dziennik Wojewódzki, nr 13, 5 VIII 1948](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) · PL  
+42. [Szczeciński Dziennik Wojewódzki, nr 13, 5 VIII 1948](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) · PL  
    S. 18 (obraz 19): urzędowe nazwy Dębnica i Dębnickie Osiedla. — Odczyt ze skanu · XII 2026
 
-37. [Głos Koszaliński, nr 163, VII 1967](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66672) · PL  
+43. [Głos Koszaliński, nr 163, VII 1967](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66672) · PL  
    Rubryka „Przed 15 laty”, 8 VII 1952: Brązowy Krzyż Zasługi dla Henryka Lamota ze spółdzielni „Przełom” w Dębnicy. — Tekst rozpoznany maszynowo · XII 2026
 
-38. [Głos Słupski, nr 186, 5 VIII 1965](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65917) · PL  
+44. [Głos Słupski, nr 186, 5 VIII 1965](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65917) · PL  
    Remonty szkół w powiecie: odbudowa spalonego budynku szkolnego w Dębnicy. — Tekst rozpoznany maszynowo · XII 2026
 
-39. [Głos Słupski, nr 285, 11 X 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72027) · PL  
+45. [Głos Słupski, nr 251, 8 IX 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71201) · PL  
+   Koła ZMW przy żniwach, wśród nich Dębnica w powiecie człuchowskim. — Tekst rozpoznany maszynowo · XII 2026
+
+46. [Głos Słupski, nr 285, 11 X 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72027) · PL  
    Rolnik Władysław Majoch z Dębnicy sprzedał we wrześniu 64 tony. — Tekst rozpoznany maszynowo · XII 2026
 
-40. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 2 VIII 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67407) · PL  
+47. [Głos Pomorza, 6 V 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3391) · PL  
+   Stanisław Ślęzak z Dębnicy: ponad 300 q ziemniaków z hektara. — Tekst rozpoznany maszynowo · XII 2026
+
+48. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 22 II 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67391) · PL  
+   „Śmieci w grobie” i „Trzy cmentarze”. — Tekst rozpoznany maszynowo · XII 2026
+
+49. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 2 VIII 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67407) · PL  
    650-lecie Dębnicy: akt lokacyjny, wykład, turniej, loteria. — Tekst rozpoznany maszynowo · XII 2026
 
-41. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 12 IX 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74582) · PL  
+50. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 13 IX 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417) · PL  
+   „W objęciach baby”: dębnicka baba dożynkowa na dożynkach w Mosinach. — Tekst rozpoznany maszynowo · XII 2026
+
+51. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 12 IX 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74582) · PL  
    Dożynki gminne w Dębnicy. — Tekst rozpoznany maszynowo · XII 2026
 
-42. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, nr 34, 26 VIII 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81952) · PL  
+52. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, nr 12, 25 III 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81775) · PL  
+   „Dębnica czy… Potok”: podtopienia po odwilży. — Tekst rozpoznany maszynowo · XII 2026
+
+53. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, nr 34, 26 VIII 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81952) · PL  
    Kręgi w zbożu na polu firmy Sad-Rol w Dębnicy. — Tekst rozpoznany maszynowo · XII 2026
 
-43. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 16 II 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82040) · PL  
+54. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 16 II 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82040) · PL  
    Wybory sołtysa: mieszkańcy Płonicy przywiezieni autobusem. — Tekst rozpoznany maszynowo · XII 2026
 
-44. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 22 V 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82355) · PL  
+55. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 V 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82052) · PL  
+   Majowy mróz w sadach w Dębnicy, straty 90 procent. — Tekst rozpoznany maszynowo · XII 2026
+
+56. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 22 V 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82355) · PL  
    Otwarcie Orlika w Dębnicy. — Tekst rozpoznany maszynowo · XII 2026
 
-45. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 23 IV 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82623) · PL  
+57. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 23 IV 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82623) · PL  
    Opis wsi i rozmowa z sołtysem; Płonica osobno od marca 2007 r. — Tekst rozpoznany maszynowo · XII 2026
 
-46. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+58. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
