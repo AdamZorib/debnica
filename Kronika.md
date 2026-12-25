@@ -50,6 +50,10 @@ List gdańskich dowódców, przytoczony w książce z 1893 roku. [8](https://
 
 ## 1454–1772 · Pięciu z dwudziestu
 
+### „Panie, przyjdź z pokojem”
+
+Dębnica miała dzwon z końca piętnastego wieku. Napis był krótki, po dolnoniemiecku: „here kam mit frede”. To znaczy: „Panie, przyjdź z pokojem”. Przepisano go w książce z 1938 roku. [74](https://polona.pl/preview/d8f149d5-cb39-4520-860b-a1205d5c8030) Co się z nim potem stało, nie wiemy.
+
 ### Marcin z młyna
 
 8 listopada 1521 roku na zamek przyszedł „pracowity Marcin”, młynarz spod Dębnicy. Przyprowadził starych, wiarygodnych świadków. Jego przywilej spłonął na wojnie. Starosta wystawił nowy. Marcin mógł łowić ryby małą siecią, „na własną miskę”. [9](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
@@ -747,6 +751,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 73. [Raport o stanie Gminy Człuchów za 2025 rok](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) · PL  
    Tabela 4 na s. 6–7: osoby zameldowane na stałe w każdej miejscowości w latach 2021–2025. Skan obejrzany. — Sprawdzono ze źródłem · XII 2026
+
+74. [Das Bauernhaus der nördlichen Grenzmark, 1938](https://polona.pl/preview/d8f149d5-cb39-4520-860b-a1205d5c8030) · DE  
+   S. 5: napisy na dzwonach w powiecie człuchowskim, między innymi „in Damnitz (Ende des 15. Jahrhunderts)”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
