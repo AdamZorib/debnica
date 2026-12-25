@@ -188,7 +188,7 @@ Damnitz i Malzmühle na mapie 1∶25 000. [42](http://maps.mapywig.org/m/German
 
 ### Elly
 
-W 1887 roku Friedrich Schülke uczył w szkole ewangelickiej 61 dzieci. W katolickiej Joseph Weiland miał ich 67. [67](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up)
+W 1887 roku Friedrich Schülke uczył w szkole ewangelickiej 61 dzieci. W katolickiej Joseph Weiland miał ich 67. [67](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up) Jego syn, też Joseph, urodził się w Dębnicy 8 października 1885 roku. W 1907 roku zdał maturę w Chojnicach i wybrał teologię. [75](https://archive.org/details/kpbc.umk.pl.593_konitz_konigliches_1907_001_213271/page/n21)
 
 W 1903 roku Elly Schülke z Dębnicy, córka nauczyciela, wyszła za Heinricha Tessenowa. Mąż został później jednym z najbardziej znanych architektów w Niemczech. Elly zaginęła w 1945 roku podczas ucieczki przed frontem. [37](https://www.digitale-sammlungen.de/de/view/bsb00108175?page=68)
 
@@ -754,6 +754,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 74. [Das Bauernhaus der nördlichen Grenzmark, 1938](https://polona.pl/preview/d8f149d5-cb39-4520-860b-a1205d5c8030) · DE  
    S. 5: napisy na dzwonach w powiecie człuchowskim, między innymi „in Damnitz (Ende des 15. Jahrhunderts)”. — Odczyt ze skanu · XII 2026
+
+75. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1907](https://archive.org/details/kpbc.umk.pl.593_konitz_konigliches_1907_001_213271/page/n21) · DE  
+   S. 22: maturzyści, marzec 1907. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
