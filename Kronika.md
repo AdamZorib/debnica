@@ -30,7 +30,7 @@ Młyński staw zalał chłopom pola. Komtur dołożył im za to ziemi. Dopisał 
 
 Ustalono też, kto gdzie łowi ryby. Granice wyznaczono dokładnie, a środek wody miał zostać wolny. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Sprawa wracała. W 1426 roku na brzegu usypano kopiec, który miał tam stać „na wieczny znak”. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-W 1356 roku wielki mistrz dał szesnaście łanów tuż obok dwóm braciom, Henningowi i Paulowi. W zamian mieli stawać na wojnę w pancerzu z blach. Od tej służby, po niemiecku Platendienst, majątek wziął nazwę. Dziś to Płonica. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Jeszcze w tej kronice wróci.
+W 1356 roku wielki mistrz dał szesnaście łanów tuż obok dwóm braciom, Henningowi i Paulowi. W zamian mieli stawać na wojnę w pancerzu z blach. Od tej służby, po niemiecku Platendienst, majątek wziął nazwę. Dziś to [Płonica](https://adamzorib.github.io/plonica/). [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Jeszcze w tej kronice wróci.
 
 ### Jenlin
 
@@ -469,7 +469,7 @@ W 1910 roku siedziba okręgu urzędowego. [25](https://archive.org/details/pbc
 
 Od 1986 roku w parafii Dębnica. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/debnica-cmentarz.html)
 
-**Kroniki okolicy** [Człuchów](https://adamzorib.github.io/czluchow/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Sieroczyn](https://adamzorib.github.io/sieroczyn/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Słupia](https://adamzorib.github.io/slupia/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Płonica](https://adamzorib.github.io/plonica/) · [Człuchów](https://adamzorib.github.io/czluchow/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Sieroczyn](https://adamzorib.github.io/sieroczyn/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Dębnicy z mapy
 
