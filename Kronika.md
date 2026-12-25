@@ -98,6 +98,12 @@ Hasło w opisie Prus. [12](https://www.digitale-sammlungen.de/de/view/bsb100008
 
 Damnitz z młynem nad strugą. Drogi biegną do Człuchowa. [14](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
 
+### Książka z Królewca
+
+W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Damnitz”, najpewniej szkoła wiejska w Dębnicy. [90](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) To najstarszy ślad szkoły we wsi, jaki mamy.
+
+Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [90](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
+
 ### Plan z 1835 roku
 
 Na planie z 1835 roku widać każdy dom. Dwie drogi obejmują długi, wąski plac. Zagrody stoją po obu jego stronach, a także na środku. Za nimi ciągną się pasy ogrodów. [15](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d)
@@ -349,6 +355,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1664** — Pięciu gburów zamiast dwudziestu. [10](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
 **1746** — Jan Rymer bierze puste gospodarstwo. [2](http://web.archive.org/web/20200218163541/http://ugczluchow.pl:80/rys-historyczny-debnica.html)
+
+**1823** — Szkoła w Dębnicy zamawia kronikę wydaną w Królewcu. [90](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34)
 
 **12 XI 1834** — Termin licytacji polowania. [13](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=755)
 
@@ -863,6 +871,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 89. [Danziger Courier, nr 74, 28 III 1899](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79615573/page/n2) · DE  
    Wiadomość z Człuchowa z 26 marca: pożar domu robotników i chaty w Dębnicy. — Odczyt ze skanu · XII 2026
+
+90. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) · DE  
+   S. XXVIII: „Die Dorfschule zu Damnitz”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
