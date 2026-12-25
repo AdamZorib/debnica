@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Tak jak obiecano
 
-Dębnica leży dwa kilometry od [Człuchowa](https://adamzorib.github.io/czluchow/), przy drodze do [Debrzna](https://adamzorib.github.io/debrzno/). [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82623) Do 1945 roku nazywała się Damnitz. Kiedyś mieszkali tu gospodarze i młynarz. W 2010 roku sołtys mówił, że domy buduje tu wielu człuchowian. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82623)
+Dębnica leży dwa kilometry od Człuchowa, przy drodze do [Debrzna](https://adamzorib.github.io/debrzno/). [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82623) Do 1945 roku nazywała się Damnitz. Kiedyś mieszkali tu gospodarze i młynarz. W 2010 roku sołtys mówił, że domy buduje tu wielu człuchowian. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82623)
 
 ### Zanim przyszedł młynarz
 
@@ -24,7 +24,7 @@ Słowa „dicto Kassube”, zwany Kaszubą, stoją w ósmym wierszu dokumentu. 
 
 ### Obietnica sprzed lat
 
-W latach dwudziestych XIV wieku komtur obiecał wsi dokument. Dostała go dopiero 29 sierpnia 1352 roku. Sołtysem był Wilhelm. Wieś miała 62 [łany](https://adamzorib.github.io/czarne/slownik.html#lan). Każdy czynszowy łan to pół marki, dwie kury i trzy dni pracy przy sianie. Karczma płaciła owsem. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+W latach dwudziestych XIV wieku komtur obiecał wsi dokument. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Nazywał się najpewniej Dietrich von Lichtenhain. [87](https://www.digitale-sammlungen.de/de/view/bsb00054711?page=379) Wieś dostała dokument dopiero 29 sierpnia 1352 roku. Sołtysem był Wilhelm. Wieś miała 62 [łany](https://adamzorib.github.io/czarne/slownik.html#lan). Każdy czynszowy łan to pół marki, dwie kury i trzy dni pracy przy sianie. Karczma płaciła owsem. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ![„Tak jak obiecano”](assets/przywilej1352.webp)
 
@@ -126,11 +126,31 @@ W lipcu 1870 roku nad okolicą przeszła burza z gradem. W Dębnicy wicher p
 
 ## 1871–1918 · Siedemdziesiąt marek
 
+### Związek łąkowy
+
+W maju 1878 roku ogłoszono statut związku łąkowego z Dębnicy. Gospodarze chcieli spuścić staw młyński w [Wierzchowie](https://adamzorib.github.io/wierzchowo/) i osuszyć część jeziora w Mąkowie. Liczyli na lepsze łąki nad Kamionką. [76](https://archive.org/details/pbc.gda.pl.Nr_22_74370/page/n0)
+
+![Czyje są łąki](assets/laki-1878.webp)
+
+Lista ze statutu: staw młyński w Wierzchowie, jezioro w Mąkowie i dziewiętnaście działek z Dębnicy z nazwiskami gospodarzy. [76](https://archive.org/details/pbc.gda.pl.Nr_22_74370/page/n0)
+
+Na liście jest dziewiętnaście działek z Dębnicy, a przy nich nazwiska: Riemer, Giesel, Thiel, Fedtke, Brüssau, wolny sołtys Müller, Johann Bartel. Głosowano według ziemi. Kto miał mało łąki, dostawał jeden głos, a najbogatszy sześć. Za żonę mógł głosować mąż. Co roku w kwietniu zarząd miał obejść rowy i sprawdzić, czy są czyste. [76](https://archive.org/details/pbc.gda.pl.Nr_22_74370/page/n0) Czy jezioro naprawdę obniżono, statut nie mówi.
+
 ### Maszyna do szycia
 
 W październiku 1879 roku do Johanna i Caroline Bartelów przyjechał agent Reinhold Hein. Sprzedawał maszyny do szycia berlińskiej firmy. Kupili jedną na raty, za 105 marek. Potem zalegali z płaceniem i firma podała Johanna do sądu. [21](https://archive.org/details/jbc.bj.uj.edu.pl.0081_NDIGCZAS040439_106854190/page/n5/mode/1up)
 
 Bronił się na dwa sposoby. Po pierwsze, maszynę kupiła żona, nie on. Po drugie, mieli zapłacić najwyżej tyle, co sąsiad Thiel. A Thiel dał za swoją 90. Agent przysiągł, że o sąsiedzie nie było mowy. Wtedy sam trafił przed sąd, oskarżony o fałszywą przysięgę. W styczniu 1883 roku został uniewinniony. [21](https://archive.org/details/jbc.bj.uj.edu.pl.0081_NDIGCZAS040439_106854190/page/n5/mode/1up)
+
+### Nie ma powodu wyjeżdżać
+
+Johann Dahlke, Peter Semrau, Daniel Jacobitz i Carl Schnick z Dębnicy wyjechali z Niemiec i nie zgłosili tego wojsku. Sąd w Człuchowie wezwał ich na 21 września 1881 roku, na dziewiątą rano. Na liście było dwudziestu ludzi z powiatu. [77](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=754) Dokąd wyjechali, nie wiemy.
+
+Dziesięć lat później w Człuchowie zebrali się nauczyciele z okręgu. Były lekcje na pokaz. Nauczyciel z Jęcznik omówił wiersz o emigrantach. Po nim wystąpił Schülke z Dębnicy. Jego temat na wypracowanie brzmiał: „Niemcy nie mają powodu wyjeżdżać”. [78](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_157_245725/page/n4)
+
+### Pierwszy wyjazd strażaków
+
+20 września 1890 roku wieczorem zapaliła się w Dębnicy owczarnia gospodarza T. Kłócił się wcześniej ze swoimi ludźmi, więc podejrzewano podpalenie. Zwierzęta uratowano z wielkim trudem. Przyjechali też ochotnicy z nowej [straży pożarnej w Człuchowie](https://adamzorib.github.io/czluchow/#straz1889). To była ich pierwsza akcja. [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_222_232263/page/n2)
 
 ### Głosowanie w Jaromierzu
 
@@ -146,6 +166,18 @@ W tych samych latach Stefan Ramułt liczył Kaszubów. W Dębnicy doliczył si
 
 30 września 1894 roku uroczyście poświęcono nowy katolicki kościół. [31](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_232_247771) Stoi do dziś. Zostawiono przy nim starą drewnianą wieżę, węższą u góry niż u dołu. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35502_300.11667181) Z tutejszego kościoła pochodzi też grupa Ukrzyżowania z początku XVI wieku. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/debnica-cmentarz.html)
 
+### Szewcy jadą na jarmark
+
+W listopadzie 1894 roku szewcy z Człuchowa jechali nocą na jarmark do Sępólna. W Dębnicy na wóz wyskoczyło dwóch młodych ludzi i zaczęło bić kijami. Jeden majster miał na głowie pięciocentymetrową ranę. Gazeta nie wiedziała, czy to zemsta, czy pomyłka. [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_268_247866/page/n4)
+
+### Czyje jest poidło?
+
+Gospodarz S. z Człuchowa i gospodarz T. z Dębnicy sądzili się latami. Chodziło o miejsce, w którym poi się bydło. W 1895 roku wygrał T., bo jeden robotnik zeznał pod przysięgą na jego korzyść. S. musiał zapłacić 500 marek kosztów. Potem aresztowano świadka. Podejrzewano, że przysięgał fałszywie. [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_169_257450/page/n4) Jak to się skończyło, nie wiemy.
+
+![Czyje jest poidło?](assets/poidlo-1895.webp)
+
+Gazeta z Grudziądza o procesie S. z Człuchowa i T. z Dębnicy. Nazwisk nie podała. [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_169_257450/page/n4)
+
 ### Wpis ołówkiem
 
 Kasimir Röhl woził mleko z Dębnicy do mleczarni w Człuchowie. W sierpniu 1895 roku dopisał w książce mlecznej prośbę: gospodarz chce siedemdziesiąt marek zaliczki. Mleczarnia wypłaciła. Röhl wymazał wpis i jeszcze tego samego dnia zniknął z pieniędzmi. [28](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_198_257489/page/n4/mode/1up)
@@ -160,11 +192,15 @@ Notatka o majorze von Gregory. [29](https://archive.org/details/jbc.bj.uj.edu.p
 
 ### Pożar u Thiela
 
-W październiku 1896 roku w nocy zapaliła się stajnia Hieronimusa Thiela. Ogień przeszedł na stodołę, a potem do sąsiada. Spłonęło pięć budynków krytych słomą, a w nich 18 świń, młode bydło i trzy źrebięta. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_247_257810/page/n2/mode/1up) Wiosną Thiel chciał sprzedać plac przy szosie, z domem i nowym murowanym budynkiem do prania i pieczenia chleba. Zachwalał, że to dobre miejsce na sklep z wyszynkiem. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_097_264461) We wrześniu 1898 roku był na liście bankrutów. [34](https://www.digitale-sammlungen.de/de/view/bsb11851205?page=289)
+W październiku 1896 roku w nocy zapaliła się stajnia Hieronimusa Thiela. Ogień przeszedł na stodołę, a potem do sąsiada. Spłonęło pięć budynków krytych słomą, a w nich 18 świń, młode bydło i trzy źrebięta. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_247_257810/page/n2/mode/1up) Wiosną Thiel chciał sprzedać plac przy szosie, z domem i nowym murowanym budynkiem do prania i pieczenia chleba. Zachwalał, że to dobre miejsce na sklep z wyszynkiem. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_097_264461) We wrześniu 1898 roku był na liście bankrutów. [34](https://www.digitale-sammlungen.de/de/view/bsb11851205?page=289) Jego gospodarstwo kupił Schülke z Chojniczek za 65 tysięcy marek. [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_209_259269)
 
 ### Trzydzieści marek za konia
 
 W czerwcu 1897 roku w Człuchowie odbył się pokaz zwierząt. Gospodarz H. Riemer z Dębnicy dostał trzydzieści marek nagrody za klacz do pracy w polu. [33](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507) To najpewniej Herrmann, ojciec Jana Riemera, o którym będzie jeszcze mowa. [39](https://archive.org/details/IA41548224_0160)
+
+### Za szybko
+
+28 lipca 1897 roku, około dziesiątej wieczorem, Aloys Thiel z Dębnicy jechał przez Człuchów. Ulicę Dworcową właśnie mieli brukować i leżały na niej kamienie. Thiel jechał pewnie za szybko. Wyleciał z wozu i upadł twarzą na kamienie. Gazeta napisała, że mocno się poranił. [81](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr176_92802/page/n2)
 
 ### Chata za opiekę
 
@@ -186,6 +222,14 @@ W 1898 roku planowano małą kolej lokalną z Człuchowa przez Dębnicę i [M
 
 Damnitz i Malzmühle na mapie 1∶25 000. [42](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
 
+### Dom robotników
+
+W marcu 1899 roku wieczorem spłonął dom, w którym mieszkali robotnicy jednego z gospodarzy. Spłonęła też chata chałupnika. Oba domy były z drewna i miały dachy ze słomy. Z dobytku „biednych ludzi” nie uratowano prawie nic. [89](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79615573/page/n2)
+
+### Narada o młynie
+
+W grudniu 1899 roku urzędnik z Kwidzyna prowadził w Dębnicy naradę. Przyszli gospodarze z czterech wsi: Dębnicy, [Chrząstowa](https://adamzorib.github.io/chrzastowo/), Mosin i [Strzeczony](https://adamzorib.github.io/strzeczona/). Chodziło o osuszenie łąk. Żeby to zrobić, trzeba było zlikwidować młyn w Chrząstowie. Młynarz miał dostać 7000 marek. Połowę kosztów brało na siebie państwo. [82](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_293_259537/page/n4)
+
 ### Elly
 
 W 1887 roku Friedrich Schülke uczył w szkole ewangelickiej 61 dzieci. W katolickiej Joseph Weiland miał ich 67. [67](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up) Jego syn, też Joseph, urodził się w Dębnicy 8 października 1885 roku. W 1907 roku zdał maturę w Chojnicach i wybrał teologię. [75](https://archive.org/details/kpbc.umk.pl.593_konitz_konigliches_1907_001_213271/page/n21)
@@ -198,6 +242,10 @@ We wrześniu 1912 roku następca tronu, książę Wilhelm, przyjechał autem do
 
 ## 1918–1945 · Czterdzieścioro ośmioro
 
+### Jedna linia w projekcie
+
+W 1919 roku w Paryżu rysowano granicę między Niemcami a Polską. W pierwszym projekcie traktatu Dębnica jest wymieniona z nazwy. Granica miała iść na wschód od niej, a potem na wschód od Człuchowa i [Ględowa](https://adamzorib.github.io/gledowo/). [83](https://www.digitale-sammlungen.de/de/view/bsb00042820?page=162) Wieś została w Niemczech.
+
 ### Dwie szkoły
 
 W 1927 roku wieś miała dwie szkoły, ewangelicką i katolicką. Każda miała jedną klasę, jednego nauczyciela i dokładnie 48 dzieci. [41](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
@@ -206,13 +254,17 @@ W 1927 roku wieś miała dwie szkoły, ewangelicką i katolicką. Każda mia�
 
 Obie szkoły w spisie szkół. [41](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
 
+### Konie poniosły
+
+Na początku grudnia 1930 roku krawiec Flehmer z Dębnicy jechał wozem gospodarza Maua. Na drodze między Człuchowem a Dębnicą konie poniosły. Nikt nie wiedział dlaczego. Krawiec spadł z wozu, uderzył się w głowę i umarł. [86](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74343654/page/n3)
+
 ### Jan Riemer
 
 Jan Riemer, syn gospodarza z Dębnicy, urodził się w 1876 roku. Po szkole pracował dwa lata jako kupiec na południu Rosji. Potem uczył się w seminarium duchownym w Pelplinie, a w końcu studiował we Wrocławiu. Pracę doktorską napisał o ropie naftowej spod Hanoweru. [39](https://archive.org/details/IA41548224_0160) W wolnej Polsce był kuratorem szkolnym w Toruniu, a potem uczył w Wyższej Szkole Handlowej w Warszawie. [2](http://web.archive.org/web/20200218163541/http://ugczluchow.pl:80/rys-historyczny-debnica.html)
 
 ### Luty 1945
 
-20 lutego 1945 roku wieś sfotografowano z samolotu. [43](https://www.digitale-sammlungen.de/de/view/bsb00093281?page=62) Cztery dni później zajęła ją radziecka 19. armia. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) 25 lutego nazwę Dębnicy podał wojenny komunikat. [44](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70796) Z okolic Dębnicy i [Wierzchowa](https://adamzorib.github.io/wierzchowo/) ostrzeliwano Człuchów. [45](http://archiwum.ugczluchow.pl/rys-historyczny-wierzchowo.html)
+20 lutego 1945 roku wieś sfotografowano z samolotu. [43](https://www.digitale-sammlungen.de/de/view/bsb00093281?page=62) Cztery dni później zajęła ją radziecka 19. armia. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) W samym Człuchowie Niemcy jeszcze się bronili. Rosjanie nie czekali. Z Dębnicy ominęli miasto i przez [Stołczno](https://adamzorib.github.io/stolczno/) szybko ruszyli w stronę [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). [84](https://archive.org/details/pommern1945eines0000lind) 25 lutego nazwę Dębnicy podał wojenny komunikat. [44](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70796) Z okolic Dębnicy i Wierzchowa ostrzeliwano Człuchów. [45](http://archiwum.ugczluchow.pl/rys-historyczny-wierzchowo.html)
 
 ## Od 1945 · Podzielić sprawiedliwie
 
@@ -306,13 +358,23 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VII 1870** — Wicher przestawia stodołę. [18](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77284554)
 
+**V 1878** — Statut związku łąkowego. [76](https://archive.org/details/pbc.gda.pl.Nr_22_74370/page/n0)
+
 **X 1879** — Bartelowie kupują maszynę na raty. [21](https://archive.org/details/jbc.bj.uj.edu.pl.0081_NDIGCZAS040439_106854190/page/n5/mode/1up)
 
+**21 IX 1881** — Sąd wzywa czterech, którzy wyjechali. [77](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=754)
+
 **29 I 1883** — Agent Hein zostaje uniewinniony. [21](https://archive.org/details/jbc.bj.uj.edu.pl.0081_NDIGCZAS040439_106854190/page/n5/mode/1up)
+
+**20 IX 1890** — Pożar owczarni i pierwsza akcja straży z Człuchowa. [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_222_232263/page/n2)
+
+**6 VII 1891** — Lekcja Schülkego o wyjeżdżaniu z Niemiec. [78](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_157_245725/page/n4)
 
 **1893** — Dębniczanie mają głosować w Jaromierzu. [27](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775)
 
 **30 IX 1894** — Poświęcenie dzisiejszego kościoła. [31](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_232_247771)
+
+**XI 1894** — Nocny napad na szewców z Człuchowa. [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_268_247866/page/n4)
 
 **21 VIII 1895** — Röhl znika z siedemdziesięcioma markami. [28](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_198_257489/page/n4/mode/1up)
 
@@ -325,6 +387,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **X 1897** — Wyrok w sprawie starego Richtera. [35](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_237_264760)
 
 **1898** — Plan kolejki do Jastrowia. [19](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302)
+
+**XII 1899** — Narada o łąkach i młynie w Chrząstowie. [82](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_293_259537/page/n4)
 
 **1903** — Elly Schülke wychodzi za architekta Tessenowa. [37](https://www.digitale-sammlungen.de/de/view/bsb00108175?page=68)
 
@@ -757,6 +821,48 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 75. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1907](https://archive.org/details/kpbc.umk.pl.593_konitz_konigliches_1907_001_213271/page/n21) · DE  
    S. 22: maturzyści, marzec 1907. — Odczyt ze skanu · XII 2026
+
+76. [Amts-Blatt der Königlichen Regierung zu Marienwerder, nr 22, 29 V 1878](https://archive.org/details/pbc.gda.pl.Nr_22_74370/page/n0) · DE  
+   S. 129–130: statut Damnitzer Wiesenverband (związku łąkowego z Dębnicy) z 13 IV 1878, lista gospodarstw z nazwiskami, zasady składek i głosowania. — Odczyt ze skanu · XII 2026
+
+77. [Amtsblatt der Kgl. Regierung zu Marienwerder, dodatek z ogłoszeniami, 1881](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=754) · DE  
+   S. 668, nr 83: sąd w Człuchowie wzywa dwudziestu rezerwistów, którzy wyemigrowali bez zgłoszenia, w tym czterech z Dębnicy. — Odczyt ze skanu · XII 2026
+
+78. [Der Gesellige, nr 157, 9 VII 1891, dodatek (Zweites Blatt)](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_157_245725/page/n4) · DE  
+   Wiadomość z powiatu człuchowskiego z 7 lipca: konferencja nauczycieli, lekcja Schülkego z Dębnicy. — Odczyt ze skanu · XII 2026
+
+79. [Der Gesellige, nr 268, 15 XI 1894, dodatek (Zweites Blatt)](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_268_247866/page/n4) · DE  
+   Wiadomość z Człuchowa z 13 listopada: napad na wóz szewców w Dębnicy. — Odczyt ze skanu · XII 2026
+
+80. [Der Gesellige, nr 169, 21 VII 1895, dodatek (Zweites Blatt)](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_169_257450/page/n4) · DE  
+   Wiadomość z Chojnic z 19 lipca: proces o poidło dla bydła między gospodarzem S. z Człuchowa a T. z Dębnicy. — Odczyt ze skanu · XII 2026
+
+81. [Danziger Neueste Nachrichten, nr 176, 30 VII 1897](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr176_92802/page/n2) · DE  
+   S. 3, wiadomość z Człuchowa z 29 lipca: Aloys Thiel z Dębnicy wypadł z wozu. — Odczyt ze skanu · XII 2026
+
+82. [Der Gesellige, nr 293, 14 XII 1899, dodatek (Zweites Blatt)](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_293_259537/page/n4) · DE  
+   Wiadomość z powiatu człuchowskiego z 12 grudnia: narada w Dębnicy o osuszeniu łąk i likwidacji młyna w Christfelde. — Odczyt ze skanu · XII 2026
+
+83. [M. Niendorf, Minderheiten an der Grenze, Wiesbaden 1997](https://www.digitale-sammlungen.de/de/view/bsb00042820?page=162) · DE  
+   S. 162, przypis 66: granica z Polską w pierwszym projekcie traktatu z 1919 roku, Dębnica wymieniona z nazwy. — Opracowanie wtórne · odczyt XII 2026
+
+84. [H. Lindenblatt, Pommern 1945, 2000](https://archive.org/details/pommern1945eines0000lind) · DE  
+   S. 183: natarcie od Dębnicy obok Człuchowa przez Stołczno (fragment z wyszukiwarki, książka zamknięta). — Tekst rozpoznany maszynowo · XII 2026
+
+85. [Der Gesellige, nr 209, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_209_259269) · DE  
+   Wiadomość z Człuchowa z 5 września: gospodarstwo z upadłości Hieronymusa Thiela sprzedane za 65 000 marek. — Tekst rozpoznany maszynowo · XII 2026
+
+86. [Deutsche Rundschau in Polen, 7 XII 1930](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74343654/page/n3) · DE  
+   Wiadomość z Człuchowa z 5 grudnia: wypadek krawca Flehmera z Dębnicy na drodze z Człuchowa. — Odczyt ze skanu · XII 2026
+
+87. [Mittelalterliche und spätere Siedlungsräume, dargestellt am Schlochauer Land, Zeitschrift für Ostforschung 5, 1956](https://www.digitale-sammlungen.de/de/view/bsb00054711?page=379) · DE  
+   S. 365: Dębnicę i Wierzchowo założył komtur Dietrich von Lichtenhain (1323–1326). — Opracowanie wtórne · odczyt XII 2026
+
+88. [Der Gesellige, nr 222, 23 IX 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_222_232263/page/n2) · DE  
+   Wiadomość z Człuchowa z 21 września: pożar owczarni gospodarza T. w Dębnicy, pierwszy wyjazd ochotniczej straży z Człuchowa. — Odczyt ze skanu · XII 2026
+
+89. [Danziger Courier, nr 74, 28 III 1899](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79615573/page/n2) · DE  
+   Wiadomość z Człuchowa z 26 marca: pożar domu robotników i chaty w Dębnicy. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
