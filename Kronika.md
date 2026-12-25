@@ -76,6 +76,8 @@ Młyn działał dalej. Człuchowianie mełli w nim słód na piwo. Dwa inne mł
 
 W 1746 roku puste gospodarstwo dostał Jan Rymer. Co roku miał płacić trzydzieści guldenów i raz pojechać wozem do Gdańska. [2](http://web.archive.org/web/20200218163541/http://ugczluchow.pl:80/rys-historyczny-debnica.html) Nazwisko Riemer zostało we wsi na długo. Około 1902 roku nosił je sołtys. [20](https://polona.pl/preview/4f9a3647-c6d0-495d-86cd-a246cb046044)
 
+Cztery lata wcześniej, 14 lutego 1742 roku, Jakob Renwanz dostał we wsi plac pod stodołę, za dwanaście groszy rocznie. Bez zgody zamku nie mógł go nikomu odstąpić, zwłaszcza szlachcie i duchownym. [69](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) W 1746 roku inne gospodarstwo wziął Michał Semrau. Mieszkał tam wcześniej Adam Słom, który miał pracować dla zamku. Uciekł. [69](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) Dokąd, nie wiemy.
+
 ## 1772–1871 · Dom przy domu
 
 W 1773 roku pruscy urzędnicy naliczyli we wsi 203 osoby. Byli wśród nich katolicy i luteranie. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/debnica-cmentarz.html) W 1789 roku opisano Dębnicę jako królewską wieś z katolickim kościołem i 24 domami. [12](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=188)
@@ -407,6 +409,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Jan Rymer** — gospodarz w 1746 roku
 
+**Jakob Renwanz, Michał Semrau i Adam Słom** — gospodarze, 1742–1746
+
 **H. Riemer** — gospodarz, nagroda za klacz w 1897 roku
 
 **Zenon Psztur** — sołtys w czasie jubileuszu
@@ -419,7 +423,7 @@ W niemieckich wykazach szukaj zestawu *Damnitz, Kreis Schlochau*. Wieś o tej 
 
 W 1910 roku katolicy i ewangelicy należeli do parafii w Człuchowie, po niemiecku Schlochau. Urząd stanu cywilnego był w Jęcznikach Wielkich, po niemiecku Groß Jenznick. [25](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [69](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [70](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -721,7 +725,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 68. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Debnica_czluchow_pomorskie) · PL  
    Mieszkańcy w spisach powszechnych: 360 w 2002 roku i 344 w 2021 roku. — Sprawdzono ze źródłem · XII 2026
 
-69. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+69. [Konstanty Kościński, Człuchów. Obrazek historyczno-statystyczny z przeszłości Pomorza, Roczniki Towarzystwa Naukowego w Toruniu 14, 1907](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) · PL  
+   S. 137–138: ziemi w Dębnicy (1742) i Krępsku (1757) nie wolno oddać szlachcie ani duchownym. — Tekst rozpoznany maszynowo · XII 2026
+
+70. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
