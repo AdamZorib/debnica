@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Tak jak obiecano
 
-Dębnica leży dwa kilometry od Człuchowa, przy drodze do Debrzna. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82623) Do 1945 roku nazywała się Damnitz. Kiedyś mieszkali tu gospodarze i młynarz. W 2010 roku sołtys mówił, że domy buduje tu wielu człuchowian. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82623)
+Dębnica leży dwa kilometry od [Człuchowa](https://adamzorib.github.io/czluchow/), przy drodze do Debrzna. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82623) Do 1945 roku nazywała się Damnitz. Kiedyś mieszkali tu gospodarze i młynarz. W 2010 roku sołtys mówił, że domy buduje tu wielu człuchowian. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82623)
 
 ### Młynarz Kaszuba
 
@@ -465,7 +465,7 @@ W 1910 roku siedziba okręgu urzędowego. [25](https://archive.org/details/pbc
 
 Od 1986 roku w parafii Dębnica. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/debnica-cmentarz.html)
 
-**Kroniki okolicy** [Ględowo](https://adamzorib.github.io/gledowo/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Sieroczyn](https://adamzorib.github.io/sieroczyn/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Słupia](https://adamzorib.github.io/slupia/) · [Nowe Gronowo](https://adamzorib.github.io/nowe-gronowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Człuchów](https://adamzorib.github.io/czluchow/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Sieroczyn](https://adamzorib.github.io/sieroczyn/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Słupia](https://adamzorib.github.io/slupia/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Dębnicy z mapy
 
