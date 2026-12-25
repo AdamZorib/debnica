@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Tak jak obiecano
 
-Dębnica leży dwa kilometry od [Człuchowa](https://adamzorib.github.io/czluchow/), przy drodze do Debrzna. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82623) Do 1945 roku nazywała się Damnitz. Kiedyś mieszkali tu gospodarze i młynarz. W 2010 roku sołtys mówił, że domy buduje tu wielu człuchowian. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82623)
+Dębnica leży dwa kilometry od [Człuchowa](https://adamzorib.github.io/czluchow/), przy drodze do [Debrzna](https://adamzorib.github.io/debrzno/). [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82623) Do 1945 roku nazywała się Damnitz. Kiedyś mieszkali tu gospodarze i młynarz. W 2010 roku sołtys mówił, że domy buduje tu wielu człuchowian. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82623)
 
 ### Młynarz Kaszuba
 
