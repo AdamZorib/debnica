@@ -242,6 +242,10 @@ W 1887 roku Friedrich Schülke uczył w szkole ewangelickiej 61 dzieci. W ka
 
 W 1903 roku Elly Schülke z Dębnicy, córka nauczyciela, wyszła za Heinricha Tessenowa. Mąż został później jednym z najbardziej znanych architektów w Niemczech. Elly zaginęła w 1945 roku podczas ucieczki przed frontem. [37](https://www.digitale-sammlungen.de/de/view/bsb00108175?page=68)
 
+### Nieznany człowiek
+
+5 lutego 1905 roku na drodze z [Ględowa](https://adamzorib.github.io/gledowo/) do Dębnicy znaleziono ciało nieznanego mężczyzny. Gazeta przypuszczała, że zamarzł podczas śnieżycy w ostatnich dniach. [91](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549526/page/n1) Kim był i dokąd szedł, nie wiemy.
+
 ### Bitwa na niby
 
 We wrześniu 1912 roku następca tronu, książę Wilhelm, przyjechał autem do [Domisławia](https://adamzorib.github.io/domislaw/) i wsiadł na konia. Był przeziębiony. Poprowadził swoich huzarów do ćwiczebnej bitwy. Zaczęła się pod [Biskupnicą](https://adamzorib.github.io/biskupnica/), a przesunęła aż pod Dębnicę. [40](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_218_166716)
@@ -250,7 +254,7 @@ We wrześniu 1912 roku następca tronu, książę Wilhelm, przyjechał autem do
 
 ### Jedna linia w projekcie
 
-W 1919 roku w Paryżu rysowano granicę między Niemcami a Polską. W pierwszym projekcie traktatu Dębnica jest wymieniona z nazwy. Granica miała iść na wschód od niej, a potem na wschód od Człuchowa i [Ględowa](https://adamzorib.github.io/gledowo/). [83](https://www.digitale-sammlungen.de/de/view/bsb00042820?page=162) Wieś została w Niemczech.
+W 1919 roku w Paryżu rysowano granicę między Niemcami a Polską. W pierwszym projekcie traktatu Dębnica jest wymieniona z nazwy. Granica miała iść na wschód od niej, a potem na wschód od Człuchowa i Ględowa. [83](https://www.digitale-sammlungen.de/de/view/bsb00042820?page=162) Wieś została w Niemczech.
 
 ### Dwie szkoły
 
@@ -399,6 +403,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **XII 1899** — Narada o łąkach i młynie w Chrząstowie. [82](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_293_259537/page/n4)
 
 **1903** — Elly Schülke wychodzi za architekta Tessenowa. [37](https://www.digitale-sammlungen.de/de/view/bsb00108175?page=68)
+
+**5 II 1905** — Na drodze z Ględowa znaleziono ciało nieznanego mężczyzny. [91](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549526/page/n1)
 
 **13 IX 1912** — Ćwiczebna bitwa z udziałem następcy tronu. [40](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_218_166716)
 
@@ -874,6 +880,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 90. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) · DE  
    S. XXVIII: „Die Dorfschule zu Damnitz”. — Odczyt ze skanu · XII 2026
+
+91. [Thorner Zeitung, 8 II 1905](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549526/page/n1) · DE  
+   Wiadomość z Człuchowa z 6 lutego o ciele znalezionym na drodze z Ględowa do Dębnicy. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
