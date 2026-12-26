@@ -438,6 +438,14 @@ W sierpniu 2005 roku ktoś wydeptał w zbożu dwa koła połączone korytarze
 
 W lutym 2007 roku wybierano sołtysa. Dębnica i Płonica miały wtedy jednego. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82623) Na zebranie przyszło dwudziestu dębniczan. Płoniczan było około pięćdziesięciu, bo przywiózł ich gminny autobus. „Wyszło na to, że naszego sołtysa wybrali mieszkańcy Płonicy”, mówiła jedna z kobiet. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82040) Wkrótce Płonica dostała własnego sołtysa. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82623)
 
+### Stare wysypisko
+
+Miasto [Człuchów](https://adamzorib.github.io/czluchow/) miało w Dębnicy stare składowisko śmieci. W kwietniu 2009 roku planowano jego rekultywację, czyli naprawę zniszczonej ziemi. Koszt oceniano na 1,4 miliona złotych. [122](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82350) W lipcu gazeta pisała, że o pieniądze stara się razem dziesięć gmin. Prezes spółki od śmieci mówiła, że piętnaście składowisk zmieni się „albo w las, albo w łąki”. [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82416)
+
+Pieniądze przyznano w 2010 roku. Roboty zaczęły się w czerwcu 2012 roku. Na wszystkich piętnastu miały się skończyć w marcu 2015 roku i kosztować ponad 9 milionów złotych. Większość dawała Unia Europejska. [124](https://czluchow.eu/print/pdf/node/445)
+
+W Dębnicy wszystko było gotowe już w październiku 2014 roku. Śmieci przykryto szczelną warstwą i ziemią, zasiano trawę, posadzono drzewa i krzewy. Były też badania archeologiczne. [125](https://czluchow.eu/sites/default/files/pliki/pages/import/notka_o_zaawansowaniu.pdf) Co w nich znaleziono, nie wiemy.
+
 ### Dziś
 
 W 2025 roku Dębnica miała 310 mieszkańców. [1](https://pl.wikipedia.org/wiki/D%C4%99bnica_(wojew%C3%B3dztwo_pomorskie)) „Kiedyś były trzy auta we wsi, a teraz po trzy stoją na jednym podwórku”, mówił sołtys w 2010 roku. Z czterdziestu gospodarzy zostało kilkunastu, a pól uprawia się tyle samo. Brakowało mu tylko chodnika przez wieś. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82623)
@@ -587,6 +595,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **II 2007** — Autobus z wyborcami. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82040)
 
 **20 V 2009** — Otwarcie boiska Orlik obok stadionu drużyny Koral. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82355)
+
+**X 2014** — Stare składowisko śmieci jest już przykryte i obsadzone. [125](https://czluchow.eu/sites/default/files/pliki/pages/import/notka_o_zaawansowaniu.pdf)
 
 ## Liczby, nazwy, osoby
 
@@ -1119,6 +1129,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 121. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 27 VI 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74563) · PL  
    S. 6: „Z festynu na obejście”, festyn parafialny w Dębnicy. — Tekst rozpoznany maszynowo · XII 2026
+
+122. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 17 IV 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82350) · PL  
+   S. 17: składowiska miasta Człuchowa w Dębnicy i Kiełpinie, koszty rekultywacji. — Tekst rozpoznany maszynowo · XII 2026
+
+123. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 3 VII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82416) · PL  
+   S. 3: wniosek dziesięciu gmin o pieniądze na rekultywację piętnastu składowisk. — Tekst rozpoznany maszynowo · XII 2026
+
+124. [Rekultywacja 15 składowisk odpadów komunalnych, strona miasta Człuchowa](https://czluchow.eu/print/pdf/node/445) · PL  
+   Lista składowisk, między innymi Dębnica, umowa, planowany koniec robót i koszt. — Strona internetowa · XII 2026
+
+125. [„Rekultywacja 15 składowisk komunalnych”, stan prac z 27 października 2014 roku, strona miasta Człuchowa](https://czluchow.eu/sites/default/files/pliki/pages/import/notka_o_zaawansowaniu.pdf) · PL  
+   Dębnica: „prace zakończone”, wykaz robót. — Strona internetowa · XII 2026
 
 ## O opracowaniu
 
