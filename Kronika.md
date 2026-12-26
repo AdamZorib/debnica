@@ -10,9 +10,13 @@ Dębnica leży dwa kilometry od Człuchowa, przy drodze do [Debrzna](https://ada
 
 W Dębnicy archeolodzy zapisali prawie czterdzieści stanowisk, same ślady osad. Najstarsze są z epoki kamienia. Osiem zostawili ludzie z pierwszych wieków naszej ery. [72](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf) Jak nazywali to miejsce, nie wiemy.
 
+### Koń i pancerz za ziemię
+
+16 stycznia 1323 roku w Człuchowie spisano dokument dla Prusa o imieniu Mylosz. Miał on dziesięć łanów, czyli około 170 hektarów, w sąsiednim Mąkowie i połowę tamtejszego jeziora. Dał mu je Ludwik von Liebenzell, krzyżacki zarządca Człuchowa, który już wtedy nie żył. Za tę ziemię Mylosz i jego dzieci mieli stawać na każdą wyprawę konno i w pancerzu, gdy wezwą ich bracia z zamku. [133](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Dawne Mąkowo i Dębnicę łączyła potem wspólna parafia.
+
 ### Młynarz Kaszuba
 
-Najstarszy dokument dotyczy młyna. [Komtur](https://adamzorib.github.io/czarne/slownik.html#komtur) dał go „uczciwemu i roztropnemu” młynarzowi. Nazywał się Clauko, a mówiono na niego Kaszuba. W księdze stoi rok 1368. Wydawca uważa, że to pomyłka i że powinno być 1348. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Najstarszy dokument o samej Dębnicy dotyczy młyna. [Komtur](https://adamzorib.github.io/czarne/slownik.html#komtur) dał go „uczciwemu i roztropnemu” młynarzowi. Nazywał się Clauko, a mówiono na niego Kaszuba. W księdze stoi rok 1368. Wydawca uważa, że to pomyłka i że powinno być 1348. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 Clauko płacił zamkowi jedną markę co kwartał. Miał przy młynie morgę ziemi. Wolno mu było łowić małą siecią ryby na własny stół i użytek. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
@@ -154,6 +158,10 @@ Całe ogłoszenie urzędu w Kwidzynie z 15 grudnia 1839 roku. „Damnitz” t
 
 Dwór i gospodarze z Dębnicy mieli prawo paść bydło w królewskim lesie, w obrębie Lodczin. W 1867 roku urzędnik z Człuchowa prowadził sprawę, żeby to prawo ograniczyć i spłacić. Na tym samym spisie są [Biskupnica](https://adamzorib.github.io/biskupnica/), [Krępsk](https://adamzorib.github.io/krepsk/) i [Stołczno](https://adamzorib.github.io/stolczno/). Kto miał do tego jeszcze jakieś prawa, mógł się zgłosić do 2 września. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZOE2D2V6JOKMHHHIRI2HEEM27SDV7BWW?issuepage=11) Jak sprawa się skończyła, nie wiemy.
 
+### Nauczyciel upomina się o pensję
+
+Nauczyciel Weidemann z Dębnicy trzy razy prosił sejm w Berlinie o pieniądze: w 1869, 1870 i 1871 roku. Chodziło o jego dawną pracę w [Sąpolnie](https://adamzorib.github.io/sapolno/#weidemann). Od tamtejszej szkoły odłączono [Dąbrowę](https://adamzorib.github.io/dabrowa/#petycje), a on stracił przez to część pensji. [134](https://www.digitale-sammlungen.de/de/view/bsb10517826?page=1173) [135](https://www.digitale-sammlungen.de/de/view/bsb10517833?page=393) [136](https://www.digitale-sammlungen.de/de/view/bsb10814564?page=470) Czy sejm mu pomógł, nie wiemy.
+
 ### Wędrująca stodoła
 
 W lipcu 1870 roku nad okolicą przeszła burza z gradem. W Dębnicy wicher podniósł stodołę z fundamentu i przestawił ją o ponad dwa metry. [18](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77284554)
@@ -266,14 +274,6 @@ Po polsku: wiatrak z wiernymi klientami. Ogłoszenie wdowy Mix. [99](https://ar
 
 Stary Richter umówił się z małżeństwem Weberów. Oni mieli go utrzymywać do śmierci, a on miał im za to zostawić chatę. Po trzech i pół roku zmarł po krótkiej chorobie. We wsi zaczęto mówić, że go bili. Sąsiedzi mówili też, że skarżył się na głód. Ciało wykopano. Lekarze stwierdzili zapalenie płuc, ale i ciężkie obrażenia. W październiku 1897 roku sąd w Chojnicach skazał męża na trzy miesiące więzienia, a żonę na miesiąc. [35](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_237_264760) [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72238129/page/n1/mode/1up)
 
-### Żwirownia
-
-Na początku XX wieku gospodarz Born kopał żwir. Obok wielkiego głazu znalazł dwa szkielety. Przy każdym leżał mały żelazny nożyk. Sołtys Riemer wysłał noże i czaszki do muzeum w Gdańsku. Uznano, że to pewnie groby z wczesnego średniowiecza. [20](https://polona.pl/preview/4f9a3647-c6d0-495d-86cd-a246cb046044)
-
-![Dwa szkielety przy kamieniu](assets/szkielety1902.webp)
-
-Wpis w sprawozdaniu muzeum w Gdańsku. [20](https://polona.pl/preview/4f9a3647-c6d0-495d-86cd-a246cb046044)
-
 ### Kolejka, której nie było
 
 W 1898 roku planowano małą kolej lokalną z Człuchowa przez Dębnicę i Mosiny aż do Jastrowia. [19](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302) Na mapie z 1935 roku jej nie ma. [42](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
@@ -295,6 +295,14 @@ W grudniu 1899 roku urzędnik z Kwidzyna prowadził w Dębnicy naradę. Przy
 W 1887 roku Friedrich Schülke uczył w szkole ewangelickiej 61 dzieci. W katolickiej Joseph Weiland miał ich 67. [67](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up) Jego syn, też Joseph, urodził się w Dębnicy 8 października 1885 roku. W 1907 roku zdał maturę w Chojnicach i wybrał teologię. [75](https://archive.org/details/kpbc.umk.pl.593_konitz_konigliches_1907_001_213271/page/n21)
 
 W 1903 roku Elly Schülke z Dębnicy, córka nauczyciela, wyszła za Heinricha Tessenowa. Mąż został później jednym z najbardziej znanych architektów w Niemczech. Elly zaginęła w 1945 roku podczas ucieczki przed frontem. [37](https://www.digitale-sammlungen.de/de/view/bsb00108175?page=68)
+
+### Żwirownia
+
+Na początku XX wieku gospodarz Born kopał żwir. Obok wielkiego głazu znalazł dwa szkielety. Przy każdym leżał mały żelazny nożyk. Sołtys Riemer wysłał noże i czaszki do muzeum w Gdańsku. Uznano, że to pewnie groby z wczesnego średniowiecza. [20](https://polona.pl/preview/4f9a3647-c6d0-495d-86cd-a246cb046044)
+
+![Dwa szkielety przy kamieniu](assets/szkielety1902.webp)
+
+Wpis w sprawozdaniu muzeum w Gdańsku. [20](https://polona.pl/preview/4f9a3647-c6d0-495d-86cd-a246cb046044)
 
 ### Nieznany człowiek
 
@@ -342,7 +350,7 @@ Od 4 do 10 stycznia 1920 roku urząd zdrowia zapisał w całych Niemczech pię
 
 ### Kasa i budowy
 
-W styczniu 1921 roku wieś dostała własną kasę. Można było w niej oszczędzać i pożyczać, a także razem kupować i sprzedawać. Przewodniczył Otto Mau, zastępcą był Alfred Wordermann, a rachunki prowadził Arthur Radtke. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PTI3X7BIWKDEMI5VC3EBBBMYRBFBQC3Y?issuepage=31)
+W styczniu 1921 roku wieś dostała własną kasę. Można było w niej oszczędzać i pożyczać, a także razem kupować i sprzedawać. Przewodniczył Otto Mau, zastępcą był Alfred Wordelmann, a rachunki prowadził Arthur Radtke. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PTI3X7BIWKDEMI5VC3EBBBMYRBFBQC3Y?issuepage=31)
 
 Rok później Bruno Giesel z Dębnicy otworzył z majstrem Juliusem Schwanitzem firmę budowlaną. Miała siedzibę w [Kołdowie](https://adamzorib.github.io/koldowo/). [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QVDSYBTXQ7R4DXY3ZGATDDVO2AZXQPR7?issuepage=38)
 
@@ -478,6 +486,8 @@ Pod numerem 35 stoi drewniany dom. Według wykazu zabytków gminy zbudowano go w
 
 Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
+**16 I 1323** — Dokument dla Prusa Mylosza na ziemię w Mąkowie. [133](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
 **1348 albo 1368** — Młyn dla Clauka, zwanego Kaszubą. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 **29 VIII 1352** — Przywilej dla sołtysa Wilhelma. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
@@ -513,6 +523,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **15 XII 1839** — Ogłoszenie o zgubionej pieczęci sołtysa. [129](https://archive.org/details/bub_gb_qrMDAAAAcAAJ/page/n829/mode/1up)
 
 **VII 1867** — Trwa sprawa o pastwiska w królewskim lesie. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZOE2D2V6JOKMHHHIRI2HEEM27SDV7BWW?issuepage=11)
+
+**1869–1871** — Nauczyciel Weidemann trzy razy prosi sejm o utraconą pensję. [134](https://www.digitale-sammlungen.de/de/view/bsb10517826?page=1173) [136](https://www.digitale-sammlungen.de/de/view/bsb10814564?page=470)
 
 **VII 1870** — Wicher przestawia stodołę. [18](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77284554)
 
@@ -657,11 +669,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 ### Imiona i nazwiska
 
+**Mylosz** — Prus, miał ziemię w Mąkowie w 1323 roku
+
 **Clauko zwany Kaszubą** — młynarz
 
 **Wilhelm** — sołtys w 1352 roku
 
 **Jenlin** — gospodarz zwolniony z czynszu
+
+**Weidemann** — nauczyciel, wcześniej uczył w Sąpolnie
 
 **Marcin** — młynarz w 1521 roku
 
@@ -1194,6 +1210,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 132. [Deutscher Reichsanzeiger, 8 IX 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/46M7UF332NA2MR57OU5FB7ANABUJLKYG?issuepage=27) · DE  
    S. 27: wpis spółdzielni mleczarskiej w Ględowie, statut i zarząd. — Odczyt ze skanu · XII 2026
+
+133. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · ŁAC  
+   S. 1 (obraz 23): dokument na 10 łanów w Mąkowie (Mankau) i połowę jeziora, Człuchów, 16 I 1323. — Odczyt ze skanu · XII 2026
+
+134. [Pruska Izba Poselska, wykaz petycji, 1869](https://www.digitale-sammlungen.de/de/view/bsb10517826?page=1173) · DE  
+   II. 2316: nauczyciel Weidemann z Damnitz prosi o zwrot pensji utraconej przez odłączenie Damerau od gminy szkolnej Sampohl. — Tekst rozpoznany maszynowo · XII 2026
+
+135. [Pruska Izba Poselska, wykaz petycji, 1870](https://www.digitale-sammlungen.de/de/view/bsb10517833?page=393) · DE  
+   II. 1359: ta sama prośba, wniósł poseł Kellner. — Tekst rozpoznany maszynowo · XII 2026
+
+136. [Pruska Izba Poselska, wykaz petycji, 1871](https://www.digitale-sammlungen.de/de/view/bsb10814564?page=470) · DE  
+   II. 135: ta sama prośba, wniósł poseł Reichensperger. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
