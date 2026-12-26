@@ -194,7 +194,7 @@ We wrześniu 1891 roku w Debrznie stały dwa bataliony 141. pułku piechoty. 1
 
 ### Głosowanie w Jaromierzu
 
-W 1893 roku mieszkańcom Dębnicy kazano głosować w szkole w Jaromierzu. Dębnica miała 635 mieszkańców, tamta gmina 88. Ktoś napisał skargę: chodziło o to, żeby dębniczanom nie chciało się iść. Komisja sejmowa skargę odrzuciła. [27](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775)
+W 1893 roku mieszkańcom Dębnicy kazano głosować w szkole w Jaromierzu. Dębnica miała 635 mieszkańców, tamta gmina 88. Ktoś napisał skargę: chodziło o to, żeby dębniczanom nie chciało się iść. Komisja sejmowa skargę odrzuciła. [27](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775) Już w 1876 roku skarżono się na co innego. Dębnica i Jaromierz miały iść głosować aż do [Biskupnicy](https://adamzorib.github.io/biskupnica/), półtorej mili, czyli około jedenastu kilometrów. Autor skargi uważał, że te dwie wsie mogły głosować razem, na miejscu. [131](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FE6XEBC4TZZRVY4JJV4CRWIH7MN3P2DU?issuepage=1)
 
 ![„Skarga wydaje się bezzasadna”](assets/wybory1894.webp)
 
@@ -513,6 +513,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VII 1867** — Trwa sprawa o pastwiska w królewskim lesie. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZOE2D2V6JOKMHHHIRI2HEEM27SDV7BWW?issuepage=11)
 
 **VII 1870** — Wicher przestawia stodołę. [18](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77284554)
+
+**X 1876** — Skarga: Dębnica ma głosować aż w Biskupnicy. [131](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FE6XEBC4TZZRVY4JJV4CRWIH7MN3P2DU?issuepage=1)
 
 **V 1878** — Statut związku łąkowego. [76](https://archive.org/details/pbc.gda.pl.Nr_22_74370/page/n0)
 
@@ -1184,6 +1186,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 130. [Königlich Preußischer Staats-Anzeiger, 5 VIII 1867](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZOE2D2V6JOKMHHHIRI2HEEM27SDV7BWW?issuepage=11) · DE  
    spis spraw o pastwiska i wspólne grunty, ogłoszenie rejencji z 5 lipca 1867 roku — Odczyt ze skanu · XII 2026
+
+131. [Gladbacher Volkszeitung, 5 X 1876](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FE6XEBC4TZZRVY4JJV4CRWIH7MN3P2DU?issuepage=1) · DE  
+   S. 1: skarga na okręgi wyborcze w powiecie. Gazeta katolicka. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
