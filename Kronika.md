@@ -336,7 +336,7 @@ W lipcu 1916 roku, w środku wojny, żona nauczyciela Radtkego szukała pomoc
 
 W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 93 wpisy z miejscem Damnitz w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Daumitz. To 72 osoby, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 12 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [93](https://doi.org/10.5281/zenodo.18330751)
 
-Na listach z 1914 roku: Otto Pauknin. Z 1915 roku: Josef Ostrowitzki, Robert Albrecht, Karl Sandt, Eduard Giesel, Albert Sandt. Z 1916 roku: Hieronymus Jeschke. Z 1917 roku: Bernhard Sandt. Z 1918 roku: Hugo Radtke, Friedrich Teschke, Gustav Baumann, Otto Gospodarek. [93](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
+Oto te nazwiska. Na listach z 1914 roku: Otto Pauknin. Z 1915 roku: Josef Ostrowitzki, Robert Albrecht, Karl Sandt, Eduard Giesel, Albert Sandt. Z 1916 roku: Hieronymus Jeschke. Z 1917 roku: Bernhard Sandt. Z 1918 roku: Hugo Radtke, Friedrich Teschke, Gustav Baumann, Otto Gospodarek. [93](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Trzech z nich nazywało się Sandt: Karl, Albert i Bernhard. Czy byli braćmi, nie wiemy. [93](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
