@@ -653,7 +653,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1773 | 203 | Kataster po rozbiorze. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/debnica-cmentarz.html) |
 | 1789 | 24 dymy | Domy z kominem. [12](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=188) |
 | 1818 | 232 | 39 domów. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/debnica-cmentarz.html) |
-| przed 1867 | 560 | 61 domów. 282 katolików, 270 ewangelików. Druk z 1868 roku. [17](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up) |
+| 1864 | 560 | 61 domów. 282 katolików, 270 ewangelików. Druk z 1868 roku. [17](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up) |
 | 1867 | 607 | Spis powszechny. [66](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1871 | 598 | 68 domów, z młynem Malzmühle. 324 ewangelików, 274 katolików. [66](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1885 | 635 | 320 katolików, 315 ewangelików. [22](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) |
