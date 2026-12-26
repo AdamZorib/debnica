@@ -230,7 +230,7 @@ Damnitz i Malzmühle na mapie 1∶25 000. [42](http://maps.mapywig.org/m/German
 
 ### Dom robotników
 
-W marcu 1899 roku wieczorem spłonął dom, w którym mieszkali robotnicy jednego z gospodarzy. Spłonęła też chata chałupnika. Oba domy były z drewna i miały dachy ze słomy. Z dobytku „biednych ludzi” nie uratowano prawie nic. [89](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79615573/page/n2)
+W marcu 1899 roku wieczorem spłonął dom, w którym mieszkali robotnicy jednego z gospodarzy. Spłonęła też chata chałupnika. Oba domy były z drewna i miały dachy ze słomy. Z dobytku „biednych ludzi” nie uratowano prawie nic. [89](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79615573/page/n2) Rok później, w nocy na 26 marca 1900 roku, spłonęła zagroda gospodarza Meyera. Stała na wybudowaniu, czyli poza wsią. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_073_260172/page/n4)
 
 ### Narada o młynie
 
@@ -883,6 +883,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 91. [Thorner Zeitung, 8 II 1905](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549526/page/n1) · DE  
    Wiadomość z Człuchowa z 6 lutego o ciele znalezionym na drodze z Ględowa do Dębnicy. — Odczyt ze skanu · XII 2026
+
+92. [„Der Gesellige”, Grudziądz, nr 73, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_073_260172/page/n4) · DE  
+   Wiadomość z Człuchowa z 26 marca: pożar zagrody Meyera — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
