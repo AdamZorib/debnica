@@ -112,6 +112,10 @@ W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich woj
 
 Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [90](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
 
+### Zające do wynajęcia
+
+Jesienią 1834 roku leśnicy szukali dzierżawcy polowania na polach Dębnicy i czterech sąsiednich wsi. Licytację wyznaczono na 12 listopada, na drugą po południu, w człuchowskiej gospodzie „Pod Komturem”. [13](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=755)
+
 ### Plan z 1835 roku
 
 Na planie z 1835 roku widać każdy dom. Dwie drogi obejmują długi, wąski plac. Zagrody stoją po obu jego stronach, a także na środku. Za nimi ciągną się pasy ogrodów. [15](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d)
@@ -119,10 +123,6 @@ Na planie z 1835 roku widać każdy dom. Dwie drogi obejmują długi, wąski p
 ![Każdy dom z osobna](assets/plan1835.webp)
 
 Plan wsi, odbitka w książce z 1938 roku. [15](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d)
-
-### Zające do wynajęcia
-
-Jesienią 1834 roku leśnicy szukali dzierżawcy polowania na polach Dębnicy i czterech sąsiednich wsi. Licytację wyznaczono na 12 listopada, na drugą po południu, w człuchowskiej gospodzie „Pod Komturem”. [13](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=755)
 
 ### Dokąd do kościoła?
 
