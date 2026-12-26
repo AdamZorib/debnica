@@ -254,7 +254,7 @@ We wrześniu 1912 roku następca tronu, książę Wilhelm, przyjechał autem do
 
 W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 93 wpisy z miejscem Damnitz w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Daumitz. To 72 osoby, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 12 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [93](https://doi.org/10.5281/zenodo.18330751)
 
-Na listach z 1914 roku: Otto Pauknin. Z 1915 roku: Josef Ostrowitzki, Robert Albrecht, Karl Sandt, Eduard Giesel, Albert Sandt. Z 1916 roku: Hieronymus Jeschke. Z 1917 roku: Bernhard Sandt. Z 1918 roku: Hugo Radtke, Friedrich Teschke, Gustav Baumann, Otto Gospodarek. [93](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
+Na listach z 1914 roku: Otto Pauknin. Z 1915 roku: Josef Ostrowitzki, Robert Albrecht, Karl Sandt, Eduard Giesel, Albert Sandt. Z 1916 roku: Hieronymus Jeschke. Z 1917 roku: Bernhard Sandt. Z 1918 roku: Hugo Radtke, Friedrich Teschke, Gustav Baumann, Otto Gospodarek. [93](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Trzech z nich nazywało się Sandt: Karl, Albert i Bernhard. Czy byli braćmi, nie wiemy. [93](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
@@ -898,7 +898,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Wiadomość z Człuchowa z 26 marca: pożar zagrody Meyera — Odczyt ze skanu · XII 2026
 
 93. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
-   Indeks pruskich list strat: 93 wpisy z miejscem Damnitz, Kreis Schlochau, 72 różne nazwiska z imieniem, 12 ze słowem „tot”. Także z przekręconą nazwą, na przykład Daumitz. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+   Indeks niemieckich list strat: 93 wpisy z miejscem Damnitz, Kreis Schlochau, 72 różne nazwiska z imieniem, 12 ze słowem „tot”. Także z przekręconą nazwą, na przykład Daumitz. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
