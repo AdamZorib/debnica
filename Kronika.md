@@ -418,6 +418,12 @@ Co roku sprzedawali państwu ponad pięćdziesiąt ton zboża. Brakowało im tyl
 
 W listopadzie 1970 roku koło Związku Młodzieży Wiejskiej z Dębnicy zajęło trzecie miejsce w wojewódzkim konkursie „Działamy na rzecz ludowej obronności”. Startowało prawie pięćset kół. Wygrała młodzież z pegeeru w [Bukowie](https://adamzorib.github.io/bukowo/). [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70680) Rok później Dębnica była druga. Koła zbierały wtedy pamiątki z wojny, spisywały życiorysy żołnierzy i jeździły na rajdy. [118](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71272)
 
+### Świetlica zostaje
+
+W 1955 roku przyjechała do Dębnicy kobieta, która sama prowadziła gospodarstwo i wychowywała ośmioro dzieci. Była też radną powiatową i przez dwie kadencje sekretarzem partii we wsi. [141](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70647)
+
+Koło młodzieży miało pod opieką świetlicę. Prowadził ją najstarszy syn radnej. Gminna spółdzielnia chciała ją zabrać. „Pomogłam im”, powiedziała radna gazecie w grudniu 1970 roku, przed powiatową konferencją partii. Opieka nad kołem była jej partyjnym zadaniem, ale pomogła, jak mówiła, przede wszystkim dlatego, że „byłaby to dla nich krzywda”. Po co spółdzielni była świetlica, gazeta nie napisała. [141](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70647)
+
 ### Pomoc przy żniwach
 
 W 1971 roku młodzi z miejscowego koła Związku Młodzieży Wiejskiej wzięli pod opiekę wybranych rolników. Pomagali im przez całe żniwa. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71201)
@@ -619,6 +625,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VIII 1968** — Dziennikarz odwiedza Majochów. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68664)
 
 **XI 1970** — Koło młodzieży trzecie w województwie. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70680)
+
+**XII 1970** — Gazeta: radna z Dębnicy stanęła w obronie świetlicy. [141](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70647)
 
 **III 1971** — Danuta Równa wygrywa wojewódzki konkurs młodych rolniczek. [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70802)
 
@@ -1244,6 +1252,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 140. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 15 X 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82649) · PL  
    S. 16: zapowiedź meczu Piast Człuchów – Czarni Czarne. — Tekst rozpoznany maszynowo · XII 2026
+
+141. [„Głos Koszaliński”, nr 337 (5730), 4 XII 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70647) · PL  
+   S. 5: rozmowy przed powiatową konferencją partii w Człuchowie, rolniczka z Dębnicy w powiecie człuchowskim. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
