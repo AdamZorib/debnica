@@ -362,6 +362,10 @@ We wrześniu 1947 roku w Dębnicy mieszkało 95 rodzin polskich i 11 ukraińs
 
 Po wojnie powstała tu spółdzielnia rolnicza „Przełom”. Jej przewodniczący, Henryk Lamot, pisał do gazety. W 1952 roku premier wręczył mu za to Brązowy Krzyż Zasługi. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66672)
 
+### Motocykle w żwirowni
+
+Gazeta z 2001 roku napisała, że pierwsze zawody motocrossowe w powiecie odbywały się w 1954 roku, w żwirowni w Dębnicy. Starszego źródła nie znamy. Około 1964 roku zbudowano tor w Człuchowie. [116](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67603) Kto wygrał w Dębnicy, nie wiemy.
+
 ### Spalona szkoła
 
 W 1965 roku odbudowywano szkołę, która spłonęła. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65917) Od czego się zapaliła, gazeta nie podała.
@@ -377,6 +381,10 @@ Równy budował cztery miesiące. Wykopy, dach, tynki i szyby zrobił własnymi
 W sierpniu 1968 roku dziennikarz odwiedził Majochów. Ojciec Władysław miał 68 lat i gospodarzył, jak pisała gazeta, „z ołówkiem w ręku”. Synowie, Władysław i Ryszard, jeździli dwoma ciągnikami. Kupili je jako złom i sami wyremontowali. Na podwórzu leżała łódź, bo Majochowie mieli staw z karpiami. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68664)
 
 Co roku sprzedawali państwu ponad pięćdziesiąt ton zboża. Brakowało im tylko młocarni. Ojciec starał się o nią od dwóch lat i nie mógł jej dostać. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68664)
+
+### Puchary dla koła
+
+W listopadzie 1970 roku koło Związku Młodzieży Wiejskiej z Dębnicy zajęło trzecie miejsce w wojewódzkim konkursie „Działamy na rzecz ludowej obronności”. Startowało prawie pięćset kół. Wygrała młodzież z pegeeru w [Bukowie](https://adamzorib.github.io/bukowo/). [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70680) Rok później Dębnica była druga. Koła zbierały wtedy pamiątki z wojny, spisywały życiorysy żołnierzy i jeździły na rajdy. [118](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71272)
 
 ### Pomoc przy żniwach
 
@@ -396,6 +404,12 @@ We wrześniu 1972 roku Władysław Majoch sprzedał 64 tony ziemniaków jadalny
 
 W 1986 roku Dębnica została siedzibą parafii. Należą do niej między innymi Mosiny. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/debnica-cmentarz.html)
 
+### Boisko Korala
+
+Jesienią 2000 roku piłkarze Korala Dębnica zagrali towarzysko z juniorami Piasta Człuchów. Przegrali 2:5. Z biletów zebrano około 1500 złotych dla pogorzelców ze Skarszewa. [119](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59934)
+
+W sierpniu 2001 roku gazeta opisała turniej na otwarcie nowego boiska. Przyjechały trzy drużyny. Wygrały rezerwy Chojniczanki, a gospodarze byli drudzy. Dwaj zawodnicy strzelili po sześć goli. Puchar dla najlepszego strzelca dostał ten z Dębnicy. On sam uznał, że należy się temu drugiemu. [120](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67604)
+
 ### Trzy cmentarze
 
 We wsi są trzy cmentarze i wszystkie pamiętają niemieckie czasy. W 2002 roku w zapadniętym grobowcu leżała połamana parasolka i płyty gipsowe. „Zniknęła nawet aluminiowa trumna”, mówił jeden z mieszkańców. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67391)
@@ -404,9 +418,13 @@ We wsi są trzy cmentarze i wszystkie pamiętają niemieckie czasy. W 2002 ro
 
 W 2002 roku wieś świętowała 650 lat od przywileju. „Wysłannik komtura” wręczył sołtysowi Zenonowi Pszturowi akt lokacyjny. Na loterii każdy los wygrywał. Można było dostać gaśnicę, taboret albo sto kilogramów węgla. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67407)
 
-We wrześniu tego samego roku dębniczanie zrobili dożynkowy wieniec w kształcie baby. Pojechał na dożynki do Mosin. Partner, zrobiony w [Jęcznikach](https://adamzorib.github.io/jeczniki/), został w domu. „Słomianej wdowie nie brakuje jednak adoratorów”, zażartowała gazeta. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417)
+We wrześniu tego samego roku dębniczanie zrobili dożynkowy wieniec w kształcie baby. Pojechał na dożynki do Mosin. Partner, zrobiony w Jęcznikach, został w domu. „Słomianej wdowie nie brakuje jednak adoratorów”, zażartowała gazeta. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417)
 
 Rok później na dożynki przygotowano 180 litrów grochówki i 250 litrów bigosu. Starościna Elżbieta Bachan podała chleb ze słowami: „Proszę podzielić ten chleb sprawiedliwie, co nie znaczy, że po równo”. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74582)
+
+### Czapka z Kazachstanu
+
+W czerwcu 2003 roku na festynie parafialnym zebrano około 2,5 tysiąca złotych. Pieniądze miały pójść na teren wokół kościoła. Przyszło około trzystu osób, także z [Ględowa](https://adamzorib.github.io/gledowo/), [Jęcznik](https://adamzorib.github.io/jeczniki/) i Skarszewa. Licytowano rower, czarownicę na miotle i trzy czapki, które proboszcz przywiózł z Kazachstanu. Najdroższa czapka poszła za 150 złotych. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74563)
 
 ### Woda na głównej ulicy
 
@@ -532,11 +550,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VII 1952** — Krzyż Zasługi dla Henryka Lamota. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66672)
 
+**1954** — Według późnej wiadomości zawody motocrossowe w żwirowni. [116](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67603)
+
 **VIII 1965** — Odbudowa spalonej szkoły. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65917)
 
 **II 1966** — „Złota Wiecha” dla Aleksandra Równego. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66153)
 
 **VIII 1968** — Dziennikarz odwiedza Majochów. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68664)
+
+**XI 1970** — Koło młodzieży trzecie w województwie. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70680)
 
 **III 1971** — Danuta Równa wygrywa wojewódzki konkurs młodych rolniczek. [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70802)
 
@@ -548,9 +570,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **28 VIII 1986** — Powstaje parafia. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/debnica-cmentarz.html)
 
+**VIII 2001** — Turniej na nowym boisku Korala. [120](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67604)
+
 **2002** — Obchody 650-lecia. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67407)
 
 **IX 2002** — Dożynkowa baba jedzie do Mosin. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417)
+
+**VI 2003** — Licytacja na festynie parafialnym. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74563)
 
 **IX 2003** — Dożynki gminne. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74582)
 
@@ -1075,6 +1101,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 115. [„Der Gesellige”, Grudziądz, nr 270, 18 XI 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_270_232311/page/n4) · DE  
    Wiadomość z Człuchowa z 14 listopada: pożar stodoły w Dębnicy — Odczyt ze skanu · XII 2026
+
+116. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 3 VIII 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67603) · PL  
+   S. 9: historia motocrossu w powiecie człuchowskim, pierwsze zawody w 1954 roku na żwirowni w Dębnicy. — Tekst rozpoznany maszynowo · XII 2026
+
+117. [Głos Koszaliński / Głos Słupski, 9 XI 1970, nr 312 (5705)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70680) · PL  
+   S. 1 i 2: „Najlepsi w konkursie”, prawie 500 kół ZMW, pierwsze miejsce koło w PGR Bukowo, trzecie koło w Dębnicy, powiat człuchowski. — Tekst rozpoznany maszynowo · XII 2026
+
+118. [Głos Koszaliński / Głos Słupski, 11 X 1971, nr 284 (6040)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71272) · PL  
+   S. 2: „Uroczysty finał IV konkursu ZMW”, drugie miejsce koła w Dębnicy, powiat człuchowski. — Tekst rozpoznany maszynowo · XII 2026
+
+119. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 13 X 2000, nr 41 (102)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59934) · PL  
+   S. 2: mecz Korala Dębnica z juniorami Piasta Człuchów, około 1500 zł dla pogorzelców ze Skarszewa. — Tekst rozpoznany maszynowo · XII 2026
+
+120. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 10 VIII 2001, nr 32 (145)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67604) · PL  
+   S. 10: „Puchary zabrali goście”, turniej na otwarcie boiska Korala. — Tekst rozpoznany maszynowo · XII 2026
+
+121. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 27 VI 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74563) · PL  
+   S. 6: „Z festynu na obejście”, festyn parafialny w Dębnicy. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
