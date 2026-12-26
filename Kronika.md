@@ -38,7 +38,7 @@ Młyński staw zalał chłopom pola. Komtur dołożył im za to ziemi. Dopisał 
 
 Ustalono też, kto gdzie łowi ryby. Granice wyznaczono dokładnie, a środek wody miał zostać wolny. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Sprawa wracała. W 1426 roku na brzegu usypano kopiec, który miał tam stać „na wieczny znak”. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-W 1356 roku wielki mistrz dał szesnaście łanów tuż obok dwóm braciom, Henningowi i Paulowi. W zamian mieli stawać na wojnę w pancerzu z blach. Od tej służby, po niemiecku Platendienst, majątek wziął nazwę. Dziś to [Płonica](https://adamzorib.github.io/plonica/). [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Jeszcze w tej kronice wróci.
+W 1356 roku wielki mistrz dał szesnaście łanów tuż obok dwóm braciom, Henningowi i Paulowi. W zamian mieli stawać na wojnę w pancerzu z blach. Od tej służby, po niemiecku Platendienst, majątek wziął nazwę. Dziś to [Płonica](https://adamzorib.github.io/plonica/). [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Jenlin
 
@@ -54,7 +54,7 @@ List gdańskich dowódców, przytoczony w książce z 1893 roku. [8](https://
 
 ## 1454–1772 · Pięciu z dwudziestu
 
-### „Panie, przyjdź z pokojem”
+### Napis na dzwonie
 
 Dębnica miała dzwon z końca piętnastego wieku. Napis był krótki, po dolnoniemiecku: „here kam mit frede”. To znaczy: „Panie, przyjdź z pokojem”. Przepisano go w książce z 1938 roku. [74](https://polona.pl/preview/d8f149d5-cb39-4520-860b-a1205d5c8030) Co się z nim potem stało, nie wiemy.
 
@@ -74,9 +74,9 @@ W 1570 roku starosta oddał kościół w Dębnicy luterańskiemu duchownemu z
 
 W 1624 roku we wsi gospodarowało dwudziestu chłopów. Młynarz musiał co roku utuczyć wieprza dla załogi zamku. [2](http://web.archive.org/web/20200218163541/http://ugczluchow.pl:80/rys-historyczny-debnica.html)
 
-### Rok 1664
+### Po wojnie ze Szwedami
 
-Po wojnie ze Szwedami królewscy urzędnicy zastali tu pięciu [gburów](https://adamzorib.github.io/czarne/slownik.html#gbur). Dawniej było ich dwudziestu. Każdy miał dawać trzy i pół korca owsa, gęś i 25 jaj. „Dla ubóstwa” oddawali mniej, owsa po półtora korca. Było jeszcze dwóch sołtysów. W pustych chałupach mieszkało sześciu ogrodników. Z trzech karczem działała jedna. [10](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+W 1664 roku królewscy urzędnicy zastali tu pięciu [gburów](https://adamzorib.github.io/czarne/slownik.html#gbur). Dawniej było ich dwudziestu. Każdy miał dawać trzy i pół korca owsa, gęś i 25 jaj. „Dla ubóstwa” oddawali mniej, owsa po półtora korca. Było jeszcze dwóch sołtysów. W pustych chałupach mieszkało sześciu ogrodników. Z trzech karczem działała jedna. [10](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
 ![„Dla ubóstwa nie oddają”](assets/opis1664.webp)
 
@@ -84,13 +84,15 @@ Opis wsi po wojnie, wydanie z 1938 roku. [10](https://polona.pl/preview/818f6f
 
 Młyn działał dalej. Człuchowianie mełli w nim słód na piwo. Dwa inne młyny starostwa stały puste. W jednym budynki się przewróciły, po drugim „ledwie znaki młyna widać”. [11](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) Dziś miejsce po młynie słodowym nazywa się Przytok. [2](http://web.archive.org/web/20200218163541/http://ugczluchow.pl:80/rys-historyczny-debnica.html)
 
-### Jan Rymer
+### Nowi gospodarze
 
 W 1746 roku puste gospodarstwo dostał Jan Rymer. Co roku miał płacić trzydzieści guldenów i raz pojechać wozem do Gdańska. [2](http://web.archive.org/web/20200218163541/http://ugczluchow.pl:80/rys-historyczny-debnica.html) Nazwisko Riemer zostało we wsi na długo. Około 1902 roku nosił je sołtys. [20](https://polona.pl/preview/4f9a3647-c6d0-495d-86cd-a246cb046044)
 
 Już 14 lutego 1742 roku Jakob Renwanz dostał we wsi plac pod stodołę, za dwanaście groszy rocznie. Bez zgody zamku nie mógł go nikomu odstąpić, zwłaszcza szlachcie i duchownym. [70](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) W 1746 roku inne gospodarstwo wziął Michał Semrau. Mieszkał tam wcześniej Adam Słom, który miał pracować dla zamku. Uciekł. [70](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) Dokąd, nie wiemy.
 
 ## 1772–1871 · Dom przy domu
+
+### Dwadzieścia cztery domy
 
 W 1773 roku pruscy urzędnicy naliczyli we wsi 203 osoby. Byli wśród nich katolicy i luteranie. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/debnica-cmentarz.html) W 1789 roku opisano Dębnicę jako królewską wieś z katolickim kościołem i 24 domami. [12](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=188)
 
@@ -142,9 +144,7 @@ Mąkowo i Płonica długo nie należały do żadnej katolickiej parafii. W 183
 
 Rozporządzenie o Mąkowie i Płonicy. [16](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=445)
 
-W grudniu 1867 roku Dębnica miała 607 mieszkańców, a cztery lata później 598. W 1871 roku ewangelików było 324, a katolików 274. [66](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) Obie grupy długo były podobnie liczne. Raz było trochę więcej jednych, raz drugich. [22](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [24](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up)
-
-### Zgubiona pieczęć
+### Sołectwo Bonina i zgubiona pieczęć
 
 W 1839 roku na sprzedaż szedł majątek po wolnym sołtysie Johannie Boninie. Wolne sołectwo numer 1 wyceniono na 1321 talarów, 3 srebrne grosze i 4 fenigi, a chałupę numer 27 na 40 talarów. Licytację wyznaczono na 9 lipca. [128](https://archive.org/details/bub_gb_qrMDAAAAcAAJ/page/n270/mode/1up)
 
@@ -165,6 +165,12 @@ Nauczyciel Weidemann z Dębnicy trzy razy prosił sejm w Berlinie o pieniądz
 ### Wędrująca stodoła
 
 W lipcu 1870 roku nad okolicą przeszła burza z gradem. W Dębnicy wicher podniósł stodołę z fundamentu i przestawił ją o ponad dwa metry. [18](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77284554)
+
+### Ewangelicy i katolicy
+
+W grudniu 1867 roku Dębnica miała 607 mieszkańców, a cztery lata później 598. W 1871 roku ewangelików było 324, a katolików 274. [66](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) Obie grupy długo były podobnie liczne. Raz było trochę więcej jednych, raz drugich. [22](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [24](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up)
+
+Pod koniec XIX wieku Stefan Ramułt liczył Kaszubów. W Dębnicy doliczył się siedemnastu na 642 mieszkańców. [26](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
 
 ## 1871–1918 · Siedemdziesiąt marek
 
@@ -208,8 +214,6 @@ W 1893 roku mieszkańcom Dębnicy kazano głosować w szkole w Jaromierzu. D
 
 Druk pruskiego sejmu o głosowaniu w Jaromierzu. [27](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775)
 
-W tych samych latach Stefan Ramułt liczył Kaszubów. W Dębnicy doliczył się siedemnastu na 642 mieszkańców. [26](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
-
 ### Edzard, Lot i Jeremias
 
 Państwowa stadnina w Łobzie rozstawiała swoje ogiery po wsiach. Jedna z takich stacji była w Dębnicy. W 1893 roku stały tu trzy ogiery: Edzard, Lot i Jeremias. Przyprowadzono do nich razem 181 klaczy, żeby miały źrebięta. [97](https://www.digitale-sammlungen.de/de/view/bsb11517424?page=53)
@@ -240,8 +244,6 @@ Gazeta z Grudziądza o procesie S. z Człuchowa i T. z Dębnicy. Nazwisk ni
 
 Kasimir Röhl woził mleko z Dębnicy do mleczarni w Człuchowie. W sierpniu 1895 roku dopisał w książce mlecznej prośbę: gospodarz chce siedemdziesiąt marek zaliczki. Mleczarnia wypłaciła. Röhl wymazał wpis i jeszcze tego samego dnia zniknął z pieniędzmi. [28](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_198_257489/page/n4/mode/1up)
 
-W sierpniu 1906 roku gospodarze z Dębnicy i Ględowa założyli własną spółdzielnię mleczarską. Przewodniczył jej Otto Giesel z Dębnicy. [132](https://www.deutsche-digitale-bibliothek.de/newspaper/item/46M7UF332NA2MR57OU5FB7ANABUJLKYG?issuepage=27) Pisze o niej [kronika Ględowa](https://adamzorib.github.io/gledowo/#mleczarnia1906).
-
 ### Major von Gregory
 
 We wrześniu 1896 roku we wsi stało wojsko. Potem do dwóch gazet przyszło piękne podziękowanie za gościnę. Podpisał je major von Gregory. Do listu dołączono znaczki za druk. Wojsko odpowiedziało, że takiego majora nie ma. Sprawą zajął się prokurator. [29](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72283465/page/n1/mode/1up)
@@ -254,9 +256,9 @@ Notatka o majorze von Gregory. [29](https://archive.org/details/jbc.bj.uj.edu.p
 
 W październiku 1896 roku w nocy zapaliła się stajnia Hieronimusa Thiela. Ogień przeszedł na stodołę, a potem do sąsiada. Spłonęło pięć budynków krytych słomą, a w nich 18 świń, młode bydło i trzy źrebięta. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_247_257810/page/n2/mode/1up) Wiosną Thiel chciał sprzedać plac przy szosie, z domem i nowym murowanym budynkiem do prania i pieczenia chleba. Zachwalał, że to dobre miejsce na sklep z wyszynkiem. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_097_264461) We wrześniu 1898 roku był na liście bankrutów. [34](https://www.digitale-sammlungen.de/de/view/bsb11851205?page=289) Jego gospodarstwo kupił Schülke z Chojniczek za 65 tysięcy marek. [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_209_259269)
 
-### Trzydzieści marek za konia
+### Nagroda za klacz
 
-W czerwcu 1897 roku w Człuchowie odbył się pokaz zwierząt. Gospodarz H. Riemer z Dębnicy dostał trzydzieści marek nagrody za klacz do pracy w polu. [33](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507) To najpewniej Herrmann, ojciec Jana Riemera, o którym będzie jeszcze mowa. [39](https://archive.org/details/IA41548224_0160)
+W czerwcu 1897 roku w Człuchowie odbył się pokaz zwierząt. Gospodarz H. Riemer z Dębnicy dostał trzydzieści marek nagrody za klacz do pracy w polu. [33](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507) To najpewniej Herrmann, ojciec Jana Riemera, późniejszego kuratora szkolnego. [39](https://archive.org/details/IA41548224_0160)
 
 Riemera znano w okolicy już wcześniej. W styczniu 1889 roku H. Riemer z Dębnicy został zastępcą przewodniczącego w związku rolników z czterech wsi. Rolnicy mieli razem kupować ziarno do siewu i sztuczne nawozy. [137](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
 
@@ -268,7 +270,7 @@ W lipcu 1897 roku wdowa Mix z Dębnicy dała ogłoszenie do gazety. Sprzedawa
 
 Po polsku: wiatrak z wiernymi klientami. Ogłoszenie wdowy Mix. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_169_264654/page/n9)
 
-### Za szybko
+### Wypadek na Dworcowej
 
 28 lipca 1897 roku, około dziesiątej wieczorem, Aloys Thiel z Dębnicy jechał przez Człuchów. Ulicę Dworcową właśnie mieli brukować i leżały na niej kamienie. Thiel jechał pewnie za szybko. Wyleciał z wozu i upadł twarzą na kamienie. Gazeta napisała, że mocno się poranił. [81](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr176_92802/page/n2)
 
@@ -292,13 +294,13 @@ W marcu 1899 roku wieczorem spłonął dom, w którym mieszkali robotnicy jed
 
 W grudniu 1899 roku urzędnik z Kwidzyna prowadził w Dębnicy naradę. Przyszli gospodarze z czterech wsi: Dębnicy, [Chrząstowa](https://adamzorib.github.io/chrzastowo/), Mosin i [Strzeczony](https://adamzorib.github.io/strzeczona/). Chodziło o osuszenie łąk. Żeby to zrobić, trzeba było zlikwidować młyn w Chrząstowie. Młynarz miał dostać 7000 marek. Połowę kosztów brało na siebie państwo. [82](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_293_259537/page/n4)
 
-### Elly
+### Nauczyciele i ich dzieci
 
 W 1887 roku Friedrich Schülke uczył w szkole ewangelickiej 61 dzieci. W katolickiej Joseph Weiland miał ich 67. [67](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up) Jego syn, też Joseph, urodził się w Dębnicy 8 października 1885 roku. W 1907 roku zdał maturę w Chojnicach i wybrał teologię. [75](https://archive.org/details/kpbc.umk.pl.593_konitz_konigliches_1907_001_213271/page/n21)
 
 W 1903 roku Elly Schülke z Dębnicy, córka nauczyciela, wyszła za Heinricha Tessenowa. Mąż został później jednym z najbardziej znanych architektów w Niemczech. Elly zaginęła w 1945 roku podczas ucieczki przed frontem. [37](https://www.digitale-sammlungen.de/de/view/bsb00108175?page=68)
 
-### Żwirownia
+### Dwa szkielety w żwirowni
 
 Na początku XX wieku gospodarz Born kopał żwir. Obok wielkiego głazu znalazł dwa szkielety. Przy każdym leżał mały żelazny nożyk. Sołtys Riemer wysłał noże i czaszki do muzeum w Gdańsku. Uznano, że to pewnie groby z wczesnego średniowiecza. [20](https://polona.pl/preview/4f9a3647-c6d0-495d-86cd-a246cb046044)
 
@@ -309,6 +311,10 @@ Wpis w sprawozdaniu muzeum w Gdańsku. [20](https://polona.pl/preview/4f9a3647
 ### Nieznany człowiek
 
 5 lutego 1905 roku na drodze z [Ględowa](https://adamzorib.github.io/gledowo/) do Dębnicy znaleziono ciało nieznanego mężczyzny. Gazeta przypuszczała, że zamarzł podczas śnieżycy w ostatnich dniach. [91](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549526/page/n1) Kim był i dokąd szedł, nie wiemy.
+
+### Mleczarnia z Ględowem
+
+W sierpniu 1906 roku gospodarze z Dębnicy i Ględowa założyli własną spółdzielnię mleczarską. Przewodniczył jej Otto Giesel z Dębnicy. [132](https://www.deutsche-digitale-bibliothek.de/newspaper/item/46M7UF332NA2MR57OU5FB7ANABUJLKYG?issuepage=27) Pisze o niej [kronika Ględowa](https://adamzorib.github.io/gledowo/#mleczarnia1906).
 
 ### Sufit w łóżku
 
@@ -324,7 +330,7 @@ Napisało o tym najpierw pismo dla nauczycieli. Tytuł był kpiną: „Szkolny 
 
 We wrześniu 1912 roku następca tronu, książę Wilhelm, przyjechał autem do [Domisławia](https://adamzorib.github.io/domislaw/) i wsiadł na konia. Był przeziębiony. Poprowadził swoich huzarów do ćwiczebnej bitwy. Zaczęła się pod Biskupnicą, a przesunęła aż pod Dębnicę. [40](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_218_166716) Według innej wiadomości główna bitwa tego dnia rozegrała się dalej, [za Uniechowem](https://adamzorib.github.io/uniechow/#kronprinz).
 
-### 365 mórg
+### Bracia Neumann kupują ziemię
 
 W sierpniu 1913 roku gazeta podała, że pani Fedtke, właścicielka ziemska z Dębnicy, sprzedała 365 mórg, czyli ponad dziewięćdziesiąt hektarów. Kupili je bracia Neumann, kupcy z Człuchowa, za 182 tysiące marek. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/F3IVDAWBPDIKLNFYIPXRVQA5N5J3JF34?issuepage=13)
 
@@ -372,7 +378,7 @@ Na początku grudnia 1930 roku krawiec Flehmer z Dębnicy jechał wozem gospod
 
 Jan Riemer, syn gospodarza z Dębnicy, urodził się w 1876 roku. Po szkole pracował dwa lata jako kupiec na południu Rosji. Potem uczył się w seminarium duchownym w Pelplinie, a w końcu studiował we Wrocławiu. Pracę doktorską napisał o ropie naftowej spod Hanoweru. [39](https://archive.org/details/IA41548224_0160) W wolnej Polsce był kuratorem szkolnym w Toruniu, a potem uczył w Wyższej Szkole Handlowej w Warszawie. [2](http://web.archive.org/web/20200218163541/http://ugczluchow.pl:80/rys-historyczny-debnica.html)
 
-### Obiad po żniwach
+### Studenci z Hamburga na żniwach
 
 Od 1935 roku studenci z Hamburga przyjeżdżali latem pomagać gospodarzom w powiecie człuchowskim. Wyjazdy urządzała nazistowska organizacja studentów. Miała też cel polityczny: umacniać niemieckość przy granicy z Polską. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DP7A3PCCJ6AITPEBFU6RTYH3ONA3MQHF?issuepage=6) W 1939 roku na żniwa miało wyjechać z Hamburga trzysta osób, na cztery albo sześć tygodni. Miały mieszkać u gospodarzy. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OHAZF32FB7DHSESKCQQSNQYOCDALIOB2?issuepage=6) Studenci z Hamburga pracowali tego lata także pod Kołobrzegiem. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PIIDJIIKFTU4IEEPOPIAE3CZDGSBPNBS?issuepage=1)
 
@@ -380,7 +386,7 @@ Pod koniec lipca odwiedził ich rektor uniwersytetu, profesor Wilhelm Gundert. B
 
 Pisała o tym gazeta partii nazistowskiej i miała te wyjazdy chwalić. Rektor przyznał jednak, że nie każdy student jechał „bez szemrania”, a gospodarze z początku im nie ufali. Artykuł wyszedł 13 sierpnia 1939 roku. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PIIDJIIKFTU4IEEPOPIAE3CZDGSBPNBS?issuepage=1) Dziewiętnaście dni później Niemcy napadły na Polskę.
 
-### Luty 1945
+### Front w Dębnicy
 
 20 lutego 1945 roku wieś sfotografowano z samolotu. [43](https://www.digitale-sammlungen.de/de/view/bsb00093281?page=62) Cztery dni później zajęła ją radziecka 19. armia. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) W samym Człuchowie Niemcy jeszcze się bronili. Rosjanie nie czekali. Z Dębnicy ominęli miasto i przez Stołczno szybko ruszyli w stronę [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). [84](https://archive.org/details/pommern1945eines0000lind) 25 lutego nazwę Dębnicy podał wojenny komunikat. [44](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70796) Z okolic Dębnicy i Wierzchowa ostrzeliwano Człuchów. [45](http://archiwum.ugczluchow.pl/rys-historyczny-wierzchowo.html)
 
@@ -424,15 +430,15 @@ W 1955 roku przyjechała do Dębnicy kobieta, która sama prowadziła gospodar
 
 Koło młodzieży miało pod opieką świetlicę. Prowadził ją najstarszy syn radnej. Gminna spółdzielnia chciała ją zabrać. „Pomogłam im”, powiedziała radna gazecie w grudniu 1970 roku, przed powiatową konferencją partii. Opieka nad kołem była jej partyjnym zadaniem, ale pomogła, jak mówiła, przede wszystkim dlatego, że „byłaby to dla nich krzywda”. Po co spółdzielni była świetlica, gazeta nie napisała. [141](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70647)
 
-### Pomoc przy żniwach
-
-W 1971 roku młodzi z miejscowego koła Związku Młodzieży Wiejskiej wzięli pod opiekę wybranych rolników. Pomagali im przez całe żniwa. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71201)
-
 ### Dojarka w nagrodę
 
 W marcu 1971 roku gazeta podała wyniki konkursu młodych rolników w województwie. Liczyły się plony i hodowla w 1970 roku. Wśród dziewcząt wygrała Danuta Równa z Dębnicy. Gospodarstwo miało nieco ponad dziesięć hektarów. [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70802) Latem gazeta nazwała ją młodą wicemistrzynią plonów w kraju. Za mistrzowski tytuł dostała dojarkę. [102](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71049)
 
 Zespół młodych rolników założył we wsi Jan Żukowski. Równa też do niego należała. Sprawdzali na polach nowe odmiany zbóż i ziemniaków. Trzynastu gospodarzy we wsi miało już wtedy własny ciągnik. [102](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71049) W lutym 1972 roku gazeta napisała, że Żukowski został w województwie Młodym Mistrzem Gospodarności za 1971 rok. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71515)
+
+### Pomoc przy żniwach
+
+W 1971 roku młodzi z miejscowego koła Związku Młodzieży Wiejskiej wzięli pod opiekę wybranych rolników. Pomagali im przez całe żniwa. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71201)
 
 ### Ziemniaki
 
@@ -447,6 +453,8 @@ W 1986 roku Dębnica została siedzibą parafii. Należą do niej między inny
 Jesienią 2000 roku piłkarze Korala Dębnica zagrali towarzysko z juniorami Piasta Człuchów. Przegrali 2:5. Z biletów zebrano około 1500 złotych dla pogorzelców ze Skarszewa. [119](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59934)
 
 W sierpniu 2001 roku gazeta opisała turniej na otwarcie nowego boiska. Przyjechały trzy drużyny. Wygrały rezerwy Chojniczanki, a gospodarze byli drudzy. Dwaj zawodnicy strzelili po sześć goli. Puchar dla najlepszego strzelca dostał ten z Dębnicy. On sam uznał, że należy się temu drugiemu. [120](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67604)
+
+W maju 2009 roku obok stadionu Korala otwarto boisko Orlik. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82355)
 
 ### Trzy cmentarze
 
@@ -464,7 +472,7 @@ Rok później na dożynki przygotowano 180 litrów grochówki i 250 litrów big
 
 W czerwcu 2003 roku na festynie parafialnym zebrano około 2,5 tysiąca złotych. Pieniądze miały pójść na teren wokół kościoła. Przyszło około trzystu osób, także z [Ględowa](https://adamzorib.github.io/gledowo/), [Jęcznik](https://adamzorib.github.io/jeczniki/) i Skarszewa. Licytowano rower, czarownicę na miotle i trzy czapki, które proboszcz przywiózł z Kazachstanu. Najdroższa czapka poszła za 150 złotych. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74563)
 
-### Woda na głównej ulicy
+### Odwilż i mróz
 
 W marcu 2005 roku po odwilży główną ulicą płynęły potoki. Droga za kościołem zamieniła się w staw. Dzieci szły do szkoły po płocie, trzymając się siatki. „Sił natury nie powstrzymamy”, powiedział sekretarz gminy. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81775) Wiosną 2007 roku mróz zniszczył w sadach około 90 procent kwiatów. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82052)
 
@@ -514,19 +522,21 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1570** — Starosta oddaje kościół luterańskiemu duchownemu. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/debnica-cmentarz.html)
 
+**1616** — Kościół znów jest katolicki. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/debnica-cmentarz.html)
+
 **1624** — Młynarz tuczy wieprza dla zamku. [2](http://web.archive.org/web/20200218163541/http://ugczluchow.pl:80/rys-historyczny-debnica.html)
 
 **1664** — Pięciu gburów zamiast dwudziestu. [10](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
 **1746** — Jan Rymer bierze puste gospodarstwo. [2](http://web.archive.org/web/20200218163541/http://ugczluchow.pl:80/rys-historyczny-debnica.html)
 
+**1773** — Pruscy urzędnicy naliczyli 203 osoby. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/debnica-cmentarz.html)
+
+**1789** — Wieś ma 24 domy i katolicki kościół. [12](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=188)
+
 **14 V 1822** — Urząd ogłasza, że Franz Scharmer skończył seminarium w Malborku. [94](https://www.digitale-sammlungen.de/de/view/bsb10694654?page=305)
 
 **1823** — Szkoła w Dębnicy zamawia kronikę wydaną w Królewcu. [90](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34)
-
-**20 II 1824** — Sołectwo Kuchenbeckera znów na sprzedaż. [126](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n181/mode/1up)
-
-**12 XI 1834** — Termin licytacji polowania. [13](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=755)
 
 **1835** — Plan wsi, dom po domu. [15](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d)
 
@@ -535,8 +545,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **9 VII 1839** — Termin licytacji wolnego sołectwa po Johannie Boninie. [128](https://archive.org/details/bub_gb_qrMDAAAAcAAJ/page/n270/mode/1up)
 
 **15 XII 1839** — Ogłoszenie o zgubionej pieczęci sołtysa. [129](https://archive.org/details/bub_gb_qrMDAAAAcAAJ/page/n829/mode/1up)
-
-**VII 1867** — Trwa sprawa o pastwiska w królewskim lesie. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZOE2D2V6JOKMHHHIRI2HEEM27SDV7BWW?issuepage=11)
 
 **1869–1871** — Nauczyciel Weidemann trzy razy prosi sejm o utraconą pensję. [134](https://www.digitale-sammlungen.de/de/view/bsb10517826?page=1173) [136](https://www.digitale-sammlungen.de/de/view/bsb10814564?page=470)
 
@@ -554,11 +562,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **20 IX 1890** — Pożar owczarni i pierwsza akcja straży z Człuchowa. [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_222_232263/page/n2)
 
-**13 XI 1890** — Płonie stodoła Fetkego. [115](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_270_232311/page/n4)
-
 **6 VII 1891** — Lekcja Schülkego o wyjeżdżaniu z Niemiec. [78](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_157_245725/page/n4)
-
-**IX 1891** — Pod Dębnicą mają się zacząć manewry. [95](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_214_245786/page/n1)
 
 **1893** — Dębniczanie mają głosować w Jaromierzu. [27](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775)
 
@@ -566,15 +570,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **30 IX 1894** — Poświęcenie dzisiejszego kościoła. [31](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_232_247771)
 
-**XI 1894** — Nocny napad na szewców z Człuchowa. [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_268_247866/page/n4)
-
 **21 VIII 1895** — Röhl znika z siedemdziesięcioma markami. [28](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_198_257489/page/n4/mode/1up)
 
 **IX 1896** — Fałszywe podziękowanie majora. [29](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72283465/page/n1/mode/1up)
 
 **X 1896** — Pożar u Thiela. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_247_257810/page/n2/mode/1up)
-
-**10 VI 1897** — Nagroda dla Riemera za klacz. [33](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507)
 
 **VII 1897** — Wdowa Mix sprzedaje wiatrak. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_169_264654/page/n9)
 
@@ -588,6 +588,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **5 II 1905** — Na drodze z Ględowa znaleziono ciało nieznanego mężczyzny. [91](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549526/page/n1)
 
+**VIII 1906** — Gospodarze z Dębnicy i Ględowa zakładają spółdzielnię mleczarską. [132](https://www.deutsche-digitale-bibliothek.de/newspaper/item/46M7UF332NA2MR57OU5FB7ANABUJLKYG?issuepage=27)
+
 **VI 1908** — Gazety: na łóżko nauczyciela spadł sufit. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4VI3WSPPGZ3X2YHANNZFDWMV3FG4KL46?issuepage=7)
 
 **13 IX 1912** — Ćwiczebna bitwa z udziałem następcy tronu. [40](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_218_166716)
@@ -595,8 +597,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VIII 1913** — Gazeta: bracia Neumann kupili 365 mórg. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/F3IVDAWBPDIKLNFYIPXRVQA5N5J3JF34?issuepage=13)
 
 **1914–1919** — Listy strat z wojny. Przy 12 nazwiskach słowo „nie żyje”. [93](https://doi.org/10.5281/zenodo.18330751)
-
-**VII 1916** — Żona nauczyciela szuka pomocy do ogrodu i kozy. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/62ISLBG3FMQJYDYK42HPGUHDDVUBALPL?issuepage=4)
 
 **I 1920** — Jedno zachorowanie na ospę. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DYZMINBIW4NCKU375TYYA54GEKZGKGWI?issuepage=7)
 
@@ -624,13 +624,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VIII 1968** — Dziennikarz odwiedza Majochów. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68664)
 
-**XI 1970** — Koło młodzieży trzecie w województwie. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70680)
-
 **XII 1970** — Gazeta: radna z Dębnicy stanęła w obronie świetlicy. [141](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70647)
 
 **III 1971** — Danuta Równa wygrywa wojewódzki konkurs młodych rolniczek. [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70802)
-
-**1971** — Młodzi pomagają przy żniwach. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71201)
 
 **II 1972** — Jan Żukowski Młodym Mistrzem Gospodarności. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71515)
 
@@ -643,8 +639,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **2002** — Obchody 650-lecia. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67407)
 
 **IX 2002** — Dożynkowa baba jedzie do Mosin. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417)
-
-**VI 2003** — Licytacja na festynie parafialnym. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74563)
 
 **IX 2003** — Dożynki gminne. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74582)
 
