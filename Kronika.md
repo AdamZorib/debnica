@@ -478,6 +478,12 @@ Pieniądze przyznano w 2010 roku. Roboty zaczęły się w czerwcu 2012 roku.
 
 W Dębnicy wszystko było gotowe już w październiku 2014 roku. Śmieci przykryto szczelną warstwą i ziemią, zasiano trawę, posadzono drzewa i krzewy. Były też badania archeologiczne. [125](https://czluchow.eu/sites/default/files/pliki/pages/import/notka_o_zaawansowaniu.pdf) Co w nich znaleziono, nie wiemy.
 
+### Zza płotu
+
+W maju 2010 roku Piast Człuchów miał grać u siebie z Brdą [Przechlewo](https://adamzorib.github.io/przechlewo/). Policja uznała, że w mieście byłoby to zbyt ryzykowne. Kibice obu drużyn za sobą nie przepadali, a tych z Przechlewa chcieli wesprzeć jeszcze kibice z Chojnic. Mecz przeniesiono więc do Dębnicy. Gmina użyczyła stadionu pod warunkiem, że trybuny będą puste. [138](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82628) Mimo to przyszło kilkudziesięciu kibiców. Oglądali grę zza płotu i wywiesili transparent. Piast wygrał 4:2. [139](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82629)
+
+W październiku miało być tak samo przy meczu z Czarnymi Czarne. Burmistrz Człuchowa dołożył jednak pieniądze na ochronę i zapowiedziano, że mecz odbędzie się w mieście, z kibicami. [140](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82649)
+
 ### Dziś
 
 W 2025 roku Dębnica miała 310 mieszkańców. [1](https://pl.wikipedia.org/wiki/D%C4%99bnica_(wojew%C3%B3dztwo_pomorskie)) „Kiedyś były trzy auta we wsi, a teraz po trzy stoją na jednym podwórku”, mówił sołtys w 2010 roku. Z czterdziestu gospodarzy zostało kilkunastu, a pól uprawia się tyle samo. Brakowało mu tylko chodnika przez wieś. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82623)
@@ -641,6 +647,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **II 2007** — Autobus z wyborcami. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82040)
 
 **20 V 2009** — Otwarcie boiska Orlik obok stadionu drużyny Koral. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82355)
+
+**V 2010** — Mecz Piasta z Brdą przy pustych trybunach. Kibice patrzą zza płotu. [139](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82629)
 
 **X 2014** — Stare składowisko śmieci jest już przykryte i obsadzone. [125](https://czluchow.eu/sites/default/files/pliki/pages/import/notka_o_zaawansowaniu.pdf)
 
@@ -1227,6 +1235,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 137. [Konitzer Tageblatt, nr 39, 15 II 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) · DE  
    Wiadomość z Człuchowa z 13 lutego: dziesięć związków rolników. W pierwszym Ględowo, Wielkie Jęczniki, Dębnica i Wierzchowo. — Odczyt ze skanu · XII 2026
+
+138. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 28 V 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82628) · PL  
+   S. 3: o przeniesieniu meczu Piast Człuchów – Brda Przechlewo do Dębnicy. — Tekst rozpoznany maszynowo · XII 2026
+
+139. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 4 VI 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82629) · PL  
+   S. 15: relacja z meczu Piast Człuchów – Brda Przechlewo. — Tekst rozpoznany maszynowo · XII 2026
+
+140. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 15 X 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82649) · PL  
+   S. 16: zapowiedź meczu Piast Człuchów – Czarni Czarne. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
