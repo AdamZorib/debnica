@@ -166,6 +166,8 @@ Dziesięć lat później w Człuchowie zebrali się nauczyciele z okręgu. By�
 
 20 września 1890 roku wieczorem zapaliła się w Dębnicy owczarnia gospodarza T. Kłócił się wcześniej ze swoimi ludźmi, więc podejrzewano podpalenie. Zwierzęta uratowano z wielkim trudem. Przyjechali też ochotnicy z nowej [straży pożarnej w Człuchowie](https://adamzorib.github.io/czluchow/#straz1889). To była ich pierwsza akcja. [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_222_232263/page/n2)
 
+13 listopada pod wieczór wezwano ich znowu. W Dębnicy spłonęła stodoła gospodarza Fetkego, ze wszystkim, co w niej było. Ogień miał zaprószyć parobek, który palił przy pracy. [115](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_270_232311/page/n4)
+
 ### Pułk idzie do Dębnicy
 
 We wrześniu 1891 roku w Debrznie stały dwa bataliony 141. pułku piechoty. 12 września o świcie pułk miał ruszyć do Dębnicy. Tam miały się zacząć właściwe manewry. [95](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_214_245786/page/n1) Trzy dni później piechota nadeszła od strony Dębnicy pod Człuchów i dostała się pod ogień strzelców. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_218_245791/page/n1) To były tylko ćwiczenia. Opisujemy je w [kronice Człuchowa](https://adamzorib.github.io/czluchow/#manewry1891).
@@ -467,6 +469,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **29 I 1883** — Agent Hein zostaje uniewinniony. [21](https://archive.org/details/jbc.bj.uj.edu.pl.0081_NDIGCZAS040439_106854190/page/n5/mode/1up)
 
 **20 IX 1890** — Pożar owczarni i pierwsza akcja straży z Człuchowa. [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_222_232263/page/n2)
+
+**13 XI 1890** — Płonie stodoła Fetkego. [115](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_270_232311/page/n4)
 
 **6 VII 1891** — Lekcja Schülkego o wyjeżdżaniu z Niemiec. [78](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_157_245725/page/n4)
 
@@ -1068,6 +1072,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 114. [Hamburger Tageblatt, 13 VIII 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PIIDJIIKFTU4IEEPOPIAE3CZDGSBPNBS?issuepage=1) · DE  
    S. 1: rektor Wilhelm Gundert o studentach na żniwach, obiad w gospodarstwie w Dębnicy. Gazeta partii nazistowskiej. — Odczyt ze skanu · XII 2026
+
+115. [„Der Gesellige”, Grudziądz, nr 270, 18 XI 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_270_232311/page/n4) · DE  
+   Wiadomość z Człuchowa z 14 listopada: pożar stodoły w Dębnicy — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
