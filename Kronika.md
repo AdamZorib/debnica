@@ -84,7 +84,7 @@ Młyn działał dalej. Człuchowianie mełli w nim słód na piwo. Dwa inne mł
 
 W 1746 roku puste gospodarstwo dostał Jan Rymer. Co roku miał płacić trzydzieści guldenów i raz pojechać wozem do Gdańska. [2](http://web.archive.org/web/20200218163541/http://ugczluchow.pl:80/rys-historyczny-debnica.html) Nazwisko Riemer zostało we wsi na długo. Około 1902 roku nosił je sołtys. [20](https://polona.pl/preview/4f9a3647-c6d0-495d-86cd-a246cb046044)
 
-Cztery lata wcześniej, 14 lutego 1742 roku, Jakob Renwanz dostał we wsi plac pod stodołę, za dwanaście groszy rocznie. Bez zgody zamku nie mógł go nikomu odstąpić, zwłaszcza szlachcie i duchownym. [70](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) W 1746 roku inne gospodarstwo wziął Michał Semrau. Mieszkał tam wcześniej Adam Słom, który miał pracować dla zamku. Uciekł. [70](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) Dokąd, nie wiemy.
+Już 14 lutego 1742 roku Jakob Renwanz dostał we wsi plac pod stodołę, za dwanaście groszy rocznie. Bez zgody zamku nie mógł go nikomu odstąpić, zwłaszcza szlachcie i duchownym. [70](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) W 1746 roku inne gospodarstwo wziął Michał Semrau. Mieszkał tam wcześniej Adam Słom, który miał pracować dla zamku. Uciekł. [70](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) Dokąd, nie wiemy.
 
 ## 1772–1871 · Dom przy domu
 
