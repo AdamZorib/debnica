@@ -252,7 +252,7 @@ Wpis w sprawozdaniu muzeum w Gdańsku. [20](https://polona.pl/preview/4f9a3647
 
 ### Kolejka, której nie było
 
-W 1898 roku planowano małą kolej lokalną z Człuchowa przez Dębnicę i [Mosiny](https://adamzorib.github.io/mosiny/) aż do Jastrowia. [19](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302) Na mapie z 1935 roku jej nie ma. [42](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+W 1898 roku planowano małą kolej lokalną z Człuchowa przez Dębnicę i Mosiny aż do Jastrowia. [19](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302) Na mapie z 1935 roku jej nie ma. [42](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
 
 ![Wieś i młyn słodowy](assets/mapa1935.webp)
 
@@ -276,9 +276,27 @@ W 1903 roku Elly Schülke z Dębnicy, córka nauczyciela, wyszła za Heinrich
 
 5 lutego 1905 roku na drodze z [Ględowa](https://adamzorib.github.io/gledowo/) do Dębnicy znaleziono ciało nieznanego mężczyzny. Gazeta przypuszczała, że zamarzł podczas śnieżycy w ostatnich dniach. [91](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549526/page/n1) Kim był i dokąd szedł, nie wiemy.
 
+### Sufit w łóżku
+
+W czerwcu 1908 roku gazety w różnych stronach Niemiec pisały o szkole w Dębnicy. Nauczyciel obudził się nagle w nocy. Kawałek sufitu spadł mu na łóżko. Ledwie wstał, runął większy kawałek i przysypał łóżko gruzem. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4VI3WSPPGZ3X2YHANNZFDWMV3FG4KL46?issuepage=7) [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S2G7CCAQOSZCZW44RPJYJMOXHKKQ67JH?issuepage=2)
+
+![„Szkolny pałac”](assets/u_sufit1908.webp)
+
+Gazeta z Ohligs, 19 czerwca 1908 roku. W siódmym wierszu nazwa Damnitz, czyli Dębnica. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4VI3WSPPGZ3X2YHANNZFDWMV3FG4KL46?issuepage=7)
+
+Napisało o tym najpierw pismo dla nauczycieli. Tytuł był kpiną: „Szkolny pałac Brühla”. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4VI3WSPPGZ3X2YHANNZFDWMV3FG4KL46?issuepage=7) Wieś miała dwie szkoły, ewangelicką i katolicką. [67](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up) O którą chodziło, gazety nie podały.
+
 ### Bitwa na niby
 
 We wrześniu 1912 roku następca tronu, książę Wilhelm, przyjechał autem do [Domisławia](https://adamzorib.github.io/domislaw/) i wsiadł na konia. Był przeziębiony. Poprowadził swoich huzarów do ćwiczebnej bitwy. Zaczęła się pod [Biskupnicą](https://adamzorib.github.io/biskupnica/), a przesunęła aż pod Dębnicę. [40](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_218_166716) Według innej wiadomości główna bitwa tego dnia rozegrała się dalej, [za Uniechowem](https://adamzorib.github.io/uniechow/#kronprinz).
+
+### 365 mórg
+
+W sierpniu 1913 roku gazeta podała, że pani Fedtke, właścicielka ziemska z Dębnicy, sprzedała 365 mórg, czyli ponad dziewięćdziesiąt hektarów. Kupili je bracia Neumann, kupcy z Człuchowa, za 182 tysiące marek. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/F3IVDAWBPDIKLNFYIPXRVQA5N5J3JF34?issuepage=13)
+
+### Ogród i koza
+
+W lipcu 1916 roku, w środku wojny, żona nauczyciela Radtkego szukała pomocnicy. Dziewczyna miała umieć szyć i gotować. Ogłoszenie uprzedzało: „z pracą w ogrodzie i kozą”. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/62ISLBG3FMQJYDYK42HPGUHDDVUBALPL?issuepage=4)
 
 ### Listy strat
 
@@ -293,6 +311,16 @@ Trzech z nich nazywało się Sandt: Karl, Albert i Bernhard. Czy byli braćmi,
 ### Jedna linia w projekcie
 
 W 1919 roku w Paryżu rysowano granicę między Niemcami a Polską. W pierwszym projekcie traktatu Dębnica jest wymieniona z nazwy. Granica miała iść na wschód od niej, a potem na wschód od Człuchowa i Ględowa. [83](https://www.digitale-sammlungen.de/de/view/bsb00042820?page=162) Wieś została w Niemczech.
+
+### Ospa
+
+Od 4 do 10 stycznia 1920 roku urząd zdrowia zapisał w całych Niemczech piętnaście zachorowań na ospę. Jedno było w Dębnicy, jedno w [Brzeziu](https://adamzorib.github.io/brzezie/). [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DYZMINBIW4NCKU375TYYA54GEKZGKGWI?issuepage=7) Co się stało z chorymi, wykaz nie mówi.
+
+### Kasa i budowy
+
+W styczniu 1921 roku wieś dostała własną kasę. Można było w niej oszczędzać i pożyczać, a także razem kupować i sprzedawać. Przewodniczył Otto Mau, zastępcą był Alfred Wordermann, a rachunki prowadził Arthur Radtke. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PTI3X7BIWKDEMI5VC3EBBBMYRBFBQC3Y?issuepage=31)
+
+Rok później Bruno Giesel z Dębnicy otworzył z majstrem Juliusem Schwanitzem firmę budowlaną. Miała siedzibę w [Kołdowie](https://adamzorib.github.io/koldowo/). [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QVDSYBTXQ7R4DXY3ZGATDDVO2AZXQPR7?issuepage=38)
 
 ### Dwie szkoły
 
@@ -309,6 +337,14 @@ Na początku grudnia 1930 roku krawiec Flehmer z Dębnicy jechał wozem gospod
 ### Jan Riemer
 
 Jan Riemer, syn gospodarza z Dębnicy, urodził się w 1876 roku. Po szkole pracował dwa lata jako kupiec na południu Rosji. Potem uczył się w seminarium duchownym w Pelplinie, a w końcu studiował we Wrocławiu. Pracę doktorską napisał o ropie naftowej spod Hanoweru. [39](https://archive.org/details/IA41548224_0160) W wolnej Polsce był kuratorem szkolnym w Toruniu, a potem uczył w Wyższej Szkole Handlowej w Warszawie. [2](http://web.archive.org/web/20200218163541/http://ugczluchow.pl:80/rys-historyczny-debnica.html)
+
+### Obiad po żniwach
+
+Od 1935 roku studenci z Hamburga przyjeżdżali latem pomagać gospodarzom w powiecie człuchowskim. Wyjazdy urządzała nazistowska organizacja studentów. Miała też cel polityczny: umacniać niemieckość przy granicy z Polską. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DP7A3PCCJ6AITPEBFU6RTYH3ONA3MQHF?issuepage=6) W 1939 roku na żniwa miało wyjechać z Hamburga trzysta osób, na cztery albo sześć tygodni. Miały mieszkać u gospodarzy. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OHAZF32FB7DHSESKCQQSNQYOCDALIOB2?issuepage=6) Studenci z Hamburga pracowali tego lata także pod Kołobrzegiem. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PIIDJIIKFTU4IEEPOPIAE3CZDGSBPNBS?issuepage=1)
+
+Pod koniec lipca odwiedził ich rektor uniwersytetu, profesor Wilhelm Gundert. Był na polach w Dębnicy, [Mosinach](https://adamzorib.github.io/mosiny/), [Słupi](https://adamzorib.github.io/slupia/) i [Myśligoszczy](https://adamzorib.github.io/mysligoszcz/). [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QPHXD6HXL4XU6MM2LMQKKAFYAKSZHPTK?issuepage=6) W jednym gospodarstwie w Dębnicy obiad ugotowała studentka. Po jedzeniu siedemdziesięcioośmioletni ojciec gospodarza ujął dłoń rektora w obie ręce i podziękował za pomoc. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PIIDJIIKFTU4IEEPOPIAE3CZDGSBPNBS?issuepage=1) Nazwiska rektor nie podał.
+
+Pisała o tym gazeta partii nazistowskiej i miała te wyjazdy chwalić. Rektor przyznał jednak, że nie każdy student jechał „bez szemrania”, a gospodarze z początku im nie ufali. Artykuł wyszedł 13 sierpnia 1939 roku. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PIIDJIIKFTU4IEEPOPIAE3CZDGSBPNBS?issuepage=1) Dziewiętnaście dni później Niemcy napadły na Polskę.
 
 ### Luty 1945
 
@@ -464,11 +500,25 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **5 II 1905** — Na drodze z Ględowa znaleziono ciało nieznanego mężczyzny. [91](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549526/page/n1)
 
+**VI 1908** — Gazety: na łóżko nauczyciela spadł sufit. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4VI3WSPPGZ3X2YHANNZFDWMV3FG4KL46?issuepage=7)
+
 **13 IX 1912** — Ćwiczebna bitwa z udziałem następcy tronu. [40](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_218_166716)
+
+**VIII 1913** — Gazeta: bracia Neumann kupili 365 mórg. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/F3IVDAWBPDIKLNFYIPXRVQA5N5J3JF34?issuepage=13)
+
+**VII 1916** — Żona nauczyciela szuka pomocy do ogrodu i kozy. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/62ISLBG3FMQJYDYK42HPGUHDDVUBALPL?issuepage=4)
 
 **1914–1919** — Listy strat z wojny. Przy 12 nazwiskach słowo „nie żyje”. [93](https://doi.org/10.5281/zenodo.18330751)
 
+**I 1920** — Jedno zachorowanie na ospę. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DYZMINBIW4NCKU375TYYA54GEKZGKGWI?issuepage=7)
+
+**17 I 1921** — Statut wiejskiej kasy. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PTI3X7BIWKDEMI5VC3EBBBMYRBFBQC3Y?issuepage=31)
+
+**1 III 1922** — Rusza firma budowlana Schwanitza i Giesela. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QVDSYBTXQ7R4DXY3ZGATDDVO2AZXQPR7?issuepage=38)
+
 **1 V 1927** — Dwie szkoły po 48 dzieci. [41](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
+
+**VII 1939** — Rektor z Hamburga na obiedzie w Dębnicy. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PIIDJIIKFTU4IEEPOPIAE3CZDGSBPNBS?issuepage=1)
 
 **24 II 1945** — Wieś zajmuje radziecka 19. armia. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
@@ -985,6 +1035,39 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 103. [Głos Słupski, nr 54 z 23 II 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71515) · PL  
    Jan Żukowski z Dębnicy w powiecie człuchowskim Młodym Mistrzem Gospodarności za 1971 rok — Tekst rozpoznany maszynowo · XII 2026
+
+104. [Ohligser Anzeiger, 19 VI 1908](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4VI3WSPPGZ3X2YHANNZFDWMV3FG4KL46?issuepage=7) · DE  
+   S. 7: „Szkolny pałac Brühla”, przedruk z pisma nauczycieli „Pädagogische Zeitung”. — Odczyt ze skanu · XII 2026
+
+105. [Volksblatt (Halle), 19 VI 1908](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S2G7CCAQOSZCZW44RPJYJMOXHKKQ67JH?issuepage=2) · DE  
+   S. 2: ta sama wiadomość o szkole w Dębnicy. — Tekst rozpoznany maszynowo · XII 2026
+
+106. [Königsberger Hartungsche Zeitung, 17 VIII 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/F3IVDAWBPDIKLNFYIPXRVQA5N5J3JF34?issuepage=13) · DE  
+   S. 13: 365 mórg w Dębnicy przechodzi na braci Neumann, kupców z Człuchowa. — Odczyt ze skanu · XII 2026
+
+107. [Berliner Abendpost, 27 VII 1916](https://www.deutsche-digitale-bibliothek.de/newspaper/item/62ISLBG3FMQJYDYK42HPGUHDDVUBALPL?issuepage=4) · DE  
+   S. 4, ogłoszenie żony nauczyciela Radtkego. — Odczyt ze skanu · XII 2026
+
+108. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 22 I 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DYZMINBIW4NCKU375TYYA54GEKZGKGWI?issuepage=7) · DE  
+   S. 7, wykaz chorób zakaźnych: ospa w Niemczech od 4 do 10 I 1920. — Odczyt ze skanu · XII 2026
+
+109. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 7 II 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PTI3X7BIWKDEMI5VC3EBBBMYRBFBQC3Y?issuepage=31) · DE  
+   S. 31, rejestr spółdzielni sądu w Człuchowie: kasa w Dębnicy, zarząd i statut z 17 I 1921. — Odczyt ze skanu · XII 2026
+
+110. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 11 V 1922](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QVDSYBTXQ7R4DXY3ZGATDDVO2AZXQPR7?issuepage=38) · DE  
+   S. 38, rejestr handlowy sądu w Człuchowie: firma „Schwanitz und Giesel” w Kołdowie. — Odczyt ze skanu · XII 2026
+
+111. [Hamburger Tageblatt, 3 VI 1937](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DP7A3PCCJ6AITPEBFU6RTYH3ONA3MQHF?issuepage=6) · DE  
+   S. 6: wystawa studentów o pracy w powiecie człuchowskim, od 1935 roku co lato. Gazeta partii nazistowskiej. — Odczyt ze skanu · XII 2026
+
+112. [Hamburger Fremdenblatt, 5 VII 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OHAZF32FB7DHSESKCQQSNQYOCDALIOB2?issuepage=6) · DE  
+   S. 6: trzystu studentów i studentek z Hamburga ma jechać na żniwa, na cztery albo sześć tygodni. — Odczyt ze skanu · XII 2026
+
+113. [Hamburger Tageblatt, 28 VII 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QPHXD6HXL4XU6MM2LMQKKAFYAKSZHPTK?issuepage=6) · DE  
+   S. 6: rektor uniwersytetu w Hamburgu odwiedza studentów na polach. Wymienione Dębnica, Mosiny, Słupia i Myśligoszcz. Gazeta partii nazistowskiej. — Odczyt ze skanu · XII 2026
+
+114. [Hamburger Tageblatt, 13 VIII 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PIIDJIIKFTU4IEEPOPIAE3CZDGSBPNBS?issuepage=1) · DE  
+   S. 1: rektor Wilhelm Gundert o studentach na żniwach, obiad w gospodarstwie w Dębnicy. Gazeta partii nazistowskiej. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
