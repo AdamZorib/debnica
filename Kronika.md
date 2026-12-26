@@ -98,6 +98,14 @@ Hasło w opisie Prus. [12](https://www.digitale-sammlungen.de/de/view/bsb100008
 
 Damnitz z młynem nad strugą. Drogi biegną do Człuchowa. [14](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
 
+### Franz Scharmer
+
+W maju 1822 roku urząd w Gdańsku ogłosił, że Franz Scharmer z Dębnicy skończył seminarium w Malborku, czyli szkołę dla przyszłych nauczycieli. Był katolikiem. Na liście było siedem nazwisk. Wsie, które szukały nauczyciela, mogły sprawdzić, kogo wziąć. [94](https://www.digitale-sammlungen.de/de/view/bsb10694654?page=305) Dokąd trafił Scharmer, nie wiemy.
+
+![„Franz Scharmer aus Damnitz”](assets/u_scharmer1822.webp)
+
+Po polsku: Franz Scharmer z Dębnicy. Jest na liście szósty. [94](https://www.digitale-sammlungen.de/de/view/bsb10694654?page=305)
+
 ### Książka z Królewca
 
 W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Damnitz”, najpewniej szkoła wiejska w Dębnicy. [90](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) To najstarszy ślad szkoły we wsi, jaki mamy.
@@ -158,6 +166,10 @@ Dziesięć lat później w Człuchowie zebrali się nauczyciele z okręgu. By�
 
 20 września 1890 roku wieczorem zapaliła się w Dębnicy owczarnia gospodarza T. Kłócił się wcześniej ze swoimi ludźmi, więc podejrzewano podpalenie. Zwierzęta uratowano z wielkim trudem. Przyjechali też ochotnicy z nowej [straży pożarnej w Człuchowie](https://adamzorib.github.io/czluchow/#straz1889). To była ich pierwsza akcja. [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_222_232263/page/n2)
 
+### Pułk idzie do Dębnicy
+
+We wrześniu 1891 roku w Debrznie stały dwa bataliony 141. pułku piechoty. 12 września o świcie pułk miał ruszyć do Dębnicy. Tam miały się zacząć właściwe manewry. [95](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_214_245786/page/n1) Trzy dni później piechota nadeszła od strony Dębnicy pod Człuchów i dostała się pod ogień strzelców. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_218_245791/page/n1) To były tylko ćwiczenia. Opisujemy je w [kronice Człuchowa](https://adamzorib.github.io/czluchow/#manewry1891).
+
 ### Głosowanie w Jaromierzu
 
 W 1893 roku mieszkańcom Dębnicy kazano głosować w szkole w Jaromierzu. Dębnica miała 635 mieszkańców, tamta gmina 88. Ktoś napisał skargę: chodziło o to, żeby dębniczanom nie chciało się iść. Komisja sejmowa skargę odrzuciła. [27](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775)
@@ -167,6 +179,16 @@ W 1893 roku mieszkańcom Dębnicy kazano głosować w szkole w Jaromierzu. D
 Druk pruskiego sejmu o głosowaniu w Jaromierzu. [27](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775)
 
 W tych samych latach Stefan Ramułt liczył Kaszubów. W Dębnicy doliczył się siedemnastu na 642 mieszkańców. [26](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
+
+### Edzard, Lot i Jeremias
+
+Państwowa stadnina w Łobzie rozstawiała swoje ogiery po wsiach. Jedna z takich stacji była w Dębnicy. W 1893 roku stały tu trzy ogiery: Edzard, Lot i Jeremias. Przyprowadzono do nich razem 181 klaczy, żeby miały źrebięta. [97](https://www.digitale-sammlungen.de/de/view/bsb11517424?page=53)
+
+![„Damnitz: Edzard, Lot, Jeremias”](assets/u_ogiery1893.webp)
+
+Tabela stadniny w Łobzie. Damnitz to dawna nazwa Dębnicy. Liczby po prawej to klacze. [97](https://www.digitale-sammlungen.de/de/view/bsb11517424?page=53)
+
+W tym samym sprawozdaniu policzono źrebięta. Roku przy tej tabeli nie ma. Chodzi najpewniej o klacze przyprowadzone rok wcześniej. Zamiast Jeremiasa stał wtedy w Dębnicy Nereus. Klaczy było 192. Urodziły się 102 źrebięta: 62 klaczki i 40 ogierków. [98](https://www.digitale-sammlungen.de/de/view/bsb11517424?page=54)
 
 ### Nowy kościół
 
@@ -203,6 +225,14 @@ W październiku 1896 roku w nocy zapaliła się stajnia Hieronimusa Thiela. O
 ### Trzydzieści marek za konia
 
 W czerwcu 1897 roku w Człuchowie odbył się pokaz zwierząt. Gospodarz H. Riemer z Dębnicy dostał trzydzieści marek nagrody za klacz do pracy w polu. [33](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507) To najpewniej Herrmann, ojciec Jana Riemera, o którym będzie jeszcze mowa. [39](https://archive.org/details/IA41548224_0160)
+
+### Wiatrak wdowy Mix
+
+W lipcu 1897 roku wdowa Mix z Dębnicy dała ogłoszenie do gazety. Sprzedawała wiatrak „z wiernymi klientami”, dobre budynki, osiemnaście mórg roli i dwie morgi łąk. Powodem był podział spadku. Na początek chciała sześć tysięcy marek. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_169_264654/page/n9) Kto kupił wiatrak, nie wiemy.
+
+![„Windmühle mit treuer Kundschaft”](assets/u_wiatrak1897.webp)
+
+Po polsku: wiatrak z wiernymi klientami. Ogłoszenie wdowy Mix. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_169_264654/page/n9)
 
 ### Za szybko
 
@@ -298,6 +328,12 @@ Po wojnie powstała tu spółdzielnia rolnicza „Przełom”. Jej przewodniczą
 
 W 1965 roku odbudowywano szkołę, która spłonęła. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65917) Od czego się zapaliła, gazeta nie podała.
 
+### Budynek za 52 tysiące
+
+W lutym 1966 roku gazeta napisała, że Aleksander Równy z Dębnicy dostał jedną z sześciu pierwszych nagród w krajowym konkursie „Złota Wiecha”. Postawił budynek dla zwierząt. Do konkursu zgłoszono siedemset takich budynków z całej Polski. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66153)
+
+Równy budował cztery miesiące. Wykopy, dach, tynki i szyby zrobił własnymi siłami. Budynek kosztował 52 tysiące złotych. Komisja uznała, że w przeliczeniu na metr wyszło to najtaniej ze wszystkich wyróżnionych. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66153)
+
 ### Łódź na podwórzu
 
 W sierpniu 1968 roku dziennikarz odwiedził Majochów. Ojciec Władysław miał 68 lat i gospodarzył, jak pisała gazeta, „z ołówkiem w ręku”. Synowie, Władysław i Ryszard, jeździli dwoma ciągnikami. Kupili je jako złom i sami wyremontowali. Na podwórzu leżała łódź, bo Majochowie mieli staw z karpiami. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68664)
@@ -307,6 +343,12 @@ Co roku sprzedawali państwu ponad pięćdziesiąt ton zboża. Brakowało im tyl
 ### Pomoc przy żniwach
 
 W 1971 roku młodzi z miejscowego koła Związku Młodzieży Wiejskiej wzięli pod opiekę wybranych rolników. Pomagali im przez całe żniwa. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71201)
+
+### Dojarka w nagrodę
+
+W marcu 1971 roku gazeta podała wyniki konkursu młodych rolników w województwie. Liczyły się plony i hodowla w 1970 roku. Wśród dziewcząt wygrała Danuta Równa z Dębnicy. Gospodarstwo miało nieco ponad dziesięć hektarów. [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70802) Latem gazeta nazwała ją młodą wicemistrzynią plonów w kraju. Za mistrzowski tytuł dostała dojarkę. [102](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71049)
+
+Zespół młodych rolników założył we wsi Jan Żukowski. Równa też do niego należała. Sprawdzali na polach nowe odmiany zbóż i ziemniaków. Trzynastu gospodarzy we wsi miało już wtedy własny ciągnik. [102](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71049) W lutym 1972 roku gazeta napisała, że Żukowski został w województwie Młodym Mistrzem Gospodarności za 1971 rok. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71515)
 
 ### Ziemniaki
 
@@ -368,6 +410,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1746** — Jan Rymer bierze puste gospodarstwo. [2](http://web.archive.org/web/20200218163541/http://ugczluchow.pl:80/rys-historyczny-debnica.html)
 
+**14 V 1822** — Urząd ogłasza, że Franz Scharmer skończył seminarium w Malborku. [94](https://www.digitale-sammlungen.de/de/view/bsb10694654?page=305)
+
 **1823** — Szkoła w Dębnicy zamawia kronikę wydaną w Królewcu. [90](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34)
 
 **12 XI 1834** — Termin licytacji polowania. [13](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=755)
@@ -390,7 +434,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **6 VII 1891** — Lekcja Schülkego o wyjeżdżaniu z Niemiec. [78](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_157_245725/page/n4)
 
+**IX 1891** — Pod Dębnicą mają się zacząć manewry. [95](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_214_245786/page/n1)
+
 **1893** — Dębniczanie mają głosować w Jaromierzu. [27](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775)
+
+**1893** — Trzy ogiery ze stadniny w Łobzie. [97](https://www.digitale-sammlungen.de/de/view/bsb11517424?page=53)
 
 **30 IX 1894** — Poświęcenie dzisiejszego kościoła. [31](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_232_247771)
 
@@ -403,6 +451,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **X 1896** — Pożar u Thiela. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_247_257810/page/n2/mode/1up)
 
 **10 VI 1897** — Nagroda dla Riemera za klacz. [33](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507)
+
+**VII 1897** — Wdowa Mix sprzedaje wiatrak. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_169_264654/page/n9)
 
 **X 1897** — Wyrok w sprawie starego Richtera. [35](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_237_264760)
 
@@ -430,9 +480,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VIII 1965** — Odbudowa spalonej szkoły. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65917)
 
+**II 1966** — „Złota Wiecha” dla Aleksandra Równego. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66153)
+
 **VIII 1968** — Dziennikarz odwiedza Majochów. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68664)
 
+**III 1971** — Danuta Równa wygrywa wojewódzki konkurs młodych rolniczek. [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70802)
+
 **1971** — Młodzi pomagają przy żniwach. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71201)
+
+**II 1972** — Jan Żukowski Młodym Mistrzem Gospodarności. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71515)
 
 **IX 1972** — Majoch sprzedaje 64 tony. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72027)
 
@@ -899,6 +955,36 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 93. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks niemieckich list strat: 93 wpisy z miejscem Damnitz, Kreis Schlochau, 72 różne nazwiska z imieniem, 12 ze słowem „tot”. Także z przekręconą nazwą, na przykład Daumitz. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
+94. [Amtsblatt der Königlichen Regierung zu Danzig, nr 23, 6 VI 1822](https://www.digitale-sammlungen.de/de/view/bsb10694654?page=305) · DE  
+   Ogłoszenie z 14 maja: siedmiu absolwentów seminarium nauczycielskiego w Malborku, wśród nich Franz Scharmer „aus Damnitz bei Schlochau” — Odczyt ze skanu · XII 2026
+
+95. [„Der Gesellige”, Grudziądz, nr 214, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_214_245786/page/n1) · DE  
+   Wiadomość z Debrzna z 11 września: pułk ma iść do Damnitz na manewry — Odczyt ze skanu · XII 2026
+
+96. [„Der Gesellige”, Grudziądz, nr 218, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_218_245791/page/n1) · DE  
+   Wiadomość z Człuchowa z 16 września: koniec manewrów brygady — Odczyt ze skanu · XII 2026
+
+97. [Landwirtschaftliche Jahrbücher, tom dodatkowy, Berlin 1895](https://www.digitale-sammlungen.de/de/view/bsb11517424?page=53) · DE  
+   S. 39: tabela stadniny w Labes za rok 1893, stacja Damnitz, Kreis Schlochau — Odczyt ze skanu · XII 2026
+
+98. [Landwirtschaftliche Jahrbücher, tom dodatkowy, Berlin 1895](https://www.digitale-sammlungen.de/de/view/bsb11517424?page=54) · DE  
+   S. 40: tabela źrebiąt stadniny w Labes, stacja Damnitz, Kreis Schlochau. Roku w nagłówku nie ma — Odczyt ze skanu · XII 2026
+
+99. [„Der Gesellige”, Grudziądz, nr 169, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_169_264654/page/n9) · DE  
+   Ogłoszenie: wdowa Mix, „Damnitz bei Schlochau”, sprzedaje wiatrak — Odczyt ze skanu · XII 2026
+
+100. [Głos Słupski, nr 47 z 24 II 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66153) · PL  
+   Nagroda „Złota Wiecha” dla Aleksandra Równego z Dębnicy w powiecie człuchowskim — Tekst rozpoznany maszynowo · XII 2026
+
+101. [Głos Słupski, nr 63 z 4 III 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70802) · PL  
+   Wyniki konkursu młodych rolników za 1970 rok: Danuta Równa i Jan Żukowski z Dębnicy w powiecie człuchowskim — Tekst rozpoznany maszynowo · XII 2026
+
+102. [Głos Słupski, nr 189 z 8 VII 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71049) · PL  
+   Reportaż z gospodarstwa Równych i o zespole młodych rolników w Dębnicy w powiecie człuchowskim — Tekst rozpoznany maszynowo · XII 2026
+
+103. [Głos Słupski, nr 54 z 23 II 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71515) · PL  
+   Jan Żukowski z Dębnicy w powiecie człuchowskim Młodym Mistrzem Gospodarności za 1971 rok — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
