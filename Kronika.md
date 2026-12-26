@@ -506,9 +506,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VIII 1913** — Gazeta: bracia Neumann kupili 365 mórg. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/F3IVDAWBPDIKLNFYIPXRVQA5N5J3JF34?issuepage=13)
 
-**VII 1916** — Żona nauczyciela szuka pomocy do ogrodu i kozy. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/62ISLBG3FMQJYDYK42HPGUHDDVUBALPL?issuepage=4)
-
 **1914–1919** — Listy strat z wojny. Przy 12 nazwiskach słowo „nie żyje”. [93](https://doi.org/10.5281/zenodo.18330751)
+
+**VII 1916** — Żona nauczyciela szuka pomocy do ogrodu i kozy. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/62ISLBG3FMQJYDYK42HPGUHDDVUBALPL?issuepage=4)
 
 **I 1920** — Jedno zachorowanie na ospę. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DYZMINBIW4NCKU375TYYA54GEKZGKGWI?issuepage=7)
 
