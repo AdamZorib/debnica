@@ -232,6 +232,8 @@ Gazeta z Grudziądza o procesie S. z Człuchowa i T. z Dębnicy. Nazwisk ni
 
 Kasimir Röhl woził mleko z Dębnicy do mleczarni w Człuchowie. W sierpniu 1895 roku dopisał w książce mlecznej prośbę: gospodarz chce siedemdziesiąt marek zaliczki. Mleczarnia wypłaciła. Röhl wymazał wpis i jeszcze tego samego dnia zniknął z pieniędzmi. [28](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_198_257489/page/n4/mode/1up)
 
+W sierpniu 1906 roku gospodarze z Dębnicy i Ględowa założyli własną spółdzielnię mleczarską. Przewodniczył jej Otto Giesel z Dębnicy. [132](https://www.deutsche-digitale-bibliothek.de/newspaper/item/46M7UF332NA2MR57OU5FB7ANABUJLKYG?issuepage=27) Pisze o niej [kronika Ględowa](https://adamzorib.github.io/gledowo/#mleczarnia1906).
+
 ### Major von Gregory
 
 We wrześniu 1896 roku we wsi stało wojsko. Potem do dwóch gazet przyszło piękne podziękowanie za gościnę. Podpisał je major von Gregory. Do listu dołączono znaczki za druk. Wojsko odpowiedziało, że takiego majora nie ma. Sprawą zajął się prokurator. [29](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72283465/page/n1/mode/1up)
@@ -1189,6 +1191,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 131. [Gladbacher Volkszeitung, 5 X 1876](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FE6XEBC4TZZRVY4JJV4CRWIH7MN3P2DU?issuepage=1) · DE  
    S. 1: skarga na okręgi wyborcze w powiecie. Gazeta katolicka. — Odczyt ze skanu · XII 2026
+
+132. [Deutscher Reichsanzeiger, 8 IX 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/46M7UF332NA2MR57OU5FB7ANABUJLKYG?issuepage=27) · DE  
+   S. 27: wpis spółdzielni mleczarskiej w Ględowie, statut i zarząd. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
