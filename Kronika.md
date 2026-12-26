@@ -112,6 +112,12 @@ W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich woj
 
 Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [90](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
 
+### Sołectwo Kuchenbeckera
+
+20 lutego 1824 roku ogłoszono sprzedaż gospodarstwa sołtysa w Dębnicy. Nazywano je „Kuchenbeckersche Schulzenhoff”, czyli sołectwem Kuchenbeckera. Miało 66 i pół morgi chełmińskiej, około 37 hektarów. Wyceniono je na 1051 talarów, 28 srebrnych groszy i 9 fenigów. [126](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n181/mode/1up)
+
+Licytować można było 28 kwietnia, 26 maja i 2 lipca. Była to ponowna licytacja. [126](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n181/mode/1up) Możliwe, że poprzedni kupiec nie zapłacił. Także na 28 kwietnia wyznaczono drugi przetarg z Dębnicy. Do wydzierżawienia było gospodarstwo Daniela Skalskiego, dwa łany z budynkami. [127](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n199/mode/1up)
+
 ### Zające do wynajęcia
 
 Jesienią 1834 roku leśnicy szukali dzierżawcy polowania na polach Dębnicy i czterech sąsiednich wsi. Licytację wyznaczono na 12 listopada, na drugą po południu, w człuchowskiej gospodzie „Pod Komturem”. [13](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=755)
@@ -133,6 +139,20 @@ Mąkowo i Płonica długo nie należały do żadnej katolickiej parafii. W 183
 Rozporządzenie o Mąkowie i Płonicy. [16](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=445)
 
 W grudniu 1867 roku Dębnica miała 607 mieszkańców, a cztery lata później 598. W 1871 roku ewangelików było 324, a katolików 274. [66](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) Obie grupy długo były podobnie liczne. Raz było trochę więcej jednych, raz drugich. [22](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [24](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up)
+
+### Zgubiona pieczęć
+
+W 1839 roku na sprzedaż szedł majątek po wolnym sołtysie Johannie Boninie. Wolne sołectwo numer 1 wyceniono na 1321 talarów, 3 srebrne grosze i 4 fenigi, a chałupę numer 27 na 40 talarów. Licytację wyznaczono na 9 lipca. [128](https://archive.org/details/bub_gb_qrMDAAAAcAAJ/page/n270/mode/1up)
+
+15 grudnia tego samego roku urząd w Kwidzynie ogłosił, że zginęła pieczęć urzędu sołtysa w Dębnicy. Od tej chwili była nieważna. [129](https://archive.org/details/bub_gb_qrMDAAAAcAAJ/page/n829/mode/1up) Jak przepadła, nie wiemy.
+
+![Pieczęć nieważna](assets/u_pieczec1839.webp)
+
+Całe ogłoszenie urzędu w Kwidzynie z 15 grudnia 1839 roku. „Damnitz” to Dębnica. [129](https://archive.org/details/bub_gb_qrMDAAAAcAAJ/page/n829/mode/1up)
+
+### Bydło w królewskim lesie
+
+Dwór i gospodarze z Dębnicy mieli prawo paść bydło w królewskim lesie, w obrębie Lodczin. W 1867 roku urzędnik z Człuchowa prowadził sprawę, żeby to prawo ograniczyć i spłacić. Na tym samym spisie są [Biskupnica](https://adamzorib.github.io/biskupnica/), [Krępsk](https://adamzorib.github.io/krepsk/) i [Stołczno](https://adamzorib.github.io/stolczno/). Kto miał do tego jeszcze jakieś prawa, mógł się zgłosić do 2 września. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZOE2D2V6JOKMHHHIRI2HEEM27SDV7BWW?issuepage=11) Jak sprawa się skończyła, nie wiemy.
 
 ### Wędrująca stodoła
 
@@ -290,7 +310,7 @@ Napisało o tym najpierw pismo dla nauczycieli. Tytuł był kpiną: „Szkolny 
 
 ### Bitwa na niby
 
-We wrześniu 1912 roku następca tronu, książę Wilhelm, przyjechał autem do [Domisławia](https://adamzorib.github.io/domislaw/) i wsiadł na konia. Był przeziębiony. Poprowadził swoich huzarów do ćwiczebnej bitwy. Zaczęła się pod [Biskupnicą](https://adamzorib.github.io/biskupnica/), a przesunęła aż pod Dębnicę. [40](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_218_166716) Według innej wiadomości główna bitwa tego dnia rozegrała się dalej, [za Uniechowem](https://adamzorib.github.io/uniechow/#kronprinz).
+We wrześniu 1912 roku następca tronu, książę Wilhelm, przyjechał autem do [Domisławia](https://adamzorib.github.io/domislaw/) i wsiadł na konia. Był przeziębiony. Poprowadził swoich huzarów do ćwiczebnej bitwy. Zaczęła się pod Biskupnicą, a przesunęła aż pod Dębnicę. [40](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_218_166716) Według innej wiadomości główna bitwa tego dnia rozegrała się dalej, [za Uniechowem](https://adamzorib.github.io/uniechow/#kronprinz).
 
 ### 365 mórg
 
@@ -350,7 +370,7 @@ Pisała o tym gazeta partii nazistowskiej i miała te wyjazdy chwalić. Rektor
 
 ### Luty 1945
 
-20 lutego 1945 roku wieś sfotografowano z samolotu. [43](https://www.digitale-sammlungen.de/de/view/bsb00093281?page=62) Cztery dni później zajęła ją radziecka 19. armia. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) W samym Człuchowie Niemcy jeszcze się bronili. Rosjanie nie czekali. Z Dębnicy ominęli miasto i przez [Stołczno](https://adamzorib.github.io/stolczno/) szybko ruszyli w stronę [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). [84](https://archive.org/details/pommern1945eines0000lind) 25 lutego nazwę Dębnicy podał wojenny komunikat. [44](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70796) Z okolic Dębnicy i Wierzchowa ostrzeliwano Człuchów. [45](http://archiwum.ugczluchow.pl/rys-historyczny-wierzchowo.html)
+20 lutego 1945 roku wieś sfotografowano z samolotu. [43](https://www.digitale-sammlungen.de/de/view/bsb00093281?page=62) Cztery dni później zajęła ją radziecka 19. armia. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) W samym Człuchowie Niemcy jeszcze się bronili. Rosjanie nie czekali. Z Dębnicy ominęli miasto i przez Stołczno szybko ruszyli w stronę [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). [84](https://archive.org/details/pommern1945eines0000lind) 25 lutego nazwę Dębnicy podał wojenny komunikat. [44](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70796) Z okolic Dębnicy i Wierzchowa ostrzeliwano Człuchów. [45](http://archiwum.ugczluchow.pl/rys-historyczny-wierzchowo.html)
 
 ## Od 1945 · Podzielić sprawiedliwie
 
@@ -478,11 +498,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1823** — Szkoła w Dębnicy zamawia kronikę wydaną w Królewcu. [90](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34)
 
+**20 II 1824** — Sołectwo Kuchenbeckera znów na sprzedaż. [126](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n181/mode/1up)
+
 **12 XI 1834** — Termin licytacji polowania. [13](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=755)
 
 **1835** — Plan wsi, dom po domu. [15](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d)
 
 **26 V 1836** — Mąkowo i Płonica przypisane do kościoła w Dębnicy. [16](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=445)
+
+**9 VII 1839** — Termin licytacji wolnego sołectwa po Johannie Boninie. [128](https://archive.org/details/bub_gb_qrMDAAAAcAAJ/page/n270/mode/1up)
+
+**15 XII 1839** — Ogłoszenie o zgubionej pieczęci sołtysa. [129](https://archive.org/details/bub_gb_qrMDAAAAcAAJ/page/n829/mode/1up)
+
+**VII 1867** — Trwa sprawa o pastwiska w królewskim lesie. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZOE2D2V6JOKMHHHIRI2HEEM27SDV7BWW?issuepage=11)
 
 **VII 1870** — Wicher przestawia stodołę. [18](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77284554)
 
@@ -1141,6 +1169,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 125. [„Rekultywacja 15 składowisk komunalnych”, stan prac z 27 października 2014 roku, strona miasta Człuchowa](https://czluchow.eu/sites/default/files/pliki/pages/import/notka_o_zaawansowaniu.pdf) · PL  
    Dębnica: „prace zakończone”, wykaz robót. — Strona internetowa · XII 2026
+
+126. [Amtsblatt der Regierung zu Marienwerder, 1824, s. 108](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n181/mode/1up) · DE  
+   ponowna licytacja sołectwa Kuchenbeckera, 20 lutego 1824 roku — Odczyt ze skanu · XII 2026
+
+127. [Amtsblatt der Regierung zu Marienwerder, 1824, s. 120](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n199/mode/1up) · DE  
+   przetarg na dzierżawę gospodarstwa Daniela Skalskiego, 19 marca 1824 roku — Odczyt ze skanu · XII 2026
+
+128. [Amtsblatt der Regierung zu Marienwerder, 1839, s. 129](https://archive.org/details/bub_gb_qrMDAAAAcAAJ/page/n270/mode/1up) · DE  
+   sprzedaż majątku po wolnym sołtysie Johannie Boninie — Odczyt ze skanu · XII 2026
+
+129. [Amtsblatt der Regierung zu Marienwerder, 1839, s. 368](https://archive.org/details/bub_gb_qrMDAAAAcAAJ/page/n829/mode/1up) · DE  
+   ogłoszenie o zgubionej pieczęci sołtysa, 15 grudnia 1839 roku — Odczyt ze skanu · XII 2026
+
+130. [Königlich Preußischer Staats-Anzeiger, 5 VIII 1867](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZOE2D2V6JOKMHHHIRI2HEEM27SDV7BWW?issuepage=11) · DE  
+   spis spraw o pastwiska i wspólne grunty, ogłoszenie rejencji z 5 lipca 1867 roku — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
