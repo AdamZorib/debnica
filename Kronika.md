@@ -226,7 +226,7 @@ W 1898 roku planowano małą kolej lokalną z Człuchowa przez Dębnicę i [M
 
 ![Wieś i młyn słodowy](assets/mapa1935.webp)
 
-Damnitz i Malzmühle na mapie 1∶25 000. [42](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+Damnitz i Malzmühle na mapie 1∶25 000. [42](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
 
 ### Dom robotników
 
@@ -249,6 +249,14 @@ W 1903 roku Elly Schülke z Dębnicy, córka nauczyciela, wyszła za Heinrich
 ### Bitwa na niby
 
 We wrześniu 1912 roku następca tronu, książę Wilhelm, przyjechał autem do [Domisławia](https://adamzorib.github.io/domislaw/) i wsiadł na konia. Był przeziębiony. Poprowadził swoich huzarów do ćwiczebnej bitwy. Zaczęła się pod [Biskupnicą](https://adamzorib.github.io/biskupnica/), a przesunęła aż pod Dębnicę. [40](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_218_166716) Według innej wiadomości główna bitwa tego dnia rozegrała się dalej, [za Uniechowem](https://adamzorib.github.io/uniechow/#kronprinz).
+
+### Listy strat
+
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 93 wpisy z miejscem Damnitz w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Daumitz. To 72 osoby, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 12 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [93](https://doi.org/10.5281/zenodo.18330751)
+
+Na listach z 1914 roku: Otto Pauknin. Z 1915 roku: Josef Ostrowitzki, Robert Albrecht, Karl Sandt, Eduard Giesel, Albert Sandt. Z 1916 roku: Hieronymus Jeschke. Z 1917 roku: Bernhard Sandt. Z 1918 roku: Hugo Radtke, Friedrich Teschke, Gustav Baumann, Otto Gospodarek. [93](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
+
+Trzech z nich nazywało się Sandt: Karl, Albert i Bernhard. Czy byli braćmi, nie wiemy. [93](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
 ## 1918–1945 · Czterdzieścioro ośmioro
 
@@ -407,6 +415,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **5 II 1905** — Na drodze z Ględowa znaleziono ciało nieznanego mężczyzny. [91](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549526/page/n1)
 
 **13 IX 1912** — Ćwiczebna bitwa z udziałem następcy tronu. [40](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_218_166716)
+
+**1914–1919** — Listy strat z wojny. Przy 12 nazwiskach słowo „nie żyje”. [93](https://doi.org/10.5281/zenodo.18330751)
 
 **1 V 1927** — Dwie szkoły po 48 dzieci. [41](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
 
@@ -864,7 +874,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 183: natarcie od Dębnicy obok Człuchowa przez Stołczno (fragment z wyszukiwarki, książka zamknięta). — Tekst rozpoznany maszynowo · XII 2026
 
 85. [Der Gesellige, nr 209, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_209_259269) · DE  
-   Wiadomość z Człuchowa z 5 września: gospodarstwo z upadłości Hieronymusa Thiela sprzedane za 65 000 marek. — Tekst rozpoznany maszynowo · XII 2026
+   Wiadomość z Człuchowa z 5 września: gospodarstwo z upadłości Hieronymusa Thiela sprzedane za 65 000 marek. — Tekst rozpoznany maszynowo · XII 2026
 
 86. [Deutsche Rundschau in Polen, 7 XII 1930](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74343654/page/n3) · DE  
    Wiadomość z Człuchowa z 5 grudnia: wypadek krawca Flehmera z Dębnicy na drodze z Człuchowa. — Odczyt ze skanu · XII 2026
@@ -886,6 +896,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 92. [„Der Gesellige”, Grudziądz, nr 73, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_073_260172/page/n4) · DE  
    Wiadomość z Człuchowa z 26 marca: pożar zagrody Meyera — Odczyt ze skanu · XII 2026
+
+93. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks pruskich list strat: 93 wpisy z miejscem Damnitz, Kreis Schlochau, 72 różne nazwiska z imieniem, 12 ze słowem „tot”. Także z przekręconą nazwą, na przykład Daumitz. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
