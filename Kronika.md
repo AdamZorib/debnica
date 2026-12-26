@@ -258,6 +258,8 @@ W październiku 1896 roku w nocy zapaliła się stajnia Hieronimusa Thiela. O
 
 W czerwcu 1897 roku w Człuchowie odbył się pokaz zwierząt. Gospodarz H. Riemer z Dębnicy dostał trzydzieści marek nagrody za klacz do pracy w polu. [33](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507) To najpewniej Herrmann, ojciec Jana Riemera, o którym będzie jeszcze mowa. [39](https://archive.org/details/IA41548224_0160)
 
+Riemera znano w okolicy już wcześniej. W styczniu 1889 roku H. Riemer z Dębnicy został zastępcą przewodniczącego w związku rolników z czterech wsi. Rolnicy mieli razem kupować ziarno do siewu i sztuczne nawozy. [137](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
+
 ### Wiatrak wdowy Mix
 
 W lipcu 1897 roku wdowa Mix z Dębnicy dała ogłoszenie do gazety. Sprzedawała wiatrak „z wiernymi klientami”, dobre budynki, osiemnaście mórg roli i dwie morgi łąk. Powodem był podział spadku. Na początek chciała sześć tysięcy marek. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_169_264654/page/n9) Kto kupił wiatrak, nie wiemy.
@@ -1222,6 +1224,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 136. [Pruska Izba Poselska, wykaz petycji, 1871](https://www.digitale-sammlungen.de/de/view/bsb10814564?page=470) · DE  
    II. 135: ta sama prośba, wniósł poseł Reichensperger. — Tekst rozpoznany maszynowo · XII 2026
+
+137. [Konitzer Tageblatt, nr 39, 15 II 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) · DE  
+   Wiadomość z Człuchowa z 13 lutego: dziesięć związków rolników. W pierwszym Ględowo, Wielkie Jęczniki, Dębnica i Wierzchowo. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
