@@ -12,15 +12,19 @@ W Dębnicy archeolodzy zapisali prawie czterdzieści stanowisk, same ślady osa
 
 ### Koń i pancerz za ziemię
 
-16 stycznia 1323 roku w Człuchowie spisano dokument dla Prusa o imieniu Mylosz. Miał on dziesięć łanów, czyli około 170 hektarów, w sąsiednim Mąkowie i połowę tamtejszego jeziora. Dał mu je Ludwik von Liebenzell, krzyżacki zarządca Człuchowa, który już wtedy nie żył. Za tę ziemię Mylosz i jego dzieci mieli stawać na każdą wyprawę konno i w pancerzu, gdy wezwą ich bracia z zamku. [133](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Dawne Mąkowo i Dębnicę łączyła potem wspólna parafia.
+16 stycznia 1323 roku w Człuchowie spisano dokument dla Prusa o imieniu Mylosz. Miał on dziesięć łanów, czyli około 170 hektarów, w sąsiednim Mąkowie i połowę tamtejszego jeziora. Dał mu je wcześniej Ludwik von Liebenzell, krzyżacki zarządca Człuchowa. Kiedy spisywano dokument, Ludwik już nie żył. Nadanie poświadczył Dietrich von Lichtenhain, który rządził wtedy w Świeciu i w Człuchowie. Za tę ziemię Mylosz i jego dzieci mieli stawać na każdą wyprawę konno i w pancerzu, gdy wezwą ich bracia z zamku. [133](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Mylosz żył najpewniej jeszcze w 1352 roku, bo przywilej Dębnicy wspomina granicę Myluscha z Mąkowa. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Dawne Mąkowo i Dębnicę łączyła potem wspólna parafia.
+
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-1)
 
 ### Młynarz Kaszuba
 
 Najstarszy dokument o samej Dębnicy dotyczy młyna. [Komtur](https://adamzorib.github.io/czarne/slownik.html#komtur) dał go „uczciwemu i roztropnemu” młynarzowi. Nazywał się Clauko, a mówiono na niego Kaszuba. W księdze stoi rok 1368. Wydawca uważa, że to pomyłka i że powinno być 1348. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-24)
+
 Clauko płacił zamkowi jedną markę co kwartał. Miał przy młynie morgę ziemi. Wolno mu było łowić małą siecią ryby na własny stół i użytek. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-11 stycznia 1350 roku Clauko Kaszuba dostał jeszcze jeden młyn, w Lędyczku. [65](https://pbc.gda.pl/dlibra/publication/17377/edition/13767) Opowiada o tym [kronika Lędyczka](https://adamzorib.github.io/ledyczek/).
+11 stycznia 1350 roku Clawko Kaszuba, najpewniej ten sam człowiek, dostał młyn w Lędyczku. Świadkami obu dokumentów było tych samych jedenaście osób. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [65](https://pbc.gda.pl/dlibra/publication/17377/edition/13767) Opowiada o tym [kronika Lędyczka](https://adamzorib.github.io/ledyczek/).
 
 ![„Zwany Kaszubą”](assets/mlyn1348.webp)
 
@@ -28,13 +32,15 @@ Słowa „dicto Kassube”, zwany Kaszubą, stoją w ósmym wierszu dokumentu. 
 
 ### Obietnica sprzed lat
 
-W latach dwudziestych XIV wieku komtur obiecał wsi dokument. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Nazywał się najpewniej Dietrich von Lichtenhain. [87](https://www.digitale-sammlungen.de/de/view/bsb00054711?page=379) Wieś dostała dokument dopiero 29 sierpnia 1352 roku. Sołtysem był Wilhelm. Wieś miała 62 [łany](https://adamzorib.github.io/czarne/slownik.html#lan). Każdy czynszowy łan to pół marki, dwie kury i trzy dni pracy przy sianie. Karczma płaciła owsem. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+W latach dwudziestych XIV wieku komtur Dietrich von Lichtenhain obiecał wsi dokument. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [87](https://www.digitale-sammlungen.de/de/view/bsb00054711?page=379) Wieś dostała dokument dopiero 29 sierpnia 1352 roku. Sołtysem był Wilhelm. Wieś miała 62 [łany](https://adamzorib.github.io/czarne/slownik.html#lan). Każdy czynszowy łan to pół marki, dwie kury i trzy dni pracy przy sianie. Karczma płaciła owsem. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-42)
 
 ![„Tak jak obiecano”](assets/przywilej1352.webp)
 
 Przywilej dla sołtysa Wilhelma, druk z 1921 roku. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Młyński staw zalał chłopom pola. Komtur dołożył im za to ziemi. Dopisał prośbę do następców: jeśli ktoś każe zmierzyć wieś na nowo, niech tej ziemi nie odbiera. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Zakonny młyn i staw zajęły wsi ziemię, a dwanaście mórg dostała karczma. Komtur dołożył za to 29 mórg pola i cztery łany wrzosowisk. Dopisał prośbę do następców: jeśli ktoś każe zmierzyć wieś na nowo, niech tej ziemi nie odbiera. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 Ustalono też, kto gdzie łowi ryby. Granice wyznaczono dokładnie, a środek wody miał zostać wolny. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Sprawa wracała. W 1426 roku na brzegu usypano kopiec, który miał tam stać „na wieczny znak”. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
@@ -164,7 +170,7 @@ Nauczyciel Weidemann z Dębnicy trzy razy prosił sejm w Berlinie o pieniądz
 
 ### Wędrująca stodoła
 
-W lipcu 1870 roku nad okolicą przeszła burza z gradem. W Dębnicy wicher podniósł stodołę z fundamentu i przestawił ją o ponad dwa metry. [18](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77284554)
+W lipcu 1870 roku nad okolicą przeszła burza z gradem. W Dębnicy wicher podniósł stodołę z fundamentu i przestawił ją o ponad dwa metry. [18](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77284554) Gazeta z Gdańska podała, że było to 12 lipca. W [Małych Jęcznikach](https://adamzorib.github.io/jeczniki/#burza1870) ten sam wiatr rozbił stodołę z oborą. [144](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604587/page/n1)
 
 ### Ewangelicy i katolicy
 
@@ -189,6 +195,10 @@ Na liście jest dziewiętnaście działek z Dębnicy, a przy nich nazwiska: Ri
 W październiku 1879 roku do Johanna i Caroline Bartelów przyjechał agent Reinhold Hein. Sprzedawał maszyny do szycia berlińskiej firmy. Kupili jedną na raty, za 105 marek. Potem zalegali z płaceniem i firma podała Johanna do sądu. [21](https://archive.org/details/jbc.bj.uj.edu.pl.0081_NDIGCZAS040439_106854190/page/n5/mode/1up)
 
 Bronił się na dwa sposoby. Po pierwsze, maszynę kupiła żona, nie on. Po drugie, mieli zapłacić najwyżej tyle, co sąsiad Thiel. A Thiel dał za swoją 90. Agent przysiągł, że o sąsiedzie nie było mowy. Wtedy sam trafił przed sąd, oskarżony o fałszywą przysięgę. W styczniu 1883 roku został uniewinniony. [21](https://archive.org/details/jbc.bj.uj.edu.pl.0081_NDIGCZAS040439_106854190/page/n5/mode/1up)
+
+### Róg szesnastaka
+
+W marcu 1887 roku gazeta w Gdańsku opisała rzadkie znalezisko. W torfie koło Malzmühle, najpewniej młyna słodowego w dzisiejszym Przytoku, znaleziono prawy róg wielkiego jelenia. Miał metr i piętnaście centymetrów długości. Jeleń był szesnastakiem, czyli miał poroże z szesnastoma końcami. Aptekarz Plath z [Człuchowa](https://adamzorib.github.io/czluchow/) podarował róg muzeum w Gdańsku. [145](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81677949/page/n2) Kto go wykopał i jak długo leżał w torfie, nie wiemy.
 
 ### Nie ma powodu wyjeżdżać
 
@@ -344,9 +354,9 @@ W lipcu 1916 roku, w środku wojny, żona nauczyciela Radtkego szukała pomoc
 
 ### Listy strat
 
-W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 93 wpisy z miejscem Damnitz w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Daumitz. To 72 osoby, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 12 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [93](https://doi.org/10.5281/zenodo.18330751)
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 93 wpisy z miejscem Damnitz w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Daumitz. To 72 osoby, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 11 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [93](https://doi.org/10.5281/zenodo.18330751)
 
-Oto te nazwiska. Na listach z 1914 roku: Otto Pauknin. Z 1915 roku: Josef Ostrowitzki, Robert Albrecht, Karl Sandt, Eduard Giesel, Albert Sandt. Z 1916 roku: Hieronymus Jeschke. Z 1917 roku: Bernhard Sandt. Z 1918 roku: Hugo Radtke, Friedrich Teschke, Gustav Baumann, Otto Gospodarek. [93](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
+Oto te nazwiska. Na listach z 1914 roku: Otto Pauknin. Z 1915 roku: Josef Ostrowitzki, Robert Albrecht, Karl Sandt, Eduard Giesel, Albert Sandt. Z 1916 roku: Hieronymus Jeschke. Z 1917 roku: Bernhard Sandt. Z 1918 roku: Hugo Radtke, Friedrich Teschke, Gustav Baumann. [93](https://doi.org/10.5281/zenodo.18330751) Indeks dodaje do nich Otto Gospodarka, ale on był najpewniej z [Polnicy](https://adamzorib.github.io/polnica/#straty1914). Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Trzech z nich nazywało się Sandt: Karl, Albert i Bernhard. Czy byli braćmi, nie wiemy. [93](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
@@ -524,9 +534,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **29 VIII 1352** — Przywilej dla sołtysa Wilhelma. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-**1426** — Kopiec na brzegu, „na wieczny znak”. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+**1426** — Kopiec na brzegu jeziora ma „na wieczny znak” wyznaczać granicę połowów. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-**24 II 1454** — Gdańscy dowódcy proszą o małą kotkę. [8](https://www.digitale-sammlungen.de/de/view/bsb11490221?page=19)
+**24 II 1454** — Gdańscy dowódcy proszą o „małą kotkę”, ruchomą osłonę do szturmu. [8](https://www.digitale-sammlungen.de/de/view/bsb11490221?page=19)
 
 **8 XI 1521** — Nowy przywilej młynarza Marcina. [9](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
@@ -558,7 +568,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1869–1871** — Nauczyciel Weidemann trzy razy prosi sejm o utraconą pensję. [134](https://www.digitale-sammlungen.de/de/view/bsb10517826?page=1173) [136](https://www.digitale-sammlungen.de/de/view/bsb10814564?page=470)
 
-**VII 1870** — Wicher przestawia stodołę. [18](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77284554)
+**12 VII 1870** — Wicher przestawia stodołę. [18](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77284554) [144](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604587/page/n1)
 
 **X 1876** — Skarga: Dębnica ma głosować aż w Biskupnicy. [131](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FE6XEBC4TZZRVY4JJV4CRWIH7MN3P2DU?issuepage=1)
 
@@ -569,6 +579,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **21 IX 1881** — Sąd wzywa czterech, którzy wyjechali. [77](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=754)
 
 **29 I 1883** — Agent Hein zostaje uniewinniony. [21](https://archive.org/details/jbc.bj.uj.edu.pl.0081_NDIGCZAS040439_106854190/page/n5/mode/1up)
+
+**III 1887** — Róg wielkiego jelenia z torfu trafia do muzeum w Gdańsku. [145](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81677949/page/n2)
 
 **20 IX 1890** — Pożar owczarni i pierwsza akcja straży z Człuchowa. [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_222_232263/page/n2)
 
@@ -606,7 +618,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VIII 1913** — Gazeta: bracia Neumann kupili 365 mórg. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/F3IVDAWBPDIKLNFYIPXRVQA5N5J3JF34?issuepage=13)
 
-**1914–1919** — Listy strat z wojny. Przy 12 nazwiskach słowo „nie żyje”. [93](https://doi.org/10.5281/zenodo.18330751)
+**1914–1919** — Listy strat z wojny. Przy 11 nazwiskach słowo „nie żyje”. [93](https://doi.org/10.5281/zenodo.18330751)
 
 **I 1920** — Jedno zachorowanie na ospę. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DYZMINBIW4NCKU375TYYA54GEKZGKGWI?issuepage=7)
 
@@ -1116,7 +1128,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Wiadomość z Człuchowa z 26 marca: pożar zagrody Meyera — Odczyt ze skanu · XII 2026
 
 93. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
-   Indeks niemieckich list strat: 93 wpisy z miejscem Damnitz, Kreis Schlochau, 72 różne nazwiska z imieniem, 12 ze słowem „tot”. Także z przekręconą nazwą, na przykład Daumitz. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+   Indeks niemieckich list strat: 93 wpisy z miejscem Damnitz, Kreis Schlochau, 72 różne nazwiska z imieniem, 12 ze słowem „tot”. Jeden z tych dwunastu, Otto Gospodarek, był najpewniej z Polnicy: przy dwóch wcześniejszych wpisach ma „Pollnitz”. Także z przekręconą nazwą, na przykład Daumitz. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 94. [Amtsblatt der Königlichen Regierung zu Danzig, nr 23, 6 VI 1822](https://www.digitale-sammlungen.de/de/view/bsb10694654?page=305) · DE  
    Ogłoszenie z 14 maja: siedmiu absolwentów seminarium nauczycielskiego w Malborku, wśród nich Franz Scharmer „aus Damnitz bei Schlochau” — Odczyt ze skanu · XII 2026
@@ -1268,6 +1280,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 143. [K. Kaerger, Die Sachsengängerei, 1890](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) · DE  
    S. 263, tabela XVI, powiat człuchowski: Damnitz, 635 mieszkańców, 15 wyjeżdżających, 2,3 procent. — Odczyt ze skanu · XII 2026
 
+144. [„Danziger Zeitung”, nr 6165, 14 VII 1870, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604587/page/n1) · DE  
+   S. 2, list z Człuchowa z 13 lipca: burza w Dębnicy (Damnitz) i w Małych Jęcznikach — Odczyt ze skanu · XII 2026
+
+145. [„Danziger Zeitung”, nr 16349, 10 III 1887, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81677949/page/n2) · DE  
+   S. 3, „Seltener Fund”: poroże z torfowiska koło „Malzmühle bei Schlochau” — Odczyt ze skanu · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z lat 1348–1521 znamy z wydań drukowanych, nie z oryginałów. Że list z 1454 roku pisano spod tej Dębnicy, uważa jego wydawca. Strona gminy podaje rok 1252 jako datę przywileju. W dokumencie stoi 1352. W liście stoi rok 1444. Wydawca uznał to za pomyłkę i przyjął 1454. Wiadomości o burzy z 1870 roku, poświęceniu kościoła, ogłoszeniu Thiela, pokazie zwierząt, kolejce i manewrach oraz artykuły z gazet po 1945 roku czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Notatka o majorze von Gregory nie podaje powiatu. Że chodzi o tę Dębnicę, wnosimy z tego, że list wysłano do gazet w Chojnicach. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z lat 1348–1521 znamy z wydań drukowanych, nie z oryginałów. Że list z 1454 roku pisano spod tej Dębnicy, uważa jego wydawca. Strona gminy podaje rok 1252 jako datę przywileju. W dokumencie stoi 1352. W liście stoi rok 1444. Wydawca uznał to za pomyłkę i przyjął 1454. Wiadomości o burzy z 1870 roku, poświęceniu kościoła, ogłoszeniu Thiela, pokazie zwierząt, kolejce i manewrach oraz artykuły z gazet po 1945 roku czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Notatka o majorze von Gregory nie podaje powiatu. Że chodzi o tę Dębnicę, wnosimy z tego, że list wysłano do gazet w Chojnicach. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Dębnicy, w: Ziemia Czarne, https://adamzorib.github.io/debnica/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
