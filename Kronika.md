@@ -340,6 +340,10 @@ Gazeta z Ohligs, 19 czerwca 1908 roku. W siódmym wierszu nazwa Damnitz, czyl
 
 Napisało o tym najpierw pismo dla nauczycieli. Tytuł był kpiną: „Szkolny pałac Brühla”. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4VI3WSPPGZ3X2YHANNZFDWMV3FG4KL46?issuepage=7) Wieś miała dwie szkoły, ewangelicką i katolicką. [67](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up) O którą chodziło, gazety nie podały.
 
+### Robotnik, którego miała szukać policja
+
+Gottlieb Klann był Niemcem, który przeniósł się tu z Rosji. Pracował w majątku A. Riemera w Damnitz, czyli najpewniej w Dębnicy. Złamał umowę i odszedł, a nikt nie wiedział dokąd. W sierpniu 1909 roku gazeta z Chojnic wydrukowała wezwanie do policji, urzędów i żandarmów. Mieli go szukać i siłą odprowadzić do pracy. [146](https://pbc.gda.pl/dlibra/publication/edition/41938) Czy go znaleźli, nie wiemy.
+
 ### Bitwa na niby
 
 We wrześniu 1912 roku następca tronu, książę Wilhelm, przyjechał autem do [Domisławia](https://adamzorib.github.io/domislaw/) i wsiadł na konia. Był przeziębiony. Poprowadził swoich huzarów do ćwiczebnej bitwy. Zaczęła się pod Biskupnicą, a przesunęła aż pod Dębnicę. [40](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_218_166716) Według innej wiadomości główna bitwa tego dnia rozegrała się dalej, [za Uniechowem](https://adamzorib.github.io/uniechow/#kronprinz).
@@ -613,6 +617,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VIII 1906** — Gospodarze z Dębnicy i Ględowa zakładają spółdzielnię mleczarską. [132](https://www.deutsche-digitale-bibliothek.de/newspaper/item/46M7UF332NA2MR57OU5FB7ANABUJLKYG?issuepage=27)
 
 **VI 1908** — Gazety: na łóżko nauczyciela spadł sufit. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4VI3WSPPGZ3X2YHANNZFDWMV3FG4KL46?issuepage=7)
+
+**VIII 1909** — Policja ma szukać robotnika Gottlieba Klanna. [146](https://pbc.gda.pl/dlibra/publication/edition/41938)
 
 **13 IX 1912** — Ćwiczebna bitwa z udziałem następcy tronu. [40](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_218_166716)
 
@@ -1285,6 +1291,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 145. [„Danziger Zeitung”, nr 16349, 10 III 1887, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81677949/page/n2) · DE  
    S. 3, „Seltener Fund”: poroże z torfowiska koło „Malzmühle bei Schlochau” — Odczyt ze skanu · XII 2026
+
+146. [„Konitzer Tageblatt”, Chojnice, nr 193, 19 VIII 1909](https://pbc.gda.pl/dlibra/publication/edition/41938) · DE  
+   S. 2: „Recherche nach einem Arbeiter”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
