@@ -444,6 +444,12 @@ W 1971 roku młodzi z miejscowego koła Związku Młodzieży Wiejskiej wzięl
 
 We wrześniu 1972 roku Władysław Majoch sprzedał 64 tony ziemniaków jadalnych. Nie musiał ich wozić ani stać w kolejce. Spółdzielnia przywiozła mu worki i zabrała ziemniaki prosto z pola. Dziennikarz pisał, że tak powinno być wszędzie. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72027) W 1985 roku gazeta pochwaliła Stanisława Ślęzaka. Zebrał ponad trzydzieści ton z hektara, dwa razy więcej, niż wynosiła średnia w województwie. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3391)
 
+### Osiem ton gruszek za 18 dolarów
+
+Państwowe gospodarstwo z Człuchowa miało w Dębnicy zakład sadowniczy. W 1983 roku na próbę wysłano stąd za granicę 7905 kilogramów gruszek. Gospodarstwo dostało po 45 złotych za kilogram i po pewnym czasie zapomniało o sprawie. [142](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3345)
+
+W lutym 1985 roku gazeta napisała, że cała partia poszła w świat za 18 dolarów. Do dyrekcji gospodarstwa zaczęły pukać kontrole. 21 marca gazeta wyjaśniła, że to prawda, ale gospodarstwo nie zawiniło. Tak „korzystny” interes zrobiła firma z Warszawy, która handlowała z zagranicą. Gazeta policzyła, że jeden dolar z tych gruszek kosztował prawie 20 tysięcy złotych. Na rynku płacono za dolara około 700. [142](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3345)
+
 ### Parafia
 
 W 1986 roku Dębnica została siedzibą parafii. Należą do niej między innymi Mosiny. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/debnica-cmentarz.html)
@@ -631,6 +637,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **II 1972** — Jan Żukowski Młodym Mistrzem Gospodarności. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71515)
 
 **IX 1972** — Majoch sprzedaje 64 tony. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72027)
+
+**III 1985** — Gazeta wyjaśnia, kto sprzedał gruszki z Dębnicy za 18 dolarów. [142](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3345)
 
 **28 VIII 1986** — Powstaje parafia. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/debnica-cmentarz.html)
 
@@ -1249,6 +1257,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 141. [„Głos Koszaliński”, nr 337 (5730), 4 XII 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70647) · PL  
    S. 5: rozmowy przed powiatową konferencją partii w Człuchowie, rolniczka z Dębnicy w powiecie człuchowskim. — Tekst rozpoznany maszynowo · XII 2026
+
+142. [„Głos Pomorza”, nr 68 (10194), 21 III 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3345) · PL  
+   S. 2: „8 ton gruszek za 18 dolarów”, wyjaśnienie redakcji po skardze PGR Człuchów. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
