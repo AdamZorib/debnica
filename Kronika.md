@@ -406,7 +406,7 @@ Po wojnie powstała tu spółdzielnia rolnicza „Przełom”. Jej przewodniczą
 
 ### Motocykle w żwirowni
 
-Gazeta z 2001 roku napisała, że pierwsze zawody motocrossowe w powiecie odbywały się w 1954 roku, w żwirowni w Dębnicy. Starszego źródła nie znamy. Około 1964 roku zbudowano tor w Człuchowie. [116](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67603) Kto wygrał w Dębnicy, nie wiemy.
+Gazeta z 2001 roku napisała, że pierwsze zawody motocrossowe w powiecie odbywały się w 1954 roku, w żwirowni w Dębnicy. Starszego źródła nie znamy. Około 1964 roku zbudowano tor [w Człuchowie](https://adamzorib.github.io/czluchow/#motocross). [116](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67603) Kto wygrał w Dębnicy, nie wiemy.
 
 ### Spalona szkoła
 
