@@ -42,13 +42,13 @@ Przywilej dla sołtysa Wilhelma, druk z 1921 roku. [4](https://polona.pl/previ
 
 Zakonny młyn i staw zajęły wsi ziemię, a dwanaście mórg dostała karczma. Komtur dołożył za to 29 mórg pola i cztery łany wrzosowisk. Dopisał prośbę do następców: jeśli ktoś każe zmierzyć wieś na nowo, niech tej ziemi nie odbiera. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Ustalono też, kto gdzie łowi ryby. Granice wyznaczono dokładnie, a środek wody miał zostać wolny. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Sprawa wracała. W 1426 roku na brzegu usypano kopiec, który miał tam stać „na wieczny znak”. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Ustalono też, kto gdzie łowi ryby. Granice wyznaczono dokładnie, a środek wody miał zostać wolny. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Sprawa wracała. W dokumencie z 1426 roku komtur powtórzył, że granicę na brzegu wyznacza kopiec ziemi, „na wieczny znak”. Usypano go najpewniej już w 1352 roku, bo mówi o nim wcześniejszy [przywilej Mosin](https://adamzorib.github.io/mosiny/#wilk). [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 W 1356 roku wielki mistrz dał szesnaście łanów tuż obok dwóm braciom, Henningowi i Paulowi. W zamian mieli stawać na wojnę w pancerzu z blach. Od tej służby, po niemiecku Platendienst, majątek wziął nazwę. Dziś to [Płonica](https://adamzorib.github.io/plonica/). [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Jenlin
 
-Jeden gospodarz, Jenlin, do końca życia nie musiał płacić czynszu ani pracować dla zamku. Poprosili o to dwaj wysocy dostojnicy zakonu. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Czym na to zasłużył, dokument nie mówi.
+Jeden gospodarz, Jenlin, do końca życia nie musiał płacić czynszu z dwóch łanów ani pracować dla zamku. Poprosili o to dwaj wysocy dostojnicy zakonu. Po jego śmierci rodzina miała znowu płacić i pracować. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Czym na to zasłużył, dokument nie mówi.
 
 ### Mała kotka
 
@@ -534,7 +534,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **29 VIII 1352** — Przywilej dla sołtysa Wilhelma. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-**1426** — Kopiec na brzegu jeziora ma „na wieczny znak” wyznaczać granicę połowów. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+**1426** — Nowy dokument Mosin powtarza, że kopiec na brzegu ma „na wieczny znak” wyznaczać granicę połowów. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 **24 II 1454** — Gdańscy dowódcy proszą o „małą kotkę”, ruchomą osłonę do szturmu. [8](https://www.digitale-sammlungen.de/de/view/bsb11490221?page=19)
 
