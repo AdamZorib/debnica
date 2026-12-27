@@ -202,6 +202,10 @@ Dziesięć lat później w Człuchowie zebrali się nauczyciele z okręgu. By�
 
 13 listopada pod wieczór wezwano ich znowu. W Dębnicy spłonęła stodoła gospodarza Fetkego, ze wszystkim, co w niej było. Ogień miał zaprószyć parobek, który palił przy pracy. [115](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_270_232311/page/n4)
 
+### Na saksy
+
+Wiosną część ludzi wyjeżdżała na kilka miesięcy do Saksonii i okolic, do pracy przy burakach cukrowych. Po polsku mówiono, że jadą „na saksy”. Według książki z 1890 roku z Dębnicy jeździło 15 osób na 635 mieszkańców. [143](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) Jak wyglądała podróż i praca, opisuje [Kronika Krzemieniewa](https://adamzorib.github.io/krzemieniewo/#saksy).
+
 ### Pułk idzie do Dębnicy
 
 We wrześniu 1891 roku w Debrznie stały dwa bataliony 141. pułku piechoty. 12 września o świcie pułk miał ruszyć do Dębnicy. Tam miały się zacząć właściwe manewry. [95](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_214_245786/page/n1) Trzy dni później piechota nadeszła od strony Dębnicy pod Człuchów i dostała się pod ogień strzelców. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_218_245791/page/n1) To były tylko ćwiczenia. Opisujemy je w [kronice Człuchowa](https://adamzorib.github.io/czluchow/#manewry1891).
@@ -1260,6 +1264,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 142. [„Głos Pomorza”, nr 68 (10194), 21 III 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3345) · PL  
    S. 2: „8 ton gruszek za 18 dolarów”, wyjaśnienie redakcji po skardze PGR Człuchów. — Tekst rozpoznany maszynowo · XII 2026
+
+143. [K. Kaerger, Die Sachsengängerei, 1890](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) · DE  
+   S. 263, tabela XVI, powiat człuchowski: Damnitz, 635 mieszkańców, 15 wyjeżdżających, 2,3 procent. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
